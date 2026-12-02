@@ -102,6 +102,7 @@ public class TowerManager : MonoBehaviour
         //마우스 클릭 좌표값을 TileMap을 통해 타일의 좌표값으로 변환
         Vector3Int cellPos = buildable.WorldToCell(mousePos);// 좌표를 보다 편하게 보기 위해서
         bool check = buildable.HasTile(cellPos);
+        
         if (buildable.HasTile(cellPos) == false)
         {
             Debug.Log("여기는 타워를 건설할 수 없는 곳입니다.");
