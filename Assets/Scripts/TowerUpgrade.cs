@@ -1,0 +1,45 @@
+using UnityEngine;
+
+public class TowerUpgrade : MonoBehaviour
+{
+    public int level = 1; //현재레벨
+    public int maxLevel = 3; //최대레벨
+
+    TowerAttack towerAttack; //사거리,데미지,공격속도 패러미터
+    SpriteRenderer renderer; //모양/색상 패러미터
+
+
+
+    void Start()
+    {
+        towerAttack = GetComponent<TowerAttack>();
+        renderer = GetComponent<SpriteRenderer>();
+    }
+
+    public void Upgrade()
+    {
+        if(level >= maxLevel)
+        {
+            Debug.Log("이미 최대 레벨입니다.");
+            return;
+        }
+        //LV1 3 3.0f 1.0f
+        //LV2 4 3.5f 0.8f
+        //LV3 5 4.0f 0.6f
+
+        level += 1;
+        if(level == 2)
+        {
+            //LV2 4 3.5f 0.8f
+            towerAttack.LevelUp(4, 3.5f, 0.8f);//폭발하는 패러미터를 추가할 경우 폭발반경추가
+            renderer.color = Color.orange;
+        }
+        if(level == 3)
+        {
+            //Lv3 5 4.0f 0.6f
+            towerAttack.LevelUp(5, 4.0f, 0.6f);
+            renderer.color = Color.green;
+        }
+    }
+
+}

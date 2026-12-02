@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Ui/TDUSS.uss?fileID=7433441132597879392&amp;guid=89f78d8db4f73ec47ad97e541d92ef71&amp;type=3#TDUSS"/>
+    <ui:VisualElement name="root" picking-mode="Ignore" style="flex-grow: 1;">
+        <ui:VisualElement name="panel" style="flex-grow: 1; top: 970px; left: 625px; background-color: rgba(14, 12, 12, 0.92);">
+            <ui:Label text="Tower LV1" name="infoText"/>
+            <ui:Button text="Upgrade" name="UpgradeBtn" style="background-color: rgb(28, 105, 138); border-left-color: rgb(72, 127, 219); border-right-color: rgb(72, 127, 219); border-top-color: rgb(72, 127, 219); border-bottom-color: rgb(72, 127, 219);"/>
+            <ui:Button text="Sell" name="SellBtn" style="background-color: rgb(144, 130, 82); border-left-color: rgb(86, 154, 214); border-right-color: rgb(86, 154, 214); border-top-color: rgb(86, 154, 214); border-bottom-color: rgb(86, 154, 214);"/>
+            <ui:Button text="X" name="CloseBtn" style="background-color: rgb(192, 39, 21); border-left-color: rgb(77, 138, 255); border-right-color: rgb(77, 138, 255); border-top-color: rgb(77, 138, 255); border-bottom-color: rgb(77, 138, 255); width: 5px; height: 50px; opacity: 1; background-size: 100% 100%;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

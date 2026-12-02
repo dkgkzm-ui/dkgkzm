@@ -1,0 +1,39 @@
+using UnityEngine;
+
+public class EnemyMove : MonoBehaviour
+{
+    public float moveSpeed = 2.0f;
+
+    public GameObject[] WP;   // WP[0] 시작점, WP[1] 첫번째 목적지
+
+    int currentIndex = 0; //목적지 WP번호
+
+    
+    void Start()
+    {
+       
+    }
+
+    
+    void Update()
+    {
+        transform.position = Vector2.MoveTowards(transform.position, WP[currentIndex].transform.position,moveSpeed * Time.deltaTime);//출발지에서 지정 위치까지 움직이는 과정을 프레임 단위로 찍어줌
+        float distance = Vector2.Distance(transform.position, WP[currentIndex].transform.position);
+        if (distance < 0.1f) 
+        {
+            currentIndex++;
+            if (currentIndex>= WP.Length)
+            {
+                Debug.Log("적이 목적지 도달");
+                Destroy(gameObject);//소문자 게임 오브젝트는 배우를 뜻함
+            }
+        }
+        
+    }
+
+    public void SetWP(GameObject[]wps)
+    {
+        WP = wps;
+        currentIndex = 1;
+    }
+}
