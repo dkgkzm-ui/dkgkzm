@@ -6,9 +6,11 @@ public class EnemyHealth : MonoBehaviour
 {
     public int maxHP = 10;
     int currentHp = 0;
+
+    public string animPrefix = "slime";
     //얻어 맞는 메서드
     //죽는 메서드
-    public float fadeSpeed = 0.1f;
+    public float fadeSpeed = 2f; 
 
     bool isDead = false;
     SpriteRenderer sr;
@@ -44,7 +46,8 @@ public class EnemyHealth : MonoBehaviour
         }
         if(anim != null)
         {
-            anim.Play("slime die");
+            string prefix = enemyMove != null ? enemyMove.animPrefix : "slime";
+            anim.Play($"{prefix} die");
         }
     }
     

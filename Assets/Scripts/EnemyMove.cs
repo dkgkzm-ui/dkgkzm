@@ -11,6 +11,8 @@ public class EnemyMove : MonoBehaviour
     Animator anim;
 
     string currentAnim = "";
+
+    public string animPrefix = "slime";
     void Start()
     {
         anim = GetComponent<Animator>();
@@ -53,11 +55,11 @@ public class EnemyMove : MonoBehaviour
            
             if (x > 0)
             {
-                PlayAnim("slime right");
+                PlayAnim($"{animPrefix} right");
             }
             else
             {
-                PlayAnim("slime left"); 
+                PlayAnim($"{animPrefix} left");
             }
         }
         else
@@ -65,11 +67,11 @@ public class EnemyMove : MonoBehaviour
            
             if (y > 0)
             {
-                PlayAnim("slime up"); 
+                PlayAnim($"{animPrefix} up");
             }
             else
             {
-                PlayAnim("slime down"); 
+                PlayAnim($"{animPrefix} down");
             }
         }
     }
