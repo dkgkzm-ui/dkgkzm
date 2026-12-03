@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: bf1694adbc1fb884eb0b4d1657df68c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3908289860679401328
+    second: LavaMonster_Sheet_0
+  - first:
+      213: 5815441265681327738
+    second: LavaMonster_Sheet_1
+  - first:
+      213: 7193022811161460288
+    second: LavaMonster_Sheet_2
+  - first:
+      213: -3785373945805163500
+    second: LavaMonster_Sheet_3
+  - first:
+      213: -8784551732101755345
+    second: LavaMonster_Sheet_4
+  - first:
+      213: -1467488307911628061
+    second: LavaMonster_Sheet_5
+  - first:
+      213: 3730600934945247629
+    second: LavaMonster_Sheet_6
+  - first:
+      213: 751679925114886276
+    second: LavaMonster_Sheet_7
+  - first:
+      213: 4316902653825132629
+    second: LavaMonster_Sheet_8
+  - first:
+      213: 1058992786200776720
+    second: LavaMonster_Sheet_9
+  - first:
+      213: -9164098141138897632
+    second: LavaMonster_Sheet_10
+  - first:
+      213: 173038527472253890
+    second: LavaMonster_Sheet_11
+  - first:
+      213: 1426625967277630964
+    second: LavaMonster_Sheet_12
+  - first:
+      213: -6312451105256817854
+    second: LavaMonster_Sheet_13
+  - first:
+      213: 8081817112409377562
+    second: LavaMonster_Sheet_14
+  - first:
+      213: 174965359986742977
+    second: LavaMonster_Sheet_15
+  - first:
+      213: -3897898099635117405
+    second: LavaMonster_Sheet_16
+  - first:
+      213: -5259663595930186454
+    second: LavaMonster_Sheet_17
+  - first:
+      213: -3008108813440647095
+    second: LavaMonster_Sheet_18
+  - first:
+      213: 313920105035491770
+    second: LavaMonster_Sheet_19
+  - first:
+      213: 1257687030628472447
+    second: LavaMonster_Sheet_20
+  - first:
+      213: 3803284990417337511
+    second: LavaMonster_Sheet_21
+  - first:
+      213: 3858266288452253645
+    second: LavaMonster_Sheet_22
+  - first:
+      213: -6847927544825658380
+    second: LavaMonster_Sheet_23
+  - first:
+      213: 2071213684475649167
+    second: LavaMonster_Sheet_24
+  - first:
+      213: 585275938227286640
+    second: LavaMonster_Sheet_25
+  - first:
+      213: 7437970506335782999
+    second: LavaMonster_Sheet_26
+  - first:
+      213: 4004162675103679691
+    second: LavaMonster_Sheet_27
+  - first:
+      213: -818761988505436516
+    second: LavaMonster_Sheet_28
+  - first:
+      213: 4793621940750700847
+    second: LavaMonster_Sheet_29
+  - first:
+      213: 2950385919542747159
+    second: LavaMonster_Sheet_30
+  - first:
+      213: -2473498137255268092
+    second: LavaMonster_Sheet_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1043
+        width: 152
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09081f62417f2c9c0800000000000000
+      internalID: -3908289860679401328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1043
+        width: 152
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a766515050994b050800000000000000
+      internalID: 5815441265681327738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1043
+        width: 152
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e7f80f220c2d360800000000000000
+      internalID: 7193022811161460288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1043
+        width: 152
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414b34ab376a77bc0800000000000000
+      internalID: -3785373945805163500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 787
+        width: 151
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e48010eb0071680800000000000000
+      internalID: -8784551732101755345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 787
+        width: 151
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea63e6b82f62abe0800000000000000
+      internalID: -1467488307911628061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 787
+        width: 151
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81d626e8c1c5c330800000000000000
+      internalID: 3730600934945247629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 787
+        width: 151
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488d349c8e08e6a00800000000000000
+      internalID: 751679925114886276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 531
+        width: 161
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558203b7718b8eb30800000000000000
+      internalID: 4316902653825132629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 719
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010d239045c42be00800000000000000
+      internalID: 1058992786200776720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 531
+        width: 161
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025399a4b4592d080800000000000000
+      internalID: -9164098141138897632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 719
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbb07abf91c66200800000000000000
+      internalID: 173038527472253890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 531
+        width: 160
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f56ee632c46cc310800000000000000
+      internalID: 1426625967277630964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 719
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b35212a2ba568a0800000000000000
+      internalID: -6312451105256817854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 531
+        width: 160
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b85dc28d1682070800000000000000
+      internalID: 8081817112409377562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 719
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c61202611a9d6200800000000000000
+      internalID: 174965359986742977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 275
+        width: 160
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a224909452e7e9c0800000000000000
+      internalID: -3897898099635117405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 461
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d078e83dbe107b0800000000000000
+      internalID: -5259663595930186454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 275
+        width: 160
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9400629c8fc0146d0800000000000000
+      internalID: -3008108813440647095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 462
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab96e7c1ca44b5400800000000000000
+      internalID: 313920105035491770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 275
+        width: 160
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76d93bd0b3347110800000000000000
+      internalID: 1257687030628472447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 462
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac76615c8bf7c430800000000000000
+      internalID: 3803284990417337511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 275
+        width: 160
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7bf045fb05b8530800000000000000
+      internalID: 3858266288452253645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 461
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3cd0b0e2647f0a0800000000000000
+      internalID: -6847927544825658380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 19
+        width: 181
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c591d4fdd6ebc10800000000000000
+      internalID: 2071213684475649167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 19
+        width: 157
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072fe996d515f1800800000000000000
+      internalID: 585275938227286640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 19
+        width: 178
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7580af774caf83760800000000000000
+      internalID: 7437970506335782999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 93
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4ce60fcb4a19730800000000000000
+      internalID: 4004162675103679691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e7a873f4c23a4f0800000000000000
+      internalID: -818761988505436516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 19
+        width: 170
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21d6f5e1cd568240800000000000000
+      internalID: 4793621940750700847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 89
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710e8acac50e1f820800000000000000
+      internalID: 2950385919542747159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaMonster_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 48
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4013f40ac8e5cadd0800000000000000
+      internalID: -2473498137255268092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LavaMonster_Sheet_0: -3908289860679401328
+      LavaMonster_Sheet_1: 5815441265681327738
+      LavaMonster_Sheet_10: -9164098141138897632
+      LavaMonster_Sheet_11: 173038527472253890
+      LavaMonster_Sheet_12: 1426625967277630964
+      LavaMonster_Sheet_13: -6312451105256817854
+      LavaMonster_Sheet_14: 8081817112409377562
+      LavaMonster_Sheet_15: 174965359986742977
+      LavaMonster_Sheet_16: -3897898099635117405
+      LavaMonster_Sheet_17: -5259663595930186454
+      LavaMonster_Sheet_18: -3008108813440647095
+      LavaMonster_Sheet_19: 313920105035491770
+      LavaMonster_Sheet_2: 7193022811161460288
+      LavaMonster_Sheet_20: 1257687030628472447
+      LavaMonster_Sheet_21: 3803284990417337511
+      LavaMonster_Sheet_22: 3858266288452253645
+      LavaMonster_Sheet_23: -6847927544825658380
+      LavaMonster_Sheet_24: 2071213684475649167
+      LavaMonster_Sheet_25: 585275938227286640
+      LavaMonster_Sheet_26: 7437970506335782999
+      LavaMonster_Sheet_27: 4004162675103679691
+      LavaMonster_Sheet_28: -818761988505436516
+      LavaMonster_Sheet_29: 4793621940750700847
+      LavaMonster_Sheet_3: -3785373945805163500
+      LavaMonster_Sheet_30: 2950385919542747159
+      LavaMonster_Sheet_31: -2473498137255268092
+      LavaMonster_Sheet_4: -8784551732101755345
+      LavaMonster_Sheet_5: -1467488307911628061
+      LavaMonster_Sheet_6: 3730600934945247629
+      LavaMonster_Sheet_7: 751679925114886276
+      LavaMonster_Sheet_8: 4316902653825132629
+      LavaMonster_Sheet_9: 1058992786200776720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
