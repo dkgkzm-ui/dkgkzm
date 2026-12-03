@@ -16,6 +16,8 @@ public class TowerManager : MonoBehaviour
 
     public PanelRenderer panelRenderer;
 
+    public Vector3 towerOffset;
+
     VisualElement panel;
 
     Label infotext;
@@ -30,6 +32,7 @@ public class TowerManager : MonoBehaviour
     Vector3Int selectedCellpos;//마지막으로 선택한 타워가 들어있는 타일좌표
     GameObject selectedTower;//마지막으로 선택한 타워
 
+    
 
     void Start()
     {
@@ -92,11 +95,13 @@ public class TowerManager : MonoBehaviour
         {
             //타워 건설
             PlaceTower();
+            
 
         }
     }
     void PlaceTower()
     {
+        
         Vector3 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         mousePos.z = 0;       //카메라 표면을 클릭하고 있는 상황이니 지표면으로 바꿔주려면 z값을 0으로 변환
         //마우스 클릭 좌표값을 TileMap을 통해 타일의 좌표값으로 변환
@@ -113,9 +118,10 @@ public class TowerManager : MonoBehaviour
             
             SelectTower(cellPos, placedTowers[cellPos]);
             return;
+            
         }
         Vector3 center = buildable.GetCellCenterWorld(cellPos);// 해당 칸이 가지고 있는 중앙 좌표값
-        GameObject newTower = Instantiate(towerPrefab, center, towerPrefab.transform.rotation);
+        GameObject newTower = Instantiate(towerPrefab, center+towerOffset, towerPrefab.transform.rotation);
         placedTowers.Add(cellPos, newTower);
         
         
