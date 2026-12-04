@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 6239289738015402704}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.5, y: 3.5, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -115,6 +115,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  animPrefix: slime
 --- !u!114 &-1845008613352986059
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -127,6 +128,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a5171ccf7d98834387d16c7fbdf9862, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
+  maxHP: 10
+  animPrefix: slime
+  fadeSpeed: 2
 --- !u!95 &4421448334812916619
 Animator:
   serializedVersion: 7

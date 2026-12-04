@@ -10,7 +10,7 @@ public class TowerUpgrade : MonoBehaviour
 
 
 
-    void Start()
+    void Awake()
     {
         towerAttack = GetComponent<TowerAttack>();
         renderer = GetComponent<SpriteRenderer>();
@@ -32,13 +32,13 @@ public class TowerUpgrade : MonoBehaviour
         {
             //LV2 4 3.5f 0.8f
             towerAttack.LevelUp(4, 3.5f, 0.8f);//폭발하는 패러미터를 추가할 경우 폭발반경추가
-            renderer.color = Color.orange;
+           
         }
         if(level == 3)
         {
             //Lv3 5 4.0f 0.6f
             towerAttack.LevelUp(5, 4.0f, 0.6f);
-            renderer.color = Color.green;
+           
         }
     }
 

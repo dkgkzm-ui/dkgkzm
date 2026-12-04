@@ -10,6 +10,10 @@ public class TowerManager : MonoBehaviour
 
     public GameObject towerPrefab;//건설할 타워의 프리팹
 
+    public GameObject towerLv2Prefab;
+
+    public GameObject towerLv3Prefab; // 3레벨 (서브 주인공)
+
     Dictionary<Vector3Int, GameObject> placedTowers = new Dictionary<Vector3Int, GameObject>(); //타워가 현재 위치해 있는 좌표값, 그 좌표에 있는 타워
 
     //Ul요소
@@ -17,6 +21,11 @@ public class TowerManager : MonoBehaviour
     public PanelRenderer panelRenderer;
 
     public Vector3 towerOffset;
+
+    public Vector3 towerLv2Offset;
+
+    public Vector3 towerLv3Offset;    
+
 
     VisualElement panel;
 
@@ -70,8 +79,45 @@ public class TowerManager : MonoBehaviour
     void TowerUpgrade()
     {
         TowerUpgrade upgrade = selectedTower.GetComponent<TowerUpgrade>();
-        upgrade.Upgrade();//타워 스크립트에 있는 업그레이드를 코드를 가져옴
+        if (upgrade.level == 1 && towerLv2Prefab != null)
+        {
+
+            Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
+            Destroy(selectedTower);
+
+
+            GameObject newTower = Instantiate(towerLv2Prefab, center + towerLv2Offset, towerLv2Prefab.transform.rotation);
+
+
+            placedTowers[selectedCellpos] = newTower;
+            selectedTower = newTower;
+
+
+            TowerUpgrade newUpgrade = newTower.GetComponent<TowerUpgrade>();
+
+            newUpgrade.Upgrade();
+        }
+        else if (upgrade.level == 2 && towerLv3Prefab != null)
+        {
+            Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
+            Destroy(selectedTower);
+
+            GameObject newTower = Instantiate(towerLv3Prefab, center + towerLv3Offset, towerLv3Prefab.transform.rotation);
+            placedTowers[selectedCellpos] = newTower;
+            selectedTower = newTower;
+
+            TowerUpgrade newUpgrade = newTower.GetComponent<TowerUpgrade>();
+            newUpgrade.level = 2; // 2에서 3으로 올라가도록 맞춤!
+            newUpgrade.Upgrade(); // 2 -> 3레벨(MAX) 능력치 적용
+        }
+        else
+        {
+
+            upgrade.Upgrade();//타워 스크립트에 있는 업그레이드를 코드를 가져옴
+
+        }
         InfoText();
+
     }
     void ClosePanel()
     {

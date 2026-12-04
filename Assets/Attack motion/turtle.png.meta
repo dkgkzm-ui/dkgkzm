@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: c070e8714f4f45641a53295b3af8c940
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5260032065083367981
+    second: DragonTurtle_Sheet_0
+  - first:
+      213: -4006811146542434436
+    second: DragonTurtle_Sheet_1
+  - first:
+      213: -7569585274061772651
+    second: DragonTurtle_Sheet_2
+  - first:
+      213: 4976793586266227956
+    second: DragonTurtle_Sheet_3
+  - first:
+      213: -5356072051790448835
+    second: DragonTurtle_Sheet_4
+  - first:
+      213: 3190650969485882093
+    second: DragonTurtle_Sheet_5
+  - first:
+      213: -3393284162930402363
+    second: DragonTurtle_Sheet_6
+  - first:
+      213: 2781568170810807687
+    second: DragonTurtle_Sheet_7
+  - first:
+      213: -3414830564560634826
+    second: DragonTurtle_Sheet_8
+  - first:
+      213: -4013494665526056621
+    second: DragonTurtle_Sheet_9
+  - first:
+      213: -1004117756780348857
+    second: DragonTurtle_Sheet_10
+  - first:
+      213: -3238457235192076213
+    second: DragonTurtle_Sheet_11
+  - first:
+      213: 3070636549297130083
+    second: DragonTurtle_Sheet_12
+  - first:
+      213: -9064256682331129683
+    second: DragonTurtle_Sheet_13
+  - first:
+      213: 8970873529676427166
+    second: DragonTurtle_Sheet_14
+  - first:
+      213: -3141695847415583403
+    second: DragonTurtle_Sheet_15
+  - first:
+      213: 8842432300606582111
+    second: DragonTurtle_Sheet_16
+  - first:
+      213: -7060717384431680386
+    second: DragonTurtle_Sheet_17
+  - first:
+      213: -3583965414102815284
+    second: DragonTurtle_Sheet_18
+  - first:
+      213: 433258960479365204
+    second: DragonTurtle_Sheet_19
+  - first:
+      213: 4686980131472540523
+    second: DragonTurtle_Sheet_20
+  - first:
+      213: 8062164767354694847
+    second: DragonTurtle_Sheet_21
+  - first:
+      213: -1792758459913537211
+    second: DragonTurtle_Sheet_22
+  - first:
+      213: 666454945657276964
+    second: DragonTurtle_Sheet_23
+  - first:
+      213: 1528320787443499564
+    second: DragonTurtle_Sheet_24
+  - first:
+      213: 3188021647287083442
+    second: DragonTurtle_Sheet_25
+  - first:
+      213: -1362850433403340251
+    second: DragonTurtle_Sheet_26
+  - first:
+      213: 6788526888457023600
+    second: DragonTurtle_Sheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1043
+        width: 161
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd9a85a4bc9007b0800000000000000
+      internalID: -5260032065083367981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1043
+        width: 161
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c773340cd72f468c0800000000000000
+      internalID: -4006811146542434436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1043
+        width: 162
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59825827c4e63f690800000000000000
+      internalID: -7569585274061772651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1043
+        width: 161
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f447d5066f111540800000000000000
+      internalID: 4976793586266227956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 787
+        width: 161
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37f1a9b8d86ba5b0800000000000000
+      internalID: -5356072051790448835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 787
+        width: 162
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de23676e628774c20800000000000000
+      internalID: 3190650969485882093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 787
+        width: 162
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb139e3802a8e0d0800000000000000
+      internalID: -3393284162930402363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 787
+        width: 161
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78516b3938d1a9620800000000000000
+      internalID: 2781568170810807687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 531
+        width: 204
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c773fa1b51c90d0800000000000000
+      internalID: -3414830564560634826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 531
+        width: 203
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359e469bdd33d48c0800000000000000
+      internalID: -4013494665526056621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 531
+        width: 203
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74af1726838a012f0800000000000000
+      internalID: -1004117756780348857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 531
+        width: 203
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48251c7d40be03d0800000000000000
+      internalID: -3238457235192076213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 275
+        width: 204
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36acf233ca71d9a20800000000000000
+      internalID: 3070636549297130083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 275
+        width: 203
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da831b8629a453280800000000000000
+      internalID: -9064256682331129683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 275
+        width: 203
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f615d02f1fe7c70800000000000000
+      internalID: 8970873529676427166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 275
+        width: 204
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d697ea5447664d0800000000000000
+      internalID: -3141695847415583403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 177
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d68140451a6ba70800000000000000
+      internalID: 8842432300606582111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 162
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e744689b2fa430e90800000000000000
+      internalID: -7060717384431680386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 129
+        width: 63
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdad1dc172334ec0800000000000000
+      internalID: -3583965414102815284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 121
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458a023aabe330600800000000000000
+      internalID: 433258960479365204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 182
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b630cbdc89f7b0140800000000000000
+      internalID: 4686980131472540523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 19
+        width: 178
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbca8d6042092ef60800000000000000
+      internalID: 8062164767354694847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 156
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549f6ccdda7de17e0800000000000000
+      internalID: -1792758459913537211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 159
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a44b6fd39bf3900800000000000000
+      internalID: 666454945657276964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 19
+        width: 159
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c224a66a8afa53510800000000000000
+      internalID: 1528320787443499564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 19
+        width: 159
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b16dce1cc02e3c20800000000000000
+      internalID: 3188021647287083442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 19
+        width: 155
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ab10360ce261de0800000000000000
+      internalID: -1362850433403340251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DragonTurtle_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 125
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0703ba6ec31b53e50800000000000000
+      internalID: 6788526888457023600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DragonTurtle_Sheet_0: -5260032065083367981
+      DragonTurtle_Sheet_1: -4006811146542434436
+      DragonTurtle_Sheet_10: -1004117756780348857
+      DragonTurtle_Sheet_11: -3238457235192076213
+      DragonTurtle_Sheet_12: 3070636549297130083
+      DragonTurtle_Sheet_13: -9064256682331129683
+      DragonTurtle_Sheet_14: 8970873529676427166
+      DragonTurtle_Sheet_15: -3141695847415583403
+      DragonTurtle_Sheet_16: 8842432300606582111
+      DragonTurtle_Sheet_17: -7060717384431680386
+      DragonTurtle_Sheet_18: -3583965414102815284
+      DragonTurtle_Sheet_19: 433258960479365204
+      DragonTurtle_Sheet_2: -7569585274061772651
+      DragonTurtle_Sheet_20: 4686980131472540523
+      DragonTurtle_Sheet_21: 8062164767354694847
+      DragonTurtle_Sheet_22: -1792758459913537211
+      DragonTurtle_Sheet_23: 666454945657276964
+      DragonTurtle_Sheet_24: 1528320787443499564
+      DragonTurtle_Sheet_25: 3188021647287083442
+      DragonTurtle_Sheet_26: -1362850433403340251
+      DragonTurtle_Sheet_27: 6788526888457023600
+      DragonTurtle_Sheet_3: 4976793586266227956
+      DragonTurtle_Sheet_4: -5356072051790448835
+      DragonTurtle_Sheet_5: 3190650969485882093
+      DragonTurtle_Sheet_6: -3393284162930402363
+      DragonTurtle_Sheet_7: 2781568170810807687
+      DragonTurtle_Sheet_8: -3414830564560634826
+      DragonTurtle_Sheet_9: -4013494665526056621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

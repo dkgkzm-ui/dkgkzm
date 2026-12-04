@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: ce3fd5fa42ded1740bccea22a5a749d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3657144390432824175
+    second: SubHero_Bomb_NoBG_0
+  - first:
+      213: 3686640511080357036
+    second: SubHero_Bomb_NoBG_1
+  - first:
+      213: -980917469696606319
+    second: SubHero_Bomb_NoBG_2
+  - first:
+      213: 755493567131369933
+    second: SubHero_Bomb_NoBG_3
+  - first:
+      213: 5531221551709739506
+    second: SubHero_Bomb_NoBG_4
+  - first:
+      213: 8107484424057033296
+    second: SubHero_Bomb_NoBG_5
+  - first:
+      213: -2050679890595295165
+    second: SubHero_Bomb_NoBG_6
+  - first:
+      213: 8040224761587637330
+    second: SubHero_Bomb_NoBG_7
+  - first:
+      213: -2454871807998354645
+    second: SubHero_Bomb_NoBG_8
+  - first:
+      213: -5862268807122662219
+    second: SubHero_Bomb_NoBG_9
+  - first:
+      213: -6941924041091953433
+    second: SubHero_Bomb_NoBG_10
+  - first:
+      213: -5973222006073847969
+    second: SubHero_Bomb_NoBG_11
+  - first:
+      213: -4920950848662598479
+    second: SubHero_Bomb_NoBG_12
+  - first:
+      213: 3165440253263905514
+    second: SubHero_Bomb_NoBG_13
+  - first:
+      213: 626700328399184614
+    second: SubHero_Bomb_NoBG_14
+  - first:
+      213: -6873605030621047736
+    second: SubHero_Bomb_NoBG_15
+  - first:
+      213: 9175162703959762840
+    second: SubHero_Bomb_NoBG_16
+  - first:
+      213: 915486102205846115
+    second: SubHero_Bomb_NoBG_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 779
+        width: 136
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b9f0c5279c0c230800000000000000
+      internalID: 3657144390432824175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 779
+        width: 160
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac528d1304992330800000000000000
+      internalID: 3686640511080357036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 779
+        width: 203
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f32c822c41362f0800000000000000
+      internalID: -980917469696606319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_3
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 779
+        width: 164
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc145f2856d0c7a00800000000000000
+      internalID: 755493567131369933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 523
+        width: 144
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9d4a312b8d2cc40800000000000000
+      internalID: 5531221551709739506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_5
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 523
+        width: 135
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0529eedd022938070800000000000000
+      internalID: 8107484424057033296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_6
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 523
+        width: 150
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340d70521858a83e0800000000000000
+      internalID: -2050679890595295165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_7
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 523
+        width: 134
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c1bbc52dd949f60800000000000000
+      internalID: 8040224761587637330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 267
+        width: 187
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b132bd81b8eedd0800000000000000
+      internalID: -2454871807998354645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_9
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 267
+        width: 172
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcc99d549905aea0800000000000000
+      internalID: -5862268807122662219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_10
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 267
+        width: 181
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec48f05dd459af90800000000000000
+      internalID: -6941924041091953433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_11
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 387
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f0c63ab3ada1da0800000000000000
+      internalID: -5973222006073847969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_12
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 267
+        width: 173
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc0f44864545bbb0800000000000000
+      internalID: -4920950848662598479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_13
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 11
+        width: 159
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2848d9327edeb20800000000000000
+      internalID: 3165440253263905514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_14
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 11
+        width: 155
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2aad6d0ac72b800800000000000000
+      internalID: 626700328399184614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_15
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 11
+        width: 154
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8449e7f74ac0c90a0800000000000000
+      internalID: -6873605030621047736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_16
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 119
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8972fedfdd9b45f70800000000000000
+      internalID: 9175162703959762840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SubHero_Bomb_NoBG_17
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 11
+        width: 147
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36259ce62c574bc00800000000000000
+      internalID: 915486102205846115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SubHero_Bomb_NoBG_0: 3657144390432824175
+      SubHero_Bomb_NoBG_1: 3686640511080357036
+      SubHero_Bomb_NoBG_10: -6941924041091953433
+      SubHero_Bomb_NoBG_11: -5973222006073847969
+      SubHero_Bomb_NoBG_12: -4920950848662598479
+      SubHero_Bomb_NoBG_13: 3165440253263905514
+      SubHero_Bomb_NoBG_14: 626700328399184614
+      SubHero_Bomb_NoBG_15: -6873605030621047736
+      SubHero_Bomb_NoBG_16: 9175162703959762840
+      SubHero_Bomb_NoBG_17: 915486102205846115
+      SubHero_Bomb_NoBG_2: -980917469696606319
+      SubHero_Bomb_NoBG_3: 755493567131369933
+      SubHero_Bomb_NoBG_4: 5531221551709739506
+      SubHero_Bomb_NoBG_5: 8107484424057033296
+      SubHero_Bomb_NoBG_6: -2050679890595295165
+      SubHero_Bomb_NoBG_7: 8040224761587637330
+      SubHero_Bomb_NoBG_8: -2454871807998354645
+      SubHero_Bomb_NoBG_9: -5862268807122662219
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

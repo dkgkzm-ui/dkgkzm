@@ -11,7 +11,16 @@ public class TowerAttack : MonoBehaviour
     int dmg = 3;
 
     public GameObject bulletPrefab;
-  
+
+    Animator anim;
+
+    public string animPrefix = "attack";
+
+    private void Start()
+    {
+        anim = GetComponent<Animator>();
+    }
+
     void Update()
     {
         attackTimer += Time.deltaTime;
@@ -23,11 +32,30 @@ public class TowerAttack : MonoBehaviour
             
             if (target != null)
             {
+                LookAndAttack(target);
                 Fire(target);
                 attackTimer = 0;
             }
            
             
+        }
+    }
+    void LookAndAttack(Transform target)
+    {
+        if (anim == null) return;
+
+        float dirX = target.position.x - transform.position.x;
+        float dirY = target.position.y - transform.position.y;
+
+        if (Mathf.Abs(dirX) > Mathf.Abs(dirY))
+        {
+            if (dirX > 0) anim.Play($"{animPrefix} right", 0, 0f);
+            else anim.Play($"{animPrefix} left", 0, 0f);
+        }
+        else
+        {
+            if (dirY > 0) anim.Play($"{animPrefix} up", 0, 0f);
+            else anim.Play($"{animPrefix} down", 0, 0f);
         }
     }
     public Transform FindEnemy()
