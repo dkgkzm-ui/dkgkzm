@@ -10,7 +10,7 @@ CSS
     padding-bottom: 28px;
 }
 
-/* 하단 메인 패널: 반투명 다크 슬레이트 + 골드 테두리 */
+
 #panel {
     position:absolute;
     flex-grow: 0; /* UXML 인라인 flex-grow: 1 덮어쓰기 */
@@ -123,4 +123,98 @@ CSS
 
 #CloseBtn:active {
     background-color: rgb(130, 32, 40);
+}
+
+/* ===== 스테이지 클리어 팝업 ===== */
+#clear-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(6, 10, 18, 0.72);
+}
+
+#clear-panel {
+    width: 470px;
+    padding: 34px 38px;
+    align-items: center;
+    background-color: rgba(214, 178, 102, 0.97);
+    border-width: 6px;
+    border-top-color: rgb(154, 102, 52);
+    border-left-color: rgb(138, 88, 44);
+    border-right-color: rgb(88, 54, 26);
+    border-bottom-color: rgb(66, 38, 18);
+    border-radius: 10px;
+}
+
+#ClearTitleText {
+    font-size: 36px;
+    -unity-font-style: bold;
+    color: rgb(62, 36, 14);
+    text-shadow: 0px 2px 0px rgba(252, 232, 174, 0.75);
+    margin-bottom: 8px;
+}
+
+#ClearSubText {
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: rgb(98, 60, 26);
+    margin-bottom: 26px;
+}
+
+#clear-buttons {
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+}
+
+#clear-buttons > Button {
+    height: 52px;
+    min-width: 165px;
+    margin: 0 8px;
+    border-width: 3px;
+    border-radius: 6px;
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: rgb(255, 246, 224);
+    text-shadow: 1px 2px 1px rgba(46, 24, 8, 0.85);
+    transition-property: scale, background-color, border-color;
+    transition-duration: 0.12s;
+}
+
+#clear-buttons > Button:hover {
+    scale: 1.05 1.05;
+}
+
+#clear-buttons > Button:active {
+    scale: 0.96 0.96;
+}
+
+#NextStageBtn {
+    background-color: rgb(196, 88, 24);
+    border-top-color: rgb(246, 206, 118);
+    border-left-color: rgb(232, 168, 78);
+    border-right-color: rgb(118, 52, 14);
+    border-bottom-color: rgb(86, 36, 10);
+}
+
+#NextStageBtn:hover {
+    background-color: rgb(218, 104, 34);
+    border-top-color: rgb(255, 228, 152);
+}
+
+#ClearTitleBtn {
+    background-color: rgb(116, 74, 38);
+    border-top-color: rgb(218, 180, 112);
+    border-left-color: rgb(194, 148, 86);
+    border-right-color: rgb(74, 44, 20);
+    border-bottom-color: rgb(56, 32, 14);
+}
+
+#ClearTitleBtn:hover {
+    background-color: rgb(138, 90, 48);
+    border-top-color: rgb(240, 208, 140);
 }

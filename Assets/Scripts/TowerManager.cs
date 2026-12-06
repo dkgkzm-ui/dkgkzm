@@ -137,6 +137,8 @@ public class TowerManager : MonoBehaviour
     }
     void Update()
     {
+        if (StageClearManager.IsClearPanelOpen) return;
+
         if (Input.GetMouseButtonDown(0))
         {
             //타워 건설

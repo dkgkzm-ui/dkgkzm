@@ -130,7 +130,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   maxHP: 15
   animPrefix: fox
-  fadeSpeed: 0.1
+  fadeSpeed: 3
 --- !u!95 &4421448334812916619
 Animator:
   serializedVersion: 7

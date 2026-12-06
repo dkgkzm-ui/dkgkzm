@@ -175,7 +175,7 @@ Transform:
   m_GameObject: {fileID: 63317993}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.3, y: -0.4, z: 0}
+  m_LocalPosition: {x: -8.3, y: -0.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -206,7 +206,7 @@ Transform:
   m_GameObject: {fileID: 64492017}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.5, y: -0.5, z: 0}
+  m_LocalPosition: {x: -9.5, y: -0.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -343,6 +343,58 @@ Transform:
   - {fileID: 1150690203}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &143259254
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 143259256}
+  - component: {fileID: 143259255}
+  m_Layer: 0
+  m_Name: StageClearManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &143259255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 143259254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cce924aa2f304a9489b50c41f60408aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StageClearManager
+  panelRenderer: {fileID: 94869595}
+  spawner: {fileID: 193960646}
+  nextSceneName: Stage2
+  titleSceneName: Title
+  firstStageSceneName: Stage1
+  clearTitleText: STAGE 1 CLEAR!
+  clearSubText: 'Next: Volcano Stage'
+  clearPopupDelay: 0.8
+--- !u!4 &143259256
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 143259254}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &193960645
 GameObject:
   m_ObjectHideFlags: 0
@@ -386,6 +438,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 6239289738015402704, guid: 512d246dfc0b4d5498be32dd2319ecc9, type: 3}
   spawnInterval: 1.5
   maxSpawnCount: 10
+  bossPrefab: {fileID: 6239289738015402704, guid: 04382ae256f91af4291bdb87fc943c1c, type: 3}
+  bossSpawnDelay: 2
 --- !u!4 &193960647
 Transform:
   m_ObjectHideFlags: 0
@@ -8783,7 +8837,7 @@ Transform:
   m_GameObject: {fileID: 1991852119}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8, y: 3.3, z: 0}
+  m_LocalPosition: {x: -8, y: 3.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8801,3 +8855,4 @@ SceneRoots:
   - {fileID: 1410712688}
   - {fileID: 94869596}
   - {fileID: 451562429}
+  - {fileID: 143259256}

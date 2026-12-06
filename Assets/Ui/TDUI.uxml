@@ -7,5 +7,15 @@
             <ui:Button text="Sell" name="SellBtn" style="background-color: rgb(144, 130, 82); border-left-color: rgb(86, 154, 214); border-right-color: rgb(86, 154, 214); border-top-color: rgb(86, 154, 214); border-bottom-color: rgb(86, 154, 214);"/>
             <ui:Button text="X" name="CloseBtn" style="background-color: rgb(192, 39, 21); border-left-color: rgb(77, 138, 255); border-right-color: rgb(77, 138, 255); border-top-color: rgb(77, 138, 255); border-bottom-color: rgb(77, 138, 255); width: 5px; height: 50px; opacity: 1; background-size: 100% 100%;"/>
         </ui:VisualElement>
+        <ui:VisualElement name="clear-overlay" style="display: none;">
+            <ui:VisualElement name="clear-panel">
+                <ui:Label text="STAGE CLEAR!" name="ClearTitleText" />
+                <ui:Label text="All enemies defeated!" name="ClearSubText" />
+                <ui:VisualElement name="clear-buttons">
+                    <ui:Button text="NEXT STAGE" name="NextStageBtn" />
+                    <ui:Button text="TITLE" name="ClearTitleBtn" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

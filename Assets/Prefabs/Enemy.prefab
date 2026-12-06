@@ -130,7 +130,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   maxHP: 10
   animPrefix: slime
-  fadeSpeed: 2
+  fadeSpeed: 3
 --- !u!95 &4421448334812916619
 Animator:
   serializedVersion: 7

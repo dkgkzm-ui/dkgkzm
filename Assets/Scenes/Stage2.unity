@@ -381,7 +381,9 @@ MonoBehaviour:
   - {fileID: 1150690202}
   enemyPrefab: {fileID: 6239289738015402704, guid: ef2e46f709112284ca2b24eabf80d636, type: 3}
   spawnInterval: 1.5
-  maxSpawnCount: 10
+  maxSpawnCount: 15
+  bossPrefab: {fileID: 6239289738015402704, guid: f2b055a1c3d44e6f8a91b2c3d4e50030, type: 3}
+  bossSpawnDelay: 2
 --- !u!4 &193960647
 Transform:
   m_ObjectHideFlags: 0
@@ -2454,6 +2456,58 @@ Transform:
   m_Children:
   - {fileID: 1035155338}
   - {fileID: 1795329979}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &507957313
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 507957315}
+  - component: {fileID: 507957314}
+  m_Layer: 0
+  m_Name: StageClearManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &507957314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 507957313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cce924aa2f304a9489b50c41f60408aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StageClearManager
+  panelRenderer: {fileID: 94869595}
+  spawner: {fileID: 193960646}
+  nextSceneName: Stage3
+  titleSceneName: Title
+  firstStageSceneName: Stage1
+  clearTitleText: STAGE 2 CLEAR!
+  clearSubText: 'Next: Dragon Palace Stage'
+  clearPopupDelay: 0.8
+--- !u!4 &507957315
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 507957313}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &519420028
@@ -7633,3 +7687,4 @@ SceneRoots:
   - {fileID: 1410712688}
   - {fileID: 94869596}
   - {fileID: 451562429}
+  - {fileID: 507957315}

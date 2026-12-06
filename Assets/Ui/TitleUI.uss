@@ -1,0 +1,211 @@
+#title-root {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(6, 10, 18, 0.42);
+    -unity-font: url("Fonts/NotoSerifKR.ttf");
+}
+
+/* ===== 공통 실버 메탈 이중 베벨 프레임 (순수 CSS로 노란 틴트 오류 원천 차단) ===== */
+.silver-frame-outer {
+    position: relative;
+    background-color: rgb(16, 20, 28);
+    border-width: 4px;
+    border-top-color: rgb(244, 248, 255);
+    border-left-color: rgb(224, 232, 244);
+    border-right-color: rgb(124, 134, 152);
+    border-bottom-color: rgb(96, 106, 124);
+    border-radius: 3px;
+    padding: 3px;
+}
+
+.silver-frame-inner {
+    background-color: rgba(5, 7, 12, 0.95);
+    border-width: 2px;
+    border-top-color: rgb(96, 106, 124);
+    border-left-color: rgb(112, 122, 140);
+    border-right-color: rgb(214, 222, 236);
+    border-bottom-color: rgb(232, 238, 248);
+    align-items: stretch;
+    justify-content: center;
+}
+
+/* 4개 모서리 실버 메탈 리벳 장식 */
+.silver-rivet {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: rgb(206, 214, 228);
+    border-width: 2px;
+    border-top-color: rgb(255, 255, 255);
+    border-left-color: rgb(242, 246, 255);
+    border-right-color: rgb(88, 98, 116);
+    border-bottom-color: rgb(68, 76, 92);
+    border-radius: 2px;
+}
+
+.rivet-tl { left: -6px; top: -6px; }
+.rivet-tr { right: -6px; top: -6px; }
+.rivet-bl { left: -6px; bottom: -6px; }
+.rivet-br { right: -6px; bottom: -6px; }
+
+/* 상단 타이틀 영역 */
+#title-header {
+    margin-bottom: 24px;
+}
+
+.title-inner {
+    padding: 14px 42px;
+    align-items: center;
+}
+
+#game-title {
+    font-size: 44px;
+    -unity-font-style: bold;
+    color: rgb(248, 250, 255);
+    letter-spacing: 6px;
+    text-shadow: 2px 3px 2px rgba(0, 0, 0, 0.95);
+}
+
+#retro-menu-wrapper {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+#retro-menu-box {
+    width: 480px;
+}
+
+.menu-inner {
+    padding: 18px 24px;
+}
+
+/* 각 메뉴 항목: 배경 투명, 선택 시에만 실버 메탈 테두리 */
+.retro-item {
+    height: 54px;
+    margin: 3px 0;
+    padding: 0 18px;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 3px;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 0px;
+    color: rgb(245, 245, 248);
+    font-size: 27px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    -unity-text-align: middle-center;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.95);
+}
+
+.retro-item:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.retro-item:active {
+    background-color: rgba(215, 226, 244, 0.16);
+}
+
+/* 선택/호버된 항목: 실버 메탈 입체 테두리 */
+.retro-item--selected {
+    border-top-color: rgb(242, 246, 255);
+    border-left-color: rgb(224, 232, 244);
+    border-right-color: rgb(142, 152, 170);
+    border-bottom-color: rgb(116, 126, 146);
+    background-color: rgba(210, 224, 245, 0.08);
+    color: rgb(255, 255, 255);
+}
+
+.retro-item--disabled {
+    color: rgba(130, 136, 150, 0.48);
+}
+
+/* 우측 흰 장갑 픽셀 손가락 포인터 (128x128 Texture2D 직접 참조) */
+#hand-cursor {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    right: -14px;
+    top: 30px;
+    background-image: url("project://database/Assets/Ui/Retro_HandCursor.png?fileID=2800000&guid=37c75c9fd8124114498bc427643fdf28&type=3#Retro_HandCursor");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* ===== 환경 설정 팝업 ===== */
+#settings-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.72);
+    display: none;
+}
+
+#settings-panel {
+    width: 460px;
+}
+
+.settings-inner {
+    padding: 24px 30px;
+}
+
+#settings-title {
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    letter-spacing: 6px;
+    -unity-text-align: middle-center;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(176, 188, 206);
+}
+
+.setting-row {
+    margin-bottom: 20px;
+}
+
+.setting-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.setting-toggle-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-label {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: rgb(242, 244, 248);
+}
+
+.setting-value {
+    font-size: 20px;
+    color: rgb(220, 232, 248);
+}
+
+.retro-close-btn {
+    margin-top: 10px;
+    height: 48px;
+    font-size: 22px;
+    border-top-color: rgb(242, 246, 255);
+    border-left-color: rgb(224, 232, 244);
+    border-right-color: rgb(142, 152, 170);
+    border-bottom-color: rgb(116, 126, 146);
+    background-color: rgba(210, 224, 245, 0.06);
+}
+
+.retro-close-btn:hover {
+    background-color: rgba(210, 224, 245, 0.18);
+}
