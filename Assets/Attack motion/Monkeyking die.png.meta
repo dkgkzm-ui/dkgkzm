@@ -1,0 +1,506 @@
+fileFormatVersion: 2
+guid: 699ac2444985e16439de8b66737f21b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3032421451510843817
+    second: Monkeyking die_0
+  - first:
+      213: -1852297085351729035
+    second: Monkeyking die_1
+  - first:
+      213: -2064718055153642765
+    second: Monkeyking die_2
+  - first:
+      213: 6024630688497270497
+    second: Monkeyking die_3
+  - first:
+      213: -8996277369806580061
+    second: Monkeyking die_4
+  - first:
+      213: -8905261420738399224
+    second: Monkeyking die_5
+  - first:
+      213: 4267206029970364458
+    second: Monkeyking die_6
+  - first:
+      213: 5902272051724322176
+    second: Monkeyking die_7
+  - first:
+      213: 2636151607466742035
+    second: Monkeyking die_8
+  - first:
+      213: 9057170086442568240
+    second: Monkeyking die_9
+  - first:
+      213: 7809460473188869974
+    second: Monkeyking die_10
+  - first:
+      213: 8172904282407342906
+    second: Monkeyking die_11
+  - first:
+      213: 1868954409802754409
+    second: Monkeyking die_12
+  - first:
+      213: -821295849525817319
+    second: Monkeyking die_13
+  - first:
+      213: 4798942272664913441
+    second: Monkeyking die_14
+  - first:
+      213: 3316096007826423220
+    second: Monkeyking die_15
+  - first:
+      213: -531737013586570275
+    second: Monkeyking die_16
+  - first:
+      213: 370642104227209788
+    second: Monkeyking die_17
+  - first:
+      213: 4147391915922293061
+    second: Monkeyking die_18
+  - first:
+      213: 7991196650093724880
+    second: Monkeyking die_19
+  - first:
+      213: 8239582859422981336
+    second: Monkeyking die_20
+  - first:
+      213: -8971895966798978887
+    second: Monkeyking die_21
+  - first:
+      213: 8415214789814512931
+    second: Monkeyking die_22
+  - first:
+      213: -2117328055115756257
+    second: Monkeyking die_23
+  - first:
+      213: 3767592622639259343
+    second: Monkeyking die_24
+  - first:
+      213: 8144062357993092017
+    second: Monkeyking die_25
+  - first:
+      213: -1024168520819198778
+    second: Monkeyking die_26
+  - first:
+      213: -2850260430338483619
+    second: Monkeyking die_27
+  - first:
+      213: -8003532215653457596
+    second: Monkeyking die_28
+  - first:
+      213: -7805835830714444548
+    second: Monkeyking die_29
+  - first:
+      213: -5807525952031683935
+    second: Monkeyking die_30
+  - first:
+      213: 5646532604882958429
+    second: Monkeyking die_31
+  - first:
+      213: 8932967191230478665
+    second: Monkeyking die_32
+  - first:
+      213: -1465064028047457950
+    second: Monkeyking die_33
+  - first:
+      213: -4684746727331416345
+    second: Monkeyking die_34
+  - first:
+      213: 2240044135755041126
+    second: Monkeyking die_35
+  - first:
+      213: -1587329455113117633
+    second: Monkeyking die_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Monkeyking die_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 683
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a904926e33551a20800000000000000
+      internalID: 3032421451510843817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 683
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5786e116d915b46e0800000000000000
+      internalID: -1852297085351729035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 683
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f25b314ed5a853e0800000000000000
+      internalID: -2064718055153642765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 683
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eefbcaf0b9cb9350800000000000000
+      internalID: 6024630688497270497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a61bcf756dc62380800000000000000
+      internalID: -8996277369806580061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_5
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 342
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804b5e08be72a6480800000000000000
+      internalID: -8905261420738399224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 342
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc28ed3e754f434e9b72a95c241a3ab
+      internalID: 4267206029970364458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_7
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 342
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb87c29b13d5b2c48bb94020ebaae0cd
+      internalID: 5902272051724322176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa45f87cbdcc8484e84c0d4e46f0f434
+      internalID: 2636151607466742035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d808df6f50b4c7b4da3e109f9ebe9364
+      internalID: 9057170086442568240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c6f090f3fe06741bb177fff5aad1f3
+      internalID: 7809460473188869974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monkeyking die_11
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ef3b72da336804cbcd6e916e469b0a
+      internalID: 8172904282407342906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e075b84f10497604b8c683ebd9bcdcd2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":384.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Monkeyking die_0: 3032421451510843817
+      Monkeyking die_1: -1852297085351729035
+      Monkeyking die_10: 7809460473188869974
+      Monkeyking die_11: 8172904282407342906
+      Monkeyking die_2: -2064718055153642765
+      Monkeyking die_3: 6024630688497270497
+      Monkeyking die_4: -8996277369806580061
+      Monkeyking die_5: -8905261420738399224
+      Monkeyking die_6: 4267206029970364458
+      Monkeyking die_7: 5902272051724322176
+      Monkeyking die_8: 2636151607466742035
+      Monkeyking die_9: 9057170086442568240
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
