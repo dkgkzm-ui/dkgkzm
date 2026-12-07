@@ -7,6 +7,8 @@ public class EnemyHealth : MonoBehaviour
     public int maxHP = 10;
     int currentHp = 0;
 
+    Transform hpFill;
+
     public string animPrefix = "slime";
     //얻어 맞는 메서드
     //죽는 메서드
@@ -20,6 +22,8 @@ public class EnemyHealth : MonoBehaviour
     void Start()
     {
         currentHp = maxHP;
+        hpFill = transform.Find("HpBar/Fill");  //자식 오브젝트 검색
+        UpdateHPBar();
         sr = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
         enemyMove = GetComponent<EnemyMove>();
@@ -29,6 +33,7 @@ public class EnemyHealth : MonoBehaviour
         if (isDead == true) return;
 
         currentHp -= dmg;
+        UpdateHPBar();
         if (currentHp<=0)
         {
             Die();
@@ -36,6 +41,8 @@ public class EnemyHealth : MonoBehaviour
     }
     void Die()
     {
+        Gamemanager.instance.Kill(20);
+        Destroy(gameObject);
         isDead = true;
 
         gameObject.tag = "Untagged";
@@ -51,6 +58,13 @@ public class EnemyHealth : MonoBehaviour
         }
     }
     
+    void UpdateHPBar()
+    {
+        if (hpFill == null) return;
+        float percent = (float)currentHp / maxHP;
+        hpFill.localScale = new Vector3(percent, hpFill.localScale.y, 1.0f);
+        hpFill.localPosition = new Vector3((percent - 1f) * 0.5f, hpFill.localPosition.y, 0);
+    }
     
     void Update()
     {

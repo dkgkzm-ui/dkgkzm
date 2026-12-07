@@ -125,96 +125,187 @@ CSS
     background-color: rgb(130, 32, 40);
 }
 
-/* ===== 스테이지 클리어 팝업 ===== */
-#clear-overlay {
+/* ===== 상단 좌측 상태 바 (Topbar) ===== */
+#Topbar {
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    flex-grow: 0; /* UXML 인라인 flex-grow: 1 덮어쓰기 */
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgba(18, 22, 33, 0.92);
+    border-width: 2px;
+    border-color: rgba(212, 175, 55, 0.75);
+    border-radius: 6px;
+}
+
+/* Topbar 내부 레이블 공통 스타일 */
+#Topbar > Label {
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    margin-right: 18px;
+    padding-right: 18px;
+    border-right-width: 1px;
+    border-right-color: rgba(255, 255, 255, 0.15);
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.85);
+}
+
+/* 마지막 레이블(EnemyText)은 우측 여백 및 구분선 제거 */
+#EnemyText {
+    margin-right: 0;
+    padding-right: 0;
+    border-right-width: 0;
+    color: rgb(255, 130, 130); /* 적군: 라이트 레드 */
+}
+
+/* 개별 레이블 포인트 컬러 */
+#GoldText {
+    color: rgb(255, 215, 90);  /* 골드: 밝은 황금색 */
+}
+
+#LifeText {
+    color: rgb(110, 235, 165); /* 라이프: 에메랄드 민트 */
+}
+
+    /* ===== 결과 팝업 (모달 스타일) ===== */
+#ResultPanel {
     position: absolute;
     left: 0;
     top: 0;
     right: 0;
     bottom: 0;
+    flex-grow: 0;
     justify-content: center;
     align-items: center;
-    background-color: rgba(6, 10, 18, 0.72);
+    background-color: rgba(6, 10, 18, 0.78); /* 뒷배경 어둡게 가림 (모달 딤 처리) */
 }
 
-#clear-panel {
-    width: 470px;
-    padding: 34px 38px;
+/* 팝업 박스 역할을 하는 ResultText */
+#ResultText {
+    width: 440px;
+    padding: 36px 32px 28px 32px;
+    background-color: rgba(18, 22, 33, 0.96);
+    border-width: 2px;
+    border-color: rgba(212, 175, 55, 0.85);
+    border-radius: 12px;
+
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    color: rgb(255, 215, 90);
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+
+    /* 내부 버튼(RestartBtn)을 아래쪽에 배치하기 위한 설정 */
+    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
-    background-color: rgba(214, 178, 102, 0.97);
-    border-width: 6px;
-    border-top-color: rgb(154, 102, 52);
-    border-left-color: rgb(138, 88, 44);
-    border-right-color: rgb(88, 54, 26);
-    border-bottom-color: rgb(66, 38, 18);
-    border-radius: 10px;
+    min-height: 220px;
 }
 
-#ClearTitleText {
-    font-size: 36px;
-    -unity-font-style: bold;
-    color: rgb(62, 36, 14);
-    text-shadow: 0px 2px 0px rgba(252, 232, 174, 0.75);
-    margin-bottom: 8px;
-}
-
-#ClearSubText {
-    font-size: 16px;
-    -unity-font-style: bold;
-    color: rgb(98, 60, 26);
-    margin-bottom: 26px;
-}
-
-#clear-buttons {
-    flex-direction: row;
-    justify-content: center;
-    width: 100%;
-}
-
-#clear-buttons > Button {
-    height: 52px;
-    min-width: 165px;
-    margin: 0 8px;
-    border-width: 3px;
+/* 재시작 버튼 */
+#RestartBtn {
+    width: 180px;
+    height: 50px;
+    margin-top: 68px;
+    background-color: rgb(28, 138, 84);
+    border-width: 2px;
+    border-color: rgb(72, 219, 146);
     border-radius: 6px;
+
     font-size: 16px;
     -unity-font-style: bold;
-    color: rgb(255, 246, 224);
-    text-shadow: 1px 2px 1px rgba(46, 24, 8, 0.85);
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
     transition-property: scale, background-color, border-color;
     transition-duration: 0.12s;
 }
 
-#clear-buttons > Button:hover {
+#RestartBtn:hover {
+    scale: 1.05 1.05;
+    background-color: rgb(36, 168, 103);
+    border-color: rgb(140, 255, 196);
+}
+
+#RestartBtn:active {
+    scale: 0.96 0.96;
+    background-color: rgb(20, 105, 63);
+}
+
+/* 팝업 박스 역할을 하는 ResultText */
+#ResultText {
+    width: 440px;
+    padding: 36px 32px 28px 32px;
+    background-color: rgba(18, 22, 33, 0.96);
+    border-width: 2px;
+    border-color: rgba(212, 175, 55, 0.85);
+    border-radius: 12px;
+
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    color: rgb(255, 215, 90);
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+
+    /* 버튼 2개를 하단에 가로로 나란히 정렬 */
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    min-height: 220px;
+}
+
+/* 결과 팝업 내부 버튼 공통 스타일 */
+#ResultText > Button {
+    width: 170px;
+    height: 50px;
+    margin: 76px 8px 0 8px;
+    border-width: 2px;
+    border-radius: 6px;
+
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
+    transition-property: scale, background-color, border-color;
+    transition-duration: 0.12s;
+}
+
+#ResultText > Button:hover {
     scale: 1.05 1.05;
 }
 
-#clear-buttons > Button:active {
+#ResultText > Button:active {
     scale: 0.96 0.96;
 }
 
-#NextStageBtn {
-    background-color: rgb(196, 88, 24);
-    border-top-color: rgb(246, 206, 118);
-    border-left-color: rgb(232, 168, 78);
-    border-right-color: rgb(118, 52, 14);
-    border-bottom-color: rgb(86, 36, 10);
+/* 1. 재시작 버튼 (골드 / 앰버 테마) */
+#RestartBtn {
+    background-color: rgb(184, 118, 24);
+    border-color: rgb(255, 196, 77);
 }
 
-#NextStageBtn:hover {
-    background-color: rgb(218, 104, 34);
-    border-top-color: rgb(255, 228, 152);
+#RestartBtn:hover {
+    background-color: rgb(214, 140, 32);
+    border-color: rgb(255, 224, 140);
 }
 
-#ClearTitleBtn {
-    background-color: rgb(116, 74, 38);
-    border-top-color: rgb(218, 180, 112);
-    border-left-color: rgb(194, 148, 86);
-    border-right-color: rgb(74, 44, 20);
-    border-bottom-color: rgb(56, 32, 14);
+#RestartBtn:active {
+    background-color: rgb(145, 92, 16);
 }
 
-#ClearTitleBtn:hover {
-    background-color: rgb(138, 90, 48);
-    border-top-color: rgb(240, 208, 140);
+/* 2. 다음 스테이지 버튼 (에메랄드 그린 테마) */
+#NextBtn {
+    background-color: rgb(28, 138, 84);
+    border-color: rgb(72, 219, 146);
+}
+
+#NextBtn:hover {
+    background-color: rgb(36, 168, 103);
+    border-color: rgb(140, 255, 196);
+}
+
+#NextBtn:active {
+    background-color: rgb(20, 105, 63);
 }

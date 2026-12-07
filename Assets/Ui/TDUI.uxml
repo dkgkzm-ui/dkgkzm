@@ -1,21 +1,22 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/Ui/TDUSS.uss?fileID=7433441132597879392&amp;guid=89f78d8db4f73ec47ad97e541d92ef71&amp;type=3#TDUSS"/>
     <ui:VisualElement name="root" picking-mode="Ignore" style="flex-grow: 1;">
-        <ui:VisualElement name="panel" style="flex-grow: 1; top: 970px; left: 625px; background-color: rgba(14, 12, 12, 0.92);">
-            <ui:Label text="Tower LV1" name="infoText"/>
-            <ui:Button text="Upgrade" name="UpgradeBtn" style="background-color: rgb(28, 105, 138); border-left-color: rgb(72, 127, 219); border-right-color: rgb(72, 127, 219); border-top-color: rgb(72, 127, 219); border-bottom-color: rgb(72, 127, 219);"/>
-            <ui:Button text="Sell" name="SellBtn" style="background-color: rgb(144, 130, 82); border-left-color: rgb(86, 154, 214); border-right-color: rgb(86, 154, 214); border-top-color: rgb(86, 154, 214); border-bottom-color: rgb(86, 154, 214);"/>
-            <ui:Button text="X" name="CloseBtn" style="background-color: rgb(192, 39, 21); border-left-color: rgb(77, 138, 255); border-right-color: rgb(77, 138, 255); border-top-color: rgb(77, 138, 255); border-bottom-color: rgb(77, 138, 255); width: 5px; height: 50px; opacity: 1; background-size: 100% 100%;"/>
+        <ui:VisualElement name="Topbar" style="flex-grow: 1; align-self: center;">
+            <ui:Label text="Gold" name="GoldText"/>
+            <ui:Label text="Life" name="LifeText"/>
+            <ui:Label text="Enemy" name="EnemyText" style="color: rgb(212, 117, 17);"/>
         </ui:VisualElement>
-        <ui:VisualElement name="clear-overlay" style="display: none;">
-            <ui:VisualElement name="clear-panel">
-                <ui:Label text="STAGE CLEAR!" name="ClearTitleText" />
-                <ui:Label text="All enemies defeated!" name="ClearSubText" />
-                <ui:VisualElement name="clear-buttons">
-                    <ui:Button text="NEXT STAGE" name="NextStageBtn" />
-                    <ui:Button text="TITLE" name="ClearTitleBtn" />
-                </ui:VisualElement>
-            </ui:VisualElement>
+        <ui:VisualElement name="panel" style="flex-grow: 1; top: 970px; left: 625px; background-color: rgba(14, 12, 12, 0.92); border-left-color: rgba(237, 248, 245, 0.75); border-right-color: rgba(237, 248, 245, 0.75); border-top-color: rgba(237, 248, 245, 0.75); border-bottom-color: rgba(237, 248, 245, 0.75); border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px;">
+            <ui:Label text="Tower LV1" name="infoText" style="align-items: stretch; justify-content: flex-start; align-self: center; background-color: rgb(12, 140, 3); font-size: 20px;"/>
+            <ui:Button text="Upgrade" name="UpgradeBtn" style="background-color: rgb(180, 83, 83); border-left-color: rgb(168, 168, 168); border-right-color: rgb(168, 168, 168); border-top-color: rgb(168, 168, 168); border-bottom-color: rgb(168, 168, 168);"/>
+            <ui:Button text="Sell" name="SellBtn" style="background-color: rgb(82, 115, 144); border-left-color: rgb(178, 175, 175); border-right-color: rgb(178, 175, 175); border-top-color: rgb(178, 175, 175); border-bottom-color: rgb(178, 175, 175);"/>
+            <ui:Button text="X" name="CloseBtn" style="background-color: rgb(192, 42, 21); border-left-color: rgb(238, 238, 238); border-right-color: rgb(238, 238, 238); border-top-color: rgb(238, 238, 238); border-bottom-color: rgb(238, 238, 238); width: 20px; height: 50px; opacity: 1; background-size: 100% 100%; border-top-width: 1px; border-left-width: 1px; border-bottom-width: 1px; border-right-width: 1px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="ResultPanel" style="flex-grow: 1;">
+            <ui:Label text="Label" name="ResultText" style="color: rgb(120, 77, 20); border-left-color: rgba(23, 22, 24, 0.85); border-right-color: rgba(23, 22, 24, 0.85); border-top-color: rgba(23, 22, 24, 0.85); border-bottom-color: rgba(23, 22, 24, 0.85); border-bottom-width: 0; border-left-width: 0; border-top-width: 0; border-right-width: 0;">
+                <ui:Button text="Restart" name="RestartBtn" style="background-color: rgb(152, 32, 123); -unity-text-align: middle-center; white-space: normal; border-bottom-width: 0; border-left-width: 0; border-right-width: 0; border-top-width: 0; border-left-color: rgb(7, 7, 7); border-right-color: rgb(7, 7, 7); border-top-color: rgb(7, 7, 7); border-bottom-color: rgb(7, 7, 7);"/>
+                <ui:Button text="NextStage" name="NextBtn" style="border-bottom-width: 0; border-left-width: 0; border-right-width: 0; border-top-width: 0; border-left-color: rgb(14, 14, 14); border-right-color: rgb(14, 14, 14); border-top-color: rgb(14, 14, 14); border-bottom-color: rgb(14, 14, 14);"/>
+            </ui:Label>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

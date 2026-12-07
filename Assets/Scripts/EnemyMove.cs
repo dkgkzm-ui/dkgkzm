@@ -13,6 +13,7 @@ public class EnemyMove : MonoBehaviour
     string currentAnim = "";
 
     public string animPrefix = "slime";
+    public bool isBoss = false;
     void Start()
     {
         anim = GetComponent<Animator>();
@@ -40,7 +41,9 @@ public class EnemyMove : MonoBehaviour
             currentIndex++;
             if (currentIndex>= WP.Length)
             {
-                Debug.Log("적이 목적지 도달");
+
+                int damage = isBoss ? Gamemanager.instance.life : 1;
+                Gamemanager.instance.LoseLife(damage);
                 Destroy(gameObject);//소문자 게임 오브젝트는 배우를 뜻함
             }
         }

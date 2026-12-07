@@ -16,8 +16,10 @@ public class Spawner : MonoBehaviour
 
     [Header("Boss Wave (보스를 넣지 않으면 일반 웨이브만 진행)")]
     public GameObject bossPrefab;        // 마지막에 등장할 보스 프리팹
-    public float bossSpawnDelay = 2.0f;  // 일반 적 스폰 종료 후 보스 등장 대기 시간
+    public float bossSpawnDelay = 16.0f;  // 일반 적 스폰 종료 후 보스 등장 대기 시간
     bool bossSpawned = false;
+
+    float BossspawnTimer = 0;
 
     // 보스가 지정되어 있으면 보스까지 스폰되어야 웨이브 완료로 인정
     public bool IsSpawnFinished => spawnCount >= maxSpawnCount && (bossPrefab == null || bossSpawned);
@@ -45,12 +47,12 @@ public class Spawner : MonoBehaviour
         // 2단계: 보스 웨이브 (bossPrefab이 지정된 경우 마지막에 1마리 등장)
         if (bossPrefab != null && !bossSpawned)
         {
-            spawnTimer += Time.deltaTime;
-            if (spawnTimer >= bossSpawnDelay)
+            BossspawnTimer += Time.deltaTime;
+            if (BossspawnTimer >= bossSpawnDelay)
             {
                 SpawnEnemy(bossPrefab);
                 bossSpawned = true;
-                spawnTimer = 0f;
+                BossspawnTimer = 0f;
                 Debug.Log("보스 몬스터 등장!");
             }
         }

@@ -78,7 +78,19 @@ public class TowerManager : MonoBehaviour
 
     void TowerUpgrade()
     {
+        if (selectedTower == null) return;
+
         TowerUpgrade upgrade = selectedTower.GetComponent<TowerUpgrade>();
+
+        if (upgrade.level >= upgrade.maxLevel)
+        {
+            InfoText();
+            return;
+        }
+        if (!Gamemanager.instance.BuyGold(30))
+        {
+            return;
+        }
         if (upgrade.level == 1 && towerLv2Prefab != null)
         {
 
@@ -126,6 +138,7 @@ public class TowerManager : MonoBehaviour
 
     void Sell()
     {
+        Gamemanager.instance.AddGold(30);
         placedTowers.Remove(selectedCellpos);
         Destroy(selectedTower);
         selectedTower = null;
@@ -137,7 +150,7 @@ public class TowerManager : MonoBehaviour
     }
     void Update()
     {
-        if (StageClearManager.IsClearPanelOpen) return;
+        if (Gamemanager.instance != null && Gamemanager.instance.isGameOver) return;
 
         if (Input.GetMouseButtonDown(0))
         {
@@ -167,6 +180,10 @@ public class TowerManager : MonoBehaviour
             SelectTower(cellPos, placedTowers[cellPos]);
             return;
             
+        }
+        if (Gamemanager.instance.BuyGold(60)== false)
+        {
+            return;
         }
         Vector3 center = buildable.GetCellCenterWorld(cellPos);// 해당 칸이 가지고 있는 중앙 좌표값
         GameObject newTower = Instantiate(towerPrefab, center+towerOffset, towerPrefab.transform.rotation);
