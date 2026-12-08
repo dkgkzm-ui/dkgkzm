@@ -16,6 +16,8 @@ public class MainMenuManager : MonoBehaviour
 
     Button stage5Btn;
 
+    Button stage6Btn;
+
     
 
     Button quitBtn;
@@ -31,6 +33,7 @@ public class MainMenuManager : MonoBehaviour
         stage3Btn = root.Q<Button>("Stage3Btn");
         stage4Btn = root.Q<Button>("Stage4Btn");
         stage5Btn = root.Q<Button>("Stage5Btn");
+        stage6Btn = root.Q<Button>("Stage6Btn");
         quitBtn = root.Q<Button>("QuitBtn");
 
         stage1Btn.clicked += Stage1;
@@ -38,6 +41,7 @@ public class MainMenuManager : MonoBehaviour
         stage3Btn.clicked += Stage3;
         stage4Btn.clicked += Stage4;
         stage5Btn.clicked += Stage5;
+        stage6Btn.clicked += Stage6;
         quitBtn.clicked += Quit;
 
         int cleared = SaveManager.LoadSave();
@@ -69,6 +73,12 @@ public class MainMenuManager : MonoBehaviour
             stage5Btn.SetEnabled(true);
         }
         else stage5Btn.SetEnabled(false);
+        if(cleared >= 5)
+        
+        {
+           stage6Btn.SetEnabled(true);
+        }
+        else stage6Btn.SetEnabled(false);
 
 
 
@@ -107,6 +117,10 @@ public class MainMenuManager : MonoBehaviour
     void Stage5()
     {
         LoadStage("Stage5");
+    }
+    void Stage6()
+    {
+        LoadStage("Stage6");
     }
     void LoadStage(string sceneName)
     {

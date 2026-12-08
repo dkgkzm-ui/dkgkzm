@@ -5,54 +5,79 @@
 /* 전체 배경 컨테이너 */
 #root {
     flex-grow: 1;
-    justify-content: center;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
     background-image: url("project://database/Assets/Ui/Title_BG.png");
     -unity-background-scale-mode: scale-and-crop;
-    padding: 40px;
+    padding-top: 48px;
+    padding-bottom: 28px;
+    padding-left: 40px;
+    padding-right: 40px;
 }
 
-/* 게임 타이틀 텍스트 */
+/* 게임 타이틀 텍스트 (상단 중앙) */
 #TitleText {
-    font-size: 56px;
+    font-size: 62px;
     -unity-font-style: bold;
     -unity-text-align: middle-center;
-    color: rgb(255, 215, 90);
-    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.9);
-    margin-bottom: 42px;
+    color: rgb(255, 206, 62);
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: rgb(28, 18, 8);
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.85);
     letter-spacing: 3px;
+    margin-top: 0px;
+    margin-bottom: 0px;
 }
 
-/* 스테이지 버튼들을 감싸는 중앙 패널 */
+/* 스테이지 버튼들을 감싸는 중앙 가로형 레트로 프레임 패널 (1행 5개 + 2행 중앙 정렬) */
 #StagePanel {
     flex-grow: 0;
+    flex-shrink: 0;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    width: 680px;
-    padding: 32px 28px;
-    background-color: rgba(18, 22, 33, 0.94);
-    border-width: 2px;
-    border-color: rgba(212, 175, 55, 0.8);
-    border-radius: 14px;
-    margin-bottom: 36px;
+    align-content: center;
+    width: 860px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 44px;
+    padding-right: 44px;
+    background-image: url("project://database/Assets/Ui/Retrro_Frame.png?fileID=2800000&guid=00d92cfb18efce243bf9ccd731c44ab7&type=3#Retrro_Frame");
+    -unity-slice-left: 16;
+    -unity-slice-right: 16;
+    -unity-slice-top: 16;
+    -unity-slice-bottom: 16;
+    -unity-slice-scale: 2px;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0px;
+    border-radius: 0px;
+    margin-top: -10px;
+    margin-bottom: 0px;
 }
 
-/* 스테이지 버튼 공통 스타일 (Stage1Btn ~ Stage4Btn) */
+/* 스테이지 버튼 공통 스타일 (Stage1Btn ~ Stage6Btn) */
 #StagePanel > Button {
-    width: 280px;
-    height: 76px;
-    margin: 10px;
-    background-color: rgb(28, 36, 54);
+    width: 140px;
+    height: 48px;
+    margin-top: 7px;
+    margin-bottom: 7px;
+    margin-left: 6px;
+    margin-right: 6px;
+    background-color: rgba(24, 32, 48, 0.94);
     border-width: 2px;
-    border-color: rgba(212, 175, 55, 0.65);
-    border-radius: 8px;
+    border-color: rgba(230, 185, 76, 0.85);
+    border-radius: 6px;
 
-    font-size: 22px;
+    font-size: 16px;
     -unity-font-style: bold;
+    -unity-text-align: middle-center;
     color: rgb(245, 248, 255);
-    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.85);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.85);
     transition-property: scale, background-color, border-color;
     transition-duration: 0.14s;
     transition-timing-function: ease-out;
@@ -72,23 +97,26 @@
 
 /* 잠긴 스테이지 처리용 (C#에서 SetEnabled(false) 시 자동 적용) */
 #StagePanel > Button:disabled {
-    background-color: rgba(20, 24, 34, 0.6);
+    background-color: rgba(20, 24, 34, 0.55);
     border-color: rgba(110, 118, 135, 0.35);
     color: rgba(140, 148, 165, 0.45);
     scale: 1 1;
 }
 
-/* 게임 종료 버튼 */
+/* 게임 종료 버튼 (하단 중앙) */
 #QuitBtn {
-    width: 200px;
-    height: 52px;
-    background-color: rgb(168, 44, 54);
+    width: 128px;
+    height: 36px;
+    background-color: rgb(196, 40, 56);
     border-width: 2px;
-    border-color: rgb(242, 102, 114);
-    border-radius: 8px;
+    border-color: rgb(235, 92, 106);
+    border-radius: 5px;
+    margin-top: 0px;
+    margin-bottom: 0px;
 
-    font-size: 18px;
+    font-size: 14px;
     -unity-font-style: bold;
+    -unity-text-align: middle-center;
     color: rgb(255, 255, 255);
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
     transition-property: scale, background-color, border-color;
@@ -97,11 +125,11 @@
 
 #QuitBtn:hover {
     scale: 1.05 1.05;
-    background-color: rgb(204, 55, 67);
+    background-color: rgb(216, 54, 70);
     border-color: rgb(255, 150, 158);
 }
 
 #QuitBtn:active {
     scale: 0.96 0.96;
-    background-color: rgb(130, 32, 40);
+    background-color: rgb(148, 30, 42);
 }
