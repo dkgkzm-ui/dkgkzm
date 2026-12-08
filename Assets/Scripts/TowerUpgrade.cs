@@ -3,7 +3,7 @@ using UnityEngine;
 public class TowerUpgrade : MonoBehaviour
 {
     public int level = 1; //현재레벨
-    public int maxLevel = 3; //최대레벨
+    public int maxLevel = 4; //최대레벨
 
     //타워 기능 추가용
     public string towerType = "Normal"; //Splash,Electric
@@ -41,6 +41,11 @@ public class TowerUpgrade : MonoBehaviour
             //Lv3 5 4.0f 0.6f
             towerAttack.LevelUp(6, 4.0f, 0.6f);
            
+        }
+        if (level == 4)
+        {
+            //Lv4 6 4.0f 0.5f
+            towerAttack.LevelUp(7, 4.5f, 0.5f);
         }
     }
     

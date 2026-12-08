@@ -28,7 +28,7 @@ public class TowerManager : MonoBehaviour
 
     public Vector3 towerLv3Offset;
 
-    public Vector4 towerLv4Offset;
+    public Vector3 towerLv4Offset;
 
     VisualElement panel;
 
@@ -131,6 +131,20 @@ public class TowerManager : MonoBehaviour
             newUpgrade.level = 2; // 2에서 3으로 올라가도록 맞춤!
             newUpgrade.Upgrade(); // 2 -> 3레벨(MAX) 능력치 적용
         }
+        else if (upgrade.level == 3 && towerLv4Prefab != null)
+        {
+            Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
+            Destroy(selectedTower);
+
+            GameObject newTower = Instantiate(towerLv4Prefab, center + towerLv4Offset, towerLv4Prefab.transform.rotation);
+            placedTowers[selectedCellpos] = newTower;
+            selectedTower = newTower;
+
+            TowerUpgrade newUpgrade = newTower.GetComponent<TowerUpgrade>();
+            newUpgrade.level = 3; 
+            newUpgrade.Upgrade(); 
+        }
+
         else
         {
 

@@ -5773,10 +5773,12 @@ MonoBehaviour:
   towerPrefab: {fileID: 6951005490783191977, guid: e4ae5f4ca55620142810884a54c15763, type: 3}
   towerLv2Prefab: {fileID: 6951005490783191977, guid: f32332d1225b3de49a01953866eb7097, type: 3}
   towerLv3Prefab: {fileID: 6951005490783191977, guid: c42d8e9892b4bd949b20fbb13fb50aed, type: 3}
+  towerLv4Prefab: {fileID: 6951005490783191977, guid: e06ec73e96dadb74cbbf08e4a40eba84, type: 3}
   panelRenderer: {fileID: 94869595}
   towerOffset: {x: 0.05, y: 0.3, z: 0}
   towerLv2Offset: {x: -0.15, y: 0.3, z: 0}
   towerLv3Offset: {x: 0, y: 0.4, z: 0}
+  towerLv4Offset: {x: 0, y: -0.2, z: 0}
 --- !u!4 &1410712688
 Transform:
   m_ObjectHideFlags: 0
@@ -5934,7 +5936,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}

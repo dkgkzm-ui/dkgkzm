@@ -105,3 +105,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0bded2ba6383774cb3cb957080fc945, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  hitDuration: 0.35
+  hitAnimName: 
+  isHit: 0

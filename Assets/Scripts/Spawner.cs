@@ -14,7 +14,7 @@ public class Spawner : MonoBehaviour
     public int maxSpawnCount = 10; //한 라운드에 나오는 일반 적 수
     int spawnCount = 0;
 
-    [Header("Boss Wave (보스를 넣지 않으면 일반 웨이브만 진행)")]
+    
     public GameObject bossPrefab;        // 마지막에 등장할 보스 프리팹
     public float bossSpawnDelay = 16.0f;  // 일반 적 스폰 종료 후 보스 등장 대기 시간
     bool bossSpawned = false;

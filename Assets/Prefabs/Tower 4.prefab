@@ -82,14 +82,14 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 7
+  m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6125716431993531255, guid: 847eafac53ffe7c47b6de0dfe972d3a4, type: 3}
+  m_Sprite: {fileID: -2395956820761282805, guid: 847eafac53ffe7c47b6de0dfe972d3a4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 0.8828125}
+  m_Size: {x: 2.56, y: 2.56}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -107,8 +107,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a11806278a4bc04ab224a72bb83914d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TowerAttack
-  bulletPrefab: {fileID: 2647280779910734556, guid: 34239abd87a918246932714298783cb1, type: 3}
-  animPrefix: bomb
+  bulletPrefab: {fileID: 2647280779910734556, guid: b716ee74c1d24ac4dada6f85d3f5f60a, type: 3}
+  animPrefix: Lightning
 --- !u!114 &-5470135061291445445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -122,7 +122,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TowerUpgrade
   level: 1
-  maxLevel: 3
+  maxLevel: 4
   towerType: Normal
 --- !u!95 &-7621088622873590754
 Animator:
@@ -134,7 +134,7 @@ Animator:
   m_GameObject: {fileID: 6951005490783191977}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 2e9df6e28786da1449ff2d5287c3aa67, type: 2}
+  m_Controller: {fileID: 9100000, guid: 7b8c061730492e14f9ab3d0575e1a741, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

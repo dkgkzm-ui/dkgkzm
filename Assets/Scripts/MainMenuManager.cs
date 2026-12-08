@@ -41,15 +41,43 @@ public class MainMenuManager : MonoBehaviour
         quitBtn.clicked += Quit;
 
         int cleared = SaveManager.LoadSave();
-        if (cleared >= 3)
+        
+        if (cleared >= 1)
         {
-            stage3Btn.SetEnabled(true);
+            stage2Btn.SetEnabled(true);
         }
         else
         {
-            stage4Btn.SetEnabled(false);
+            stage2Btn.SetEnabled(false);
         }
-        
+        if (cleared >= 2)
+        {
+            stage3Btn.SetEnabled(true);
+        }
+        else 
+        { 
+            stage3Btn.SetEnabled(false); 
+        }
+        if (cleared >= 3)
+        {
+            stage4Btn.SetEnabled(true);
+        }
+        else stage4Btn.SetEnabled(false);
+
+        if (cleared >= 4)
+        {
+            stage5Btn.SetEnabled(true);
+        }
+        else stage5Btn.SetEnabled(false);
+
+
+
+
+
+
+
+
+
     }
     void Quit()
     {

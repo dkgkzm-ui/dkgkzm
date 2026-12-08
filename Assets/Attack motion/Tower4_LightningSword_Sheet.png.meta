@@ -50,12 +50,6 @@ TextureImporter:
   - first:
       213: -7956746633044561329
     second: Tower4_LightningSword_Sheet_15
-  - first:
-      213: -4216366084657014490
-    second: Tower4_LightningSword_Sheet_16
-  - first:
-      213: 6719514558657327832
-    second: Tower4_LightningSword_Sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -88,7 +82,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -167,12 +161,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_0
       rect:
         serializedVersion: 2
-        x: 85
-        y: 787
-        width: 87
-        height: 133
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -189,12 +183,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_1
       rect:
         serializedVersion: 2
-        x: 319
-        y: 787
-        width: 131
-        height: 115
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -211,12 +205,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_2
       rect:
         serializedVersion: 2
-        x: 565
-        y: 787
-        width: 150
-        height: 117
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -233,12 +227,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_3
       rect:
         serializedVersion: 2
-        x: 659
-        y: 899
-        width: 13
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,12 +249,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_4
       rect:
         serializedVersion: 2
-        x: 831
-        y: 787
-        width: 130
-        height: 113
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -277,12 +271,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_5
       rect:
         serializedVersion: 2
-        x: 81
-        y: 531
-        width: 93
-        height: 129
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -299,12 +293,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_6
       rect:
         serializedVersion: 2
-        x: 311
-        y: 531
-        width: 146
-        height: 113
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -321,12 +315,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_7
       rect:
         serializedVersion: 2
-        x: 557
-        y: 531
-        width: 165
-        height: 126
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -343,12 +337,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_8
       rect:
         serializedVersion: 2
-        x: 824
-        y: 531
-        width: 144
-        height: 113
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -365,12 +359,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_9
       rect:
         serializedVersion: 2
-        x: 78
-        y: 275
-        width: 100
-        height: 123
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -387,12 +381,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_10
       rect:
         serializedVersion: 2
-        x: 317
-        y: 275
-        width: 134
-        height: 118
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -409,12 +403,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_11
       rect:
         serializedVersion: 2
-        x: 559
-        y: 275
-        width: 162
-        height: 130
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -431,12 +425,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_12
       rect:
         serializedVersion: 2
-        x: 825
-        y: 275
-        width: 142
-        height: 117
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -453,12 +447,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_13
       rect:
         serializedVersion: 2
-        x: 84
-        y: 19
-        width: 88
-        height: 123
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -475,12 +469,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_14
       rect:
         serializedVersion: 2
-        x: 318
-        y: 19
-        width: 130
-        height: 114
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -497,12 +491,12 @@ TextureImporter:
       name: Tower4_LightningSword_Sheet_15
       rect:
         serializedVersion: 2
-        x: 441
-        y: 108
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -515,55 +509,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Tower4_LightningSword_Sheet_16
-      rect:
-        serializedVersion: 2
-        x: 569
-        y: 19
-        width: 142
-        height: 131
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6299301a2657c75c0800000000000000
-      internalID: -4216366084657014490
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tower4_LightningSword_Sheet_17
-      rect:
-        serializedVersion: 2
-        x: 823
-        y: 19
-        width: 146
-        height: 113
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d2f5dbb3e2804d50800000000000000
-      internalID: 6719514558657327832
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2818842572c37744e8d8fd2ed68965cc
     internalID: 0
     vertices: []
     indices: 
@@ -571,7 +521,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Tower4_LightningSword_Sheet_0: 823232539092207447
       Tower4_LightningSword_Sheet_1: 6604925514947329481
@@ -581,8 +533,6 @@ TextureImporter:
       Tower4_LightningSword_Sheet_13: -4966998321425923446
       Tower4_LightningSword_Sheet_14: 1808756011230705863
       Tower4_LightningSword_Sheet_15: -7956746633044561329
-      Tower4_LightningSword_Sheet_16: -4216366084657014490
-      Tower4_LightningSword_Sheet_17: 6719514558657327832
       Tower4_LightningSword_Sheet_2: -4679780373909172158
       Tower4_LightningSword_Sheet_3: -2395956820761282805
       Tower4_LightningSword_Sheet_4: 6125716431993531255
