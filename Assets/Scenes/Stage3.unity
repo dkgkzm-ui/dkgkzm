@@ -533,6 +533,7 @@ MonoBehaviour:
   remainEnemies: 0
   isGameOver: 0
   nextSceneName: Stage4
+  stageNumber: 3
 --- !u!4 &274366523
 Transform:
   m_ObjectHideFlags: 0

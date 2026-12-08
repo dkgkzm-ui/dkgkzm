@@ -14,6 +14,8 @@ public class MainMenuManager : MonoBehaviour
 
     Button stage4Btn;
 
+    Button stage5Btn;
+
     
 
     Button quitBtn;
@@ -28,20 +30,35 @@ public class MainMenuManager : MonoBehaviour
         stage2Btn = root.Q<Button>("Stage2Btn");
         stage3Btn = root.Q<Button>("Stage3Btn");
         stage4Btn = root.Q<Button>("Stage4Btn");
+        stage5Btn = root.Q<Button>("Stage5Btn");
         quitBtn = root.Q<Button>("QuitBtn");
 
         stage1Btn.clicked += Stage1;
         stage2Btn.clicked += Stage2;
         stage3Btn.clicked += Stage3;
+        stage4Btn.clicked += Stage4;
+        stage5Btn.clicked += Stage5;
         quitBtn.clicked += Quit;
+
+        int cleared = SaveManager.LoadSave();
+        if (cleared >= 3)
+        {
+            stage3Btn.SetEnabled(true);
+        }
+        else
+        {
+            stage4Btn.SetEnabled(false);
+        }
+        
     }
     void Quit()
     {
+        //Application.Quit(); //빌드 이후 끌 때 사용
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.ExitPlaymode(); //유니티 플레이모드에서 사용
-#else
-        Application.Quit(); //빌드 이후 끌 때 사용
 #endif
+       
+
     }
     void Stage1()
     {
@@ -54,6 +71,14 @@ public class MainMenuManager : MonoBehaviour
     void Stage3()
     {
         LoadStage("Stage3");
+    }
+    void Stage4()
+    {
+        LoadStage("Stage4");
+    }
+    void Stage5()
+    {
+        LoadStage("Stage5");
     }
     void LoadStage(string sceneName)
     {

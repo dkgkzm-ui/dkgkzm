@@ -6,6 +6,7 @@
             <ui:Button text="Stage2" name="Stage2Btn"/>
             <ui:Button text="Stage3" name="Stage3Btn"/>
             <ui:Button text="Stage4" name="Stage4Btn"/>
+            <ui:Button text="Stage5" name="Stage5Btn" style="right: 150px;"/>
         </ui:VisualElement>
         <ui:Label text="캐릭터 타워 디펜스" name="TitleText" style="-unity-text-align: middle-center;"/>
         <ui:Button text="Exit" name="QuitBtn"/>

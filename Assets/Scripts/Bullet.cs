@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class Bullet : MonoBehaviour
@@ -7,6 +8,15 @@ public class Bullet : MonoBehaviour
     Transform target;
 
     float moveSpeed = 10.0f;
+
+    string towerType = "Normal";
+
+    int towerLevel = 1;
+
+    List<Transform> hitEnemies = new List<Transform>();  //특수타워 구현을 위한 변수
+
+    int remainBounce = 2;
+
     public float hitDuration = 0.35f;
 
     public string hitAnimName = "Fireball hit";
@@ -26,6 +36,7 @@ public class Bullet : MonoBehaviour
     {
         target = targetEnemy;
         dmg = bulletDmg;
+        
     }
   
    
@@ -57,7 +68,7 @@ public class Bullet : MonoBehaviour
 
     }
     void Hit()
-    {
+    {   
         isHit = true;
 
         transform.rotation = Quaternion.identity;

@@ -34,6 +34,8 @@ public class Gamemanager : MonoBehaviour
     Button nextBtn;
 
     public string nextSceneName = "Stage2";
+
+    public int stageNumber = 1;
     void Awake()
     {
         instance = this;//유니티에서 패턴을 단일화 하는 기법
@@ -99,6 +101,7 @@ public class Gamemanager : MonoBehaviour
             Time.timeScale = 0; 
             resultText.text = "GameClear!!!";
             resultPanel.style.display = DisplayStyle.Flex;
+            SaveManager.SaveStage(stageNumber);
           
         }
     }
@@ -130,6 +133,7 @@ public class Gamemanager : MonoBehaviour
                 resultText.text = "GameClear!!!";
                 resultPanel.style.display = DisplayStyle.Flex;
                 //게임 클리어시에는 다음판으로 넘어가는 기능 추가
+                SaveManager.SaveStage(stageNumber);
             }
             
         }

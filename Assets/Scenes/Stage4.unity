@@ -401,7 +401,8 @@ MonoBehaviour:
   totalEnemies: 11
   remainEnemies: 0
   isGameOver: 0
-  nextSceneName: Main Menu
+  nextSceneName: Stage5
+  stageNumber: 4
 --- !u!4 &274366523
 Transform:
   m_ObjectHideFlags: 0

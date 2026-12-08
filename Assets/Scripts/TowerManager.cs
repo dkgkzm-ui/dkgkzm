@@ -14,6 +14,8 @@ public class TowerManager : MonoBehaviour
 
     public GameObject towerLv3Prefab; // 3레벨 (서브 주인공)
 
+    public GameObject towerLv4Prefab;
+
     Dictionary<Vector3Int, GameObject> placedTowers = new Dictionary<Vector3Int, GameObject>(); //타워가 현재 위치해 있는 좌표값, 그 좌표에 있는 타워
 
     //Ul요소
@@ -24,8 +26,9 @@ public class TowerManager : MonoBehaviour
 
     public Vector3 towerLv2Offset;
 
-    public Vector3 towerLv3Offset;    
+    public Vector3 towerLv3Offset;
 
+    public Vector4 towerLv4Offset;
 
     VisualElement panel;
 
@@ -37,28 +40,34 @@ public class TowerManager : MonoBehaviour
 
     Button closeBtn;
 
+    Button splashBtn;
+
+    Button electircBtn;
     //타워 선택을 위한 변수
     Vector3Int selectedCellpos;//마지막으로 선택한 타워가 들어있는 타일좌표
     GameObject selectedTower;//마지막으로 선택한 타워
 
-    
+  
+   
 
     void Start()
     {
-        panelRenderer.RegisterUIReloadCallback(Test);
+        panelRenderer.RegisterUIReloadCallback(Play);
     }
-    void Test(PanelRenderer renderer, VisualElement root, int version)
+    void Play(PanelRenderer renderer, VisualElement root, int version)
     {
         panel = root.Q<VisualElement>("panel");
         infotext = root.Q<Label>("infoText");
         upgradeBtn = root.Q<Button>("UpgradeBtn");
         sellBtn = root.Q<Button>("SellBtn");
         closeBtn = root.Q<Button>("CloseBtn");
-        
+        splashBtn = root.Q<Button>("SplashBtn");
+        electircBtn = root.Q<Button>("ElectricBtn");
 
         closeBtn.clicked += ClosePanel;
         sellBtn.clicked += Sell;
         upgradeBtn.clicked += TowerUpgrade;
+
         ClosePanel();
     }
 

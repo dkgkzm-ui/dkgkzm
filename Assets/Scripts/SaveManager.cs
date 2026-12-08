@@ -15,7 +15,19 @@ public static class SaveManager
         {
             return 0;
         }
+        string text = File.ReadAllText(path);
+        int stage = int.Parse(text);
         //파일이 존재하는 경우 여기에 코드를 작성하시오
-        return 0;
+        return stage;
+    }
+    public static void SaveStage(int stage)
+    {
+        int currentClear = LoadSave(); //기존에 클리어한 값을 받아옴
+        if(stage <= currentClear)
+        {
+            return;
+        }
+        string path = GetSavePath();
+        File.WriteAllText(path,stage+"");
     }
 }
