@@ -33,7 +33,11 @@ public class Gamemanager : MonoBehaviour
 
     Button nextBtn;
 
+    Button titleBtn;
+
     public string nextSceneName = "Stage2";
+
+    public string titleSceneName = "Main Menu";
 
     public int stageNumber = 1;
     void Awake()
@@ -51,9 +55,11 @@ public class Gamemanager : MonoBehaviour
         resultText = root.Q<Label>("ResultText");
         restartBtn = root.Q<Button>("RestartBtn");
         nextBtn = root.Q<Button>("NextBtn");
+        titleBtn = root.Q<Button>("TitleBtn");
 
        restartBtn.clicked += RestartGame;
        nextBtn.clicked += LoadNextStage;
+       if (titleBtn != null) titleBtn.clicked += LoadTitle;
        
         resultPanel.style.display = DisplayStyle.None;
         UpdateHUD();
@@ -67,6 +73,11 @@ public class Gamemanager : MonoBehaviour
     {
         Time.timeScale = 1;
         SceneManager.LoadScene(nextSceneName);
+    }
+    void LoadTitle()
+    {
+        Time.timeScale = 1;
+        SceneManager.LoadScene(titleSceneName);
     }
     void UpdateHUD() //변화가 있을때마다 실행해 줘야 하는 메서드
     {
@@ -101,6 +112,11 @@ public class Gamemanager : MonoBehaviour
             Time.timeScale = 0; 
             resultText.text = "GameClear!!!";
             resultPanel.style.display = DisplayStyle.Flex;
+            if (titleBtn != null)
+            {
+                titleBtn.style.display = DisplayStyle.Flex;
+                titleBtn.BringToFront();
+            }
             SaveManager.SaveStage(stageNumber);
           
         }
@@ -122,6 +138,11 @@ public class Gamemanager : MonoBehaviour
             Time.timeScale = 0; //Time.deltaTime * Time.TimeScale 이 실제 적용값 0.016 * 1
             resultText.text = "GameOver!!!";
             resultPanel.style.display = DisplayStyle.Flex;
+            if (titleBtn != null)
+            {
+                titleBtn.style.display = DisplayStyle.Flex;
+                titleBtn.BringToFront();
+            }
         }
         else
         {
@@ -132,6 +153,11 @@ public class Gamemanager : MonoBehaviour
                 Time.timeScale = 0; //Time.deltaTime * Time.TimeScale 이 실제 적용값 0.016 * 1
                 resultText.text = "GameClear!!!";
                 resultPanel.style.display = DisplayStyle.Flex;
+                if (titleBtn != null)
+                {
+                    titleBtn.style.display = DisplayStyle.Flex;
+                    titleBtn.BringToFront();
+                }
                 //게임 클리어시에는 다음판으로 넘어가는 기능 추가
                 SaveManager.SaveStage(stageNumber);
             }

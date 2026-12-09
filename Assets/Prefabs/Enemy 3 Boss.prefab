@@ -325,7 +325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 295fff9336b5ec94a8e2f1cf8e6936dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMove
-  moveSpeed: 1.3
+  moveSpeed: 1.2
   WP:
   - {fileID: 0}
   - {fileID: 0}
@@ -347,7 +347,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a5171ccf7d98834387d16c7fbdf9862, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHP: 180
+  maxHP: 350
   animPrefix: Tboss
   fadeSpeed: 1
 --- !u!95 &4421448334812916619

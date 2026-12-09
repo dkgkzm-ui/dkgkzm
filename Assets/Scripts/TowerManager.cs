@@ -67,6 +67,8 @@ public class TowerManager : MonoBehaviour
         closeBtn.clicked += ClosePanel;
         sellBtn.clicked += Sell;
         upgradeBtn.clicked += TowerUpgrade;
+        if (splashBtn != null) splashBtn.clicked += SplashUpgrade;
+        if (electircBtn != null) electircBtn.clicked += ElectricUpgrade;
 
         ClosePanel();
     }
@@ -75,14 +77,90 @@ public class TowerManager : MonoBehaviour
     void InfoText()
     {
         TowerUpgrade upgrade = selectedTower.GetComponent<TowerUpgrade>();
-        if(upgrade.level < upgrade.maxLevel)
+        if (upgrade.level == 1)
         {
-            infotext.text = "Tower LV:" + upgrade.level;
+            upgradeBtn.style.display = DisplayStyle.Flex;
+            if (splashBtn != null) splashBtn.style.display = DisplayStyle.None;
+            if (electircBtn != null) electircBtn.style.display = DisplayStyle.None;
+            infotext.text = "Tower LV: " + upgrade.level;
+        }
+        else if (upgrade.level == 2)
+        {
+            upgradeBtn.style.display = DisplayStyle.None;
+            if (splashBtn != null) splashBtn.style.display = DisplayStyle.Flex;
+            if (electircBtn != null) electircBtn.style.display = DisplayStyle.None;
+            infotext.text = upgrade.towerType + " LV: " + upgrade.level;
+        }
+        else if (upgrade.level == 3)
+        {
+            upgradeBtn.style.display = DisplayStyle.None;
+            if (splashBtn != null) splashBtn.style.display = DisplayStyle.None;
+            if (electircBtn != null) electircBtn.style.display = DisplayStyle.Flex;
+            infotext.text = upgrade.towerType + " LV: " + upgrade.level;
         }
         else
         {
-            infotext.text = "Tower LV MAX";
+            upgradeBtn.style.display = DisplayStyle.None;
+            if (splashBtn != null) splashBtn.style.display = DisplayStyle.None;
+            if (electircBtn != null) electircBtn.style.display = DisplayStyle.None;
+            infotext.text = upgrade.towerType + " LV MAX";
         }
+    }
+
+    TowerUpgrade ReplaceSelectedTower(GameObject nextPrefab, Vector3 offset)
+    {
+        Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
+        Destroy(selectedTower);
+
+        GameObject newTower = Instantiate(nextPrefab, center + offset, nextPrefab.transform.rotation);
+        placedTowers[selectedCellpos] = newTower;
+        selectedTower = newTower;
+
+        return newTower.GetComponent<TowerUpgrade>();
+    }
+
+    void SplashUpgrade()
+    {
+        if (selectedTower == null) return;
+
+        TowerUpgrade upgrade = selectedTower.GetComponent<TowerUpgrade>();
+        if (upgrade.level != 2) return;
+        if (!Gamemanager.instance.BuyGold(30)) return;
+
+        if (towerLv3Prefab != null)
+        {
+            TowerUpgrade newUpgrade = ReplaceSelectedTower(towerLv3Prefab, towerLv3Offset);
+            newUpgrade.level = 2;
+            newUpgrade.UpgradeSplash();
+        }
+        else
+        {
+            upgrade.UpgradeSplash();
+        }
+
+        InfoText();
+    }
+
+    void ElectricUpgrade()
+    {
+        if (selectedTower == null) return;
+
+        TowerUpgrade upgrade = selectedTower.GetComponent<TowerUpgrade>();
+        if (upgrade.level != 3) return;
+        if (!Gamemanager.instance.BuyGold(30)) return;
+
+        if (towerLv4Prefab != null)
+        {
+            TowerUpgrade newUpgrade = ReplaceSelectedTower(towerLv4Prefab, towerLv4Offset);
+            newUpgrade.level = 3;
+            newUpgrade.UpgradeElectric();
+        }
+        else
+        {
+            upgrade.UpgradeElectric();
+        }
+
+        InfoText();
     }
 
     void TowerUpgrade()
@@ -102,54 +180,24 @@ public class TowerManager : MonoBehaviour
         }
         if (upgrade.level == 1 && towerLv2Prefab != null)
         {
-
-            Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
-            Destroy(selectedTower);
-
-
-            GameObject newTower = Instantiate(towerLv2Prefab, center + towerLv2Offset, towerLv2Prefab.transform.rotation);
-
-
-            placedTowers[selectedCellpos] = newTower;
-            selectedTower = newTower;
-
-
-            TowerUpgrade newUpgrade = newTower.GetComponent<TowerUpgrade>();
-
+            TowerUpgrade newUpgrade = ReplaceSelectedTower(towerLv2Prefab, towerLv2Offset);
             newUpgrade.Upgrade();
         }
         else if (upgrade.level == 2 && towerLv3Prefab != null)
         {
-            Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
-            Destroy(selectedTower);
-
-            GameObject newTower = Instantiate(towerLv3Prefab, center + towerLv3Offset, towerLv3Prefab.transform.rotation);
-            placedTowers[selectedCellpos] = newTower;
-            selectedTower = newTower;
-
-            TowerUpgrade newUpgrade = newTower.GetComponent<TowerUpgrade>();
+            TowerUpgrade newUpgrade = ReplaceSelectedTower(towerLv3Prefab, towerLv3Offset);
             newUpgrade.level = 2; // 2에서 3으로 올라가도록 맞춤!
-            newUpgrade.Upgrade(); // 2 -> 3레벨(MAX) 능력치 적용
+            newUpgrade.UpgradeSplash();
         }
         else if (upgrade.level == 3 && towerLv4Prefab != null)
         {
-            Vector3 center = buildable.GetCellCenterWorld(selectedCellpos);
-            Destroy(selectedTower);
-
-            GameObject newTower = Instantiate(towerLv4Prefab, center + towerLv4Offset, towerLv4Prefab.transform.rotation);
-            placedTowers[selectedCellpos] = newTower;
-            selectedTower = newTower;
-
-            TowerUpgrade newUpgrade = newTower.GetComponent<TowerUpgrade>();
-            newUpgrade.level = 3; 
-            newUpgrade.Upgrade(); 
+            TowerUpgrade newUpgrade = ReplaceSelectedTower(towerLv4Prefab, towerLv4Offset);
+            newUpgrade.level = 3;
+            newUpgrade.UpgradeElectric();
         }
-
         else
         {
-
-            upgrade.Upgrade();//타워 스크립트에 있는 업그레이드를 코드를 가져옴
-
+            upgrade.Upgrade();
         }
         InfoText();
 
@@ -220,6 +268,34 @@ public class TowerManager : MonoBehaviour
         selectedTower = towerObj;
         panel.style.display = DisplayStyle.Flex;
         InfoText();
+    }
+
+    public bool HasLevel1Tower()
+    {
+        foreach (GameObject tower in placedTowers.Values)
+        {
+            if (tower == null) continue;
+            TowerUpgrade upgrade = tower.GetComponent<TowerUpgrade>();
+            if (upgrade != null && upgrade.level == 1)
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public Vector3 GetLevel1TowerPosition()
+    {
+        foreach (GameObject tower in placedTowers.Values)
+        {
+            if (tower == null) continue;
+            TowerUpgrade upgrade = tower.GetComponent<TowerUpgrade>();
+            if (upgrade != null && upgrade.level == 1)
+            {
+                return tower.transform.position;
+            }
+        }
+        return Vector3.zero;
     }
 }
 

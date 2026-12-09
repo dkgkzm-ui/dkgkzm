@@ -123,7 +123,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerUpgrade
   level: 1
   maxLevel: 4
-  towerType: Normal
+  towerType: Splash
 --- !u!95 &-7621088622873590754
 Animator:
   serializedVersion: 7

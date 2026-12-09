@@ -108,7 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TowerAttack
   bulletPrefab: {fileID: 2647280779910734556, guid: b7d8689c8f2db404a8d4fb5e847c2b73, type: 3}
-  animPrefix: attack
+  animPrefix: Fire
 --- !u!114 &-5470135061291445445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -123,7 +123,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerUpgrade
   level: 1
   maxLevel: 4
-  towerType: Normal
+  towerType: Magic
 --- !u!95 &-7621088622873590754
 Animator:
   serializedVersion: 7

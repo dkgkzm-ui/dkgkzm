@@ -41,9 +41,10 @@ public class EnemyHealth : MonoBehaviour
     }
     void Die()
     {
+        isDead = true;
         Gamemanager.instance.Kill(20);
         Destroy(gameObject);
-        isDead = true;
+        
 
         gameObject.tag = "Untagged";
 

@@ -6,7 +6,7 @@ public class TowerUpgrade : MonoBehaviour
     public int maxLevel = 4; //최대레벨
 
     //타워 기능 추가용
-    public string towerType = "Normal"; //Splash,Electric
+    public string towerType = "Normal,Magic"; //Magic,Splash,Electric
     TowerAttack towerAttack; //사거리,데미지,공격속도 패러미터
     SpriteRenderer renderer; //모양/색상 패러미터
 
@@ -32,44 +32,43 @@ public class TowerUpgrade : MonoBehaviour
         level += 1;
         if(level == 2)
         {
-            //LV2 4 3.5f 0.8f
-            towerAttack.LevelUp(5, 3.5f, 0.8f);//폭발하는 패러미터를 추가할 경우 폭발반경추가
-           
+            //LV2 5 3.5f 0.8f
+            towerType = "Magic";
+            towerAttack.LevelUp(40, 3.5f, 2f, towerType, level);
         }
         if(level == 3)
         {
-            //Lv3 5 4.0f 0.6f
-            towerAttack.LevelUp(6, 4.0f, 0.6f);
-           
+            //Lv3 6 4.0f 0.6f
+            towerType = "Splash";
+            towerAttack.LevelUp(7, 4.0f, 0.8f, towerType, level);
         }
         if (level == 4)
         {
-            //Lv4 6 4.0f 0.5f
-            towerAttack.LevelUp(7, 4.5f, 0.5f);
+            //Lv4 7 4.5f 0.5f
+            towerType = "Electric";
+            towerAttack.LevelUp(9, 4.5f, 0.7f, towerType, level);
         }
     }
     
     public void UpgradeSplash()
     {
-        if(level != 1)
+        if(level != 2)
         {
             return;
         }
-        level = 2;
+        level = 3;
         towerType = "Splash";
-        //towerAttack.LevelUp(공격력,공격범위,공격속도,타워타입,레벨);
-        renderer.color = Color.red;
+        towerAttack.LevelUp(6, 4.0f, 0.6f, towerType, level);
     }
     public void UpgradeElectric()
     {
-        if (level != 1)
+        if (level != 3)
         {
             return;
         }
-        level = 2;
+        level = 4;
         towerType = "Electric";
-        //towerAttack.LevelUp(공격력,공격범위,공격속도,타워타입,레벨);
-        renderer.color = Color.yellow;
+        towerAttack.LevelUp(7, 4.5f, 0.5f, towerType, level);
     }
 
 }   

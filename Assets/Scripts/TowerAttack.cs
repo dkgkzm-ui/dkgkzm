@@ -6,9 +6,15 @@ public class TowerAttack : MonoBehaviour
 
     float attackDelay = 1.0f;
 
+    public static float attackDelayReduction = 0f;
+
     float attackTimer = 0;
 
     int dmg = 3;
+
+    string towerType = "Normal";
+
+    int towerLevel = 1;
 
     public GameObject bulletPrefab;
 
@@ -24,7 +30,8 @@ public class TowerAttack : MonoBehaviour
     void Update()
     {
         attackTimer += Time.deltaTime;
-        if(attackTimer >= attackDelay)
+        float currentDelay = Mathf.Max(0.1f, attackDelay - attackDelayReduction);
+        if(attackTimer >= currentDelay)
         {
             //공격 구현
             attackTimer = 0;
@@ -82,7 +89,7 @@ public class TowerAttack : MonoBehaviour
     {
         GameObject bulletObj = Instantiate(bulletPrefab, transform.position, bulletPrefab.transform.rotation);
         Bullet bullet = bulletObj.GetComponent<Bullet>();
-        bullet.Setup(target,dmg);
+        bullet.Setup(target, dmg, towerType, towerLevel);
     }
     //가상의 선을 만들어서 개발자만 보이게 표시하는 방법
     void OnDrawGizmosSelected()
@@ -90,10 +97,12 @@ public class TowerAttack : MonoBehaviour
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position,attackRange);  
     }
-    public void LevelUp(int newDmg,float newRange,float newDelay)
+    public void LevelUp(int newDmg, float newRange, float newDelay, string newType = "Normal", int newLevel = 1)
     {
         dmg = newDmg;
         attackRange = newRange;
         attackDelay = newDelay;
+        towerType = newType;
+        towerLevel = newLevel;
     }
 }

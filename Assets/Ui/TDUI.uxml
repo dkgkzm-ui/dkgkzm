@@ -6,19 +6,21 @@
             <ui:Label text="Life" name="LifeText"/>
             <ui:Label text="Enemy" name="EnemyText" style="color: rgb(212, 117, 17);"/>
         </ui:VisualElement>
-        <ui:VisualElement name="panel" style="flex-grow: 1; top: 970px; left: 625px; background-color: rgba(14, 12, 12, 0.92); border-left-color: rgba(237, 248, 245, 0.75); border-right-color: rgba(237, 248, 245, 0.75); border-top-color: rgba(237, 248, 245, 0.75); border-bottom-color: rgba(237, 248, 245, 0.75); border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; width: 777px;">
-            <ui:Label text="Tower LV1" name="infoText" style="align-items: stretch; justify-content: flex-start; align-self: center; background-color: rgb(12, 140, 3); font-size: 20px;"/>
-            <ui:Button text="Splash" name="SplashBtn" style="background-color: rgb(115, 190, 91);"/>
-            <ui:Button text="Electric" name="ElectricBtn" style="background-color: rgb(195, 184, 38);"/>
+        <ui:VisualElement name="panel" style="flex-grow: 0; bottom: 28px; align-self: center; width: auto; height: 110px;">
+            <ui:Label text="Tower LV1" name="infoText" style="flex-grow: 0; align-self: center; background-color: rgb(12, 140, 3); font-size: 16px; padding-left: 12px; padding-right: 12px; padding-top: 6px; padding-bottom: 6px; -unity-text-align: middle-center;"/>
+            <ui:Button text="Splash" name="SplashBtn" style="background-color: rgb(115, 190, 91); display: none;"/>
+            <ui:Button text="Electric" name="ElectricBtn" style="background-color: rgb(195, 184, 38); display: none;"/>
             <ui:Button text="Upgrade" name="UpgradeBtn" style="background-color: rgb(180, 83, 83); border-left-color: rgb(168, 168, 168); border-right-color: rgb(168, 168, 168); border-top-color: rgb(168, 168, 168); border-bottom-color: rgb(168, 168, 168);"/>
             <ui:Button text="Sell" name="SellBtn" style="background-color: rgb(82, 115, 144); border-left-color: rgb(178, 175, 175); border-right-color: rgb(178, 175, 175); border-top-color: rgb(178, 175, 175); border-bottom-color: rgb(178, 175, 175);"/>
             <ui:Button text="X" name="CloseBtn" style="background-color: rgb(192, 42, 21); border-left-color: rgb(238, 238, 238); border-right-color: rgb(238, 238, 238); border-top-color: rgb(238, 238, 238); border-bottom-color: rgb(238, 238, 238); width: auto; height: 50px; opacity: 1; background-size: 100% 100%; border-top-width: 1px; border-left-width: 1px; border-bottom-width: 1px; border-right-width: 1px; white-space: pre; text-overflow: clip; -unity-text-align: middle-center;"/>
         </ui:VisualElement>
+        <ui:Button text="" name="SkillBtn"/>
         <ui:VisualElement name="ResultPanel" style="flex-grow: 1; top: 0; bottom: 0; right: 0; left: 0;">
             <ui:Label text="Label" name="ResultText" enabled="true" style="color: rgb(120, 77, 20); border-left-color: rgba(23, 22, 24, 0.85); border-right-color: rgba(23, 22, 24, 0.85); border-top-color: rgba(23, 22, 24, 0.85); border-bottom-color: rgba(23, 22, 24, 0.85); border-bottom-width: 0; border-left-width: 0; border-top-width: 0; border-right-width: 0;">
                 <ui:Button text="Restart" name="RestartBtn" style="background-color: rgb(152, 32, 123); -unity-text-align: middle-center; white-space: normal; border-bottom-width: 0; border-left-width: 0; border-right-width: 0; border-top-width: 0; border-left-color: rgb(7, 7, 7); border-right-color: rgb(7, 7, 7); border-top-color: rgb(7, 7, 7); border-bottom-color: rgb(7, 7, 7);"/>
                 <ui:Button text="NextStage" name="NextBtn" style="border-bottom-width: 0; border-left-width: 0; border-right-width: 0; border-top-width: 0; border-left-color: rgb(14, 14, 14); border-right-color: rgb(14, 14, 14); border-top-color: rgb(14, 14, 14); border-bottom-color: rgb(14, 14, 14);"/>
             </ui:Label>
         </ui:VisualElement>
+        <ui:Button text="Exit" name="TitleBtn" style="background-size: 50px 50px; background-position-x: center; top: 20px; right: 24px; font-size: 14px; -unity-font-style: bold; border-right-width: 1px; -unity-text-align: middle-center; height: 60px; width: 60px; position: absolute; border-left-color: rgb(60, 52, 52); border-right-color: rgb(60, 52, 52); border-top-color: rgb(60, 52, 52); border-bottom-color: rgb(60, 52, 52); background-color: rgb(190, 187, 24);"/>
     </ui:VisualElement>
 </ui:UXML>

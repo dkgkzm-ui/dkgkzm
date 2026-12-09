@@ -32,14 +32,24 @@ public class Bullet : MonoBehaviour
 
 
 
-    public void Setup(Transform targetEnemy,int bulletDmg)
+    public void Setup(Transform targetEnemy, int bulletDmg, string type, int level)
     {
         target = targetEnemy;
         dmg = bulletDmg;
-        
+        towerType = type;
+        towerLevel = level;
+        hitEnemies.Clear();
+        if (type == "Electric")
+        {
+            remainBounce = 2;
+        }
+        else
+        {
+            remainBounce = 0;
+        }
     }
-  
-   
+
+
     void Update()
     {
         if (isHit == true)
@@ -68,22 +78,99 @@ public class Bullet : MonoBehaviour
 
     }
     void Hit()
-    {   
-        isHit = true;
+    {
+        if (isHit) return;
 
+        if (towerType == "Normal" || towerType == "Magic")
+        {
+            if (target != null)
+            {
+                EnemyHealth enemyHealth = target.GetComponent<EnemyHealth>();
+                if (enemyHealth != null)
+                {
+                    enemyHealth.TakeDamage(dmg);
+                }
+            }
+        }
+        else if (towerType == "Splash")
+        {
+            float splashRange = 4.0f;
+            Vector3 hitPos = target != null ? target.position : transform.position;
+            GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
+
+            for (int i = 0; i < enemies.Length; i++)
+            {
+                float dist = Vector2.Distance(hitPos, enemies[i].transform.position);
+                if (dist <= splashRange)
+                {
+                    EnemyHealth enemyHealth = enemies[i].GetComponent<EnemyHealth>();
+                    if (enemyHealth != null)
+                    {
+                        enemyHealth.TakeDamage(dmg);
+                    }
+                }
+            }
+        }
+        else if (towerType == "Electric")
+        {
+            if (target != null)
+            {
+                EnemyHealth enemyHealth = target.GetComponent<EnemyHealth>();
+                if (enemyHealth != null)
+                {
+                    enemyHealth.TakeDamage(dmg);
+                }
+                hitEnemies.Add(target);
+            }
+
+            if (remainBounce > 0)
+            {
+                Transform nextTarget = FindNextTarget();
+                if (nextTarget != null)
+                {
+                    target = nextTarget;
+                    remainBounce -= 1;
+                    dmg = Mathf.Max(1, dmg - 1);
+                    return;
+                }
+            }
+        }
+
+        isHit = true;
         transform.rotation = Quaternion.identity;
 
-        EnemyHealth enemyHealth = target.GetComponent<EnemyHealth>();//여러명을 때리게 되면 void 멀티 hit
-
-        enemyHealth.TakeDamage(dmg);
-        
         if (anim != null)
         {
             anim.Play(hitAnimName);
         }
 
-        
-      
         Destroy(gameObject, hitDuration);
+    }
+
+    Transform FindNextTarget()
+    {
+        float chainRange = 3.5f;
+        Vector3 origin = target != null ? target.position : transform.position;
+        GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
+        Transform nearest = null;
+        float shortestRange = chainRange;
+
+        for (int i = 0; i < enemies.Length; i++)
+        {
+            Transform enemyTrans = enemies[i].transform;
+            if (hitEnemies.Contains(enemyTrans))
+            {
+                continue;
+            }
+
+            float dist = Vector2.Distance(origin, enemyTrans.position);
+            if (dist <= shortestRange)
+            {
+                shortestRange = dist;
+                nearest = enemyTrans;
+            }
+        }
+
+        return nearest;
     }
 }
