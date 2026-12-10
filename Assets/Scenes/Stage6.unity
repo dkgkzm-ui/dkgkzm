@@ -390,6 +390,7 @@ MonoBehaviour:
   - {fileID: 1301840885}
   - {fileID: 376421304}
   - {fileID: 582843732}
+  - {fileID: 1150690202}
   enemyPrefab: {fileID: 6239289738015402704, guid: e9387edfed9773b46bd6ba5557899bbb, type: 3}
   spawnInterval: 1.5
   maxSpawnCount: 10
@@ -440,14 +441,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gamemanager
   renderer: {fileID: 94869595}
-  gold: 400
+  gold: 350
   life: 5
   totalEnemies: 11
   remainEnemies: 0
   isGameOver: 0
   nextSceneName: Main Menu
   titleSceneName: Main Menu
-  stageNumber: 5
+  stageNumber: 6
 --- !u!4 &274366523
 Transform:
   m_ObjectHideFlags: 0

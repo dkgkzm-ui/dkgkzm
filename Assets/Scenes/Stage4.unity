@@ -396,7 +396,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gamemanager
   renderer: {fileID: 94869595}
-  gold: 300
+  gold: 290
   life: 5
   totalEnemies: 11
   remainEnemies: 0

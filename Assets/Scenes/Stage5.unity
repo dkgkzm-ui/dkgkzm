@@ -445,12 +445,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gamemanager
   renderer: {fileID: 94869595}
-  gold: 400
+  gold: 320
   life: 5
   totalEnemies: 11
   remainEnemies: 0
   isGameOver: 0
-  nextSceneName: Stage 6
+  nextSceneName: Stage6
   titleSceneName: Main Menu
   stageNumber: 5
 --- !u!4 &274366523
@@ -6260,6 +6260,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 250
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 4, y: -1, z: 0}
     second:
       serializedVersion: 2
@@ -7043,18 +7053,18 @@ Tilemap:
     m_RefCount: 0
     m_Data: {fileID: 11400000, guid: 6dac2373b20df1042bc5264e231d23e7, type: 2}
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 878e590988fc63e4fa751330928997ea, type: 2}
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: c2e9a0ebbe282c547aea01c1302777e0, type: 2}
   - serializedVersion: 2
     m_RefCount: 5
     m_Data: {fileID: 11400000, guid: 689951c262795f149af293c536aca5ea, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 5
+    m_RefCount: 6
     m_Data: {fileID: 3071115299687664484, guid: 868dc78519823954ca210d7198a42ffa, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 5
+    m_RefCount: 6
     m_Data:
       e00: 1
       e01: 0
@@ -7074,7 +7084,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 5
+    m_RefCount: 6
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1

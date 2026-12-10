@@ -6044,7 +6044,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gamemanager
   renderer: {fileID: 94869595}
-  gold: 200
+  gold: 230
   life: 5
   totalEnemies: 11
   remainEnemies: 0
@@ -6216,11 +6216,21 @@ Tilemap:
   m_GameObject: {fileID: 1795329978}
   m_Enabled: 1
   m_Tiles:
-  - first: {x: 2, y: -5, z: 0}
+  - first: {x: 2, y: -2, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 1
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
       m_TileMatrixIndex: 0
       m_TileColorIndex: 1
       m_TileObjectToInstantiateIndex: 65535
@@ -6259,21 +6269,21 @@ Tilemap:
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 2e4b0b29239bbc74b9e453bc4480439a, type: 2}
+    m_RefCount: 2
+    m_Data: {fileID: 11400000, guid: 689951c262795f149af293c536aca5ea, type: 2}
   - serializedVersion: 2
-    m_RefCount: 4
+    m_RefCount: 3
     m_Data: {fileID: 11400000, guid: d663a9862561cc74da1cc2ae676d433b, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 7482667652216324306, guid: c2b134632a05ca849adba2c1bf5446da, type: 3}
+    m_RefCount: 2
+    m_Data: {fileID: 3071115299687664484, guid: 868dc78519823954ca210d7198a42ffa, type: 3}
   - serializedVersion: 2
-    m_RefCount: 4
+    m_RefCount: 3
     m_Data: {fileID: 8495470184271783163, guid: ee0a2a216fd7dfe44a63e4806c696542, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 4
+    m_RefCount: 5
     m_Data:
       e00: 1
       e01: 0
@@ -6296,7 +6306,7 @@ Tilemap:
     m_RefCount: 0
     m_Data: {r: 0.4811321, g: 0.4811321, b: 0.4811321, a: 1}
   - serializedVersion: 2
-    m_RefCount: 4
+    m_RefCount: 5
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1

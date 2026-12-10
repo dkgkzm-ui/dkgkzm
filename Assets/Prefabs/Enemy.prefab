@@ -347,7 +347,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a5171ccf7d98834387d16c7fbdf9862, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHP: 30
+  maxHP: 20
   animPrefix: slime
   fadeSpeed: 2
 --- !u!95 &4421448334812916619

@@ -102,23 +102,36 @@ public class Gamemanager : MonoBehaviour
         gold += price;
         UpdateHUD();
     }
+    void ShowGameClear()
+    {
+        isGameOver = true;
+        Time.timeScale = 0;
+
+        bool isFinalStage = stageNumber >= 6 || nextSceneName == titleSceneName;
+        resultText.text = isFinalStage ? "Congratulations!" : "GameClear!!!";
+
+        if (nextBtn != null)
+        {
+            nextBtn.style.display = DisplayStyle.Flex;
+            nextBtn.text = isFinalStage ? "타이틀로 돌아가기" : "NextStage";
+        }
+
+        resultPanel.style.display = DisplayStyle.Flex;
+        if (titleBtn != null)
+        {
+            titleBtn.style.display = DisplayStyle.Flex;
+            titleBtn.BringToFront();
+        }
+        SaveManager.SaveStage(stageNumber);
+    }
+
     public void Kill(int reward)
     {
         AddGold(reward);
         remainEnemies -= 1;
         if (remainEnemies <= 0 && life > 0)
         {
-            isGameOver = true;
-            Time.timeScale = 0; 
-            resultText.text = "GameClear!!!";
-            resultPanel.style.display = DisplayStyle.Flex;
-            if (titleBtn != null)
-            {
-                titleBtn.style.display = DisplayStyle.Flex;
-                titleBtn.BringToFront();
-            }
-            SaveManager.SaveStage(stageNumber);
-          
+            ShowGameClear();
         }
     }
     public void LoseLife(int amount)
@@ -137,6 +150,7 @@ public class Gamemanager : MonoBehaviour
             isGameOver = true;
             Time.timeScale = 0; //Time.deltaTime * Time.TimeScale 이 실제 적용값 0.016 * 1
             resultText.text = "GameOver!!!";
+            if (nextBtn != null) nextBtn.style.display = DisplayStyle.None;
             resultPanel.style.display = DisplayStyle.Flex;
             if (titleBtn != null)
             {
@@ -149,17 +163,7 @@ public class Gamemanager : MonoBehaviour
             remainEnemies -= 1;
             if (remainEnemies <= 0 && life > 0)
             {
-                isGameOver = true;
-                Time.timeScale = 0; //Time.deltaTime * Time.TimeScale 이 실제 적용값 0.016 * 1
-                resultText.text = "GameClear!!!";
-                resultPanel.style.display = DisplayStyle.Flex;
-                if (titleBtn != null)
-                {
-                    titleBtn.style.display = DisplayStyle.Flex;
-                    titleBtn.BringToFront();
-                }
-                //게임 클리어시에는 다음판으로 넘어가는 기능 추가
-                SaveManager.SaveStage(stageNumber);
+                ShowGameClear();
             }
             
         }
