@@ -20,7 +20,7 @@ public class TowerUpgrade : MonoBehaviour
 
     public void Upgrade()
     {
-        if(level >= maxLevel)
+        if (level >= maxLevel)
         {
             Debug.Log("이미 최대 레벨입니다.");
             return;
@@ -30,25 +30,13 @@ public class TowerUpgrade : MonoBehaviour
         //LV3 5 4.0f 0.6f
 
         level += 1;
-        if(level == 2)
+        if (level == 2)
         {
             //LV2 5 3.5f 0.8f
             towerType = "Magic";
             towerAttack.LevelUp(40, 3.5f, 2f, towerType, level);
         }
-        if(level == 3)
-        {
-            //Lv3 6 4.0f 0.6f
-            towerType = "Splash";
-            towerAttack.LevelUp(7, 4.0f, 0.8f, towerType, level);
-        }
-        if (level == 4)
-        {
-            //Lv4 7 4.5f 0.5f
-            towerType = "Electric";
-            towerAttack.LevelUp(9, 4.5f, 0.7f, towerType, level);
-        }
-    }
+    }  
     
     public void UpgradeSplash()
     {
@@ -68,7 +56,7 @@ public class TowerUpgrade : MonoBehaviour
         }
         level = 4;
         towerType = "Electric";
-        towerAttack.LevelUp(7, 4.5f, 0.5f, towerType, level);
+        towerAttack.LevelUp(9, 4.5f, 0.5f, towerType, level);
     }
 
 }   

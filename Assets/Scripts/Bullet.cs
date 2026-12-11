@@ -108,6 +108,11 @@ public class Bullet : MonoBehaviour
                     {
                         enemyHealth.TakeDamage(dmg);
                     }
+
+                    if (enemies[i].transform != target)
+                    {
+                        SpawnSplashEffect(enemies[i].transform);
+                    }
                 }
             }
         }
@@ -145,6 +150,25 @@ public class Bullet : MonoBehaviour
         }
 
         Destroy(gameObject, hitDuration);
+    }
+
+    void SpawnSplashEffect(Transform hitTarget)
+    {
+        GameObject fx = Instantiate(gameObject, hitTarget.position, Quaternion.identity);
+        Bullet fxBullet = fx.GetComponent<Bullet>();
+        if (fxBullet != null)
+        {
+            fxBullet.isHit = true;
+            fxBullet.target = hitTarget;
+        }
+
+        Animator fxAnim = fx.GetComponent<Animator>();
+        if (fxAnim != null)
+        {
+            fxAnim.Play(hitAnimName);
+        }
+
+        Destroy(fx, hitDuration);
     }
 
     Transform FindNextTarget()
