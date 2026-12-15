@@ -44,6 +44,13 @@ public class MainMenuManager : MonoBehaviour
         stage6Btn.clicked += Stage6;
         quitBtn.clicked += Quit;
 
+#if UNITY_WEBGL && !UNITY_EDITOR
+        if (quitBtn != null)
+        {
+            quitBtn.style.display = DisplayStyle.None;
+        }
+#endif
+
         int cleared = SaveManager.LoadSave();
         
         if (cleared >= 1)

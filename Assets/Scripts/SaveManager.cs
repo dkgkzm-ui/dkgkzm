@@ -9,6 +9,9 @@ public static class SaveManager
     }
     public static int LoadSave()
     {
+#if UNITY_WEBGL && !UNITY_EDITOR
+        return PlayerPrefs.GetInt("ClearedStage", 0);
+#else
         string path = GetSavePath();
         Debug.Log(path);
         if (File.Exists(path) == false)
@@ -19,6 +22,7 @@ public static class SaveManager
         int stage = int.Parse(text);
         //파일이 존재하는 경우 여기에 코드를 작성하시오
         return stage;
+#endif
     }
     public static void SaveStage(int stage)
     {
@@ -27,7 +31,12 @@ public static class SaveManager
         {
             return;
         }
+#if UNITY_WEBGL && !UNITY_EDITOR
+        PlayerPrefs.SetInt("ClearedStage", stage);
+        PlayerPrefs.Save();
+#else
         string path = GetSavePath();
         File.WriteAllText(path,stage+"");
+#endif
     }
 }
