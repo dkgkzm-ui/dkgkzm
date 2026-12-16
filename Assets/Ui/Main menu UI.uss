@@ -20,6 +20,8 @@
 
 /* 게임 타이틀 텍스트 (상단 중앙) */
 #TitleText {
+    -unity-font-definition: none;
+    -unity-font: url("Fonts/NotoSerifKR.ttf");
     font-size: 62px;
     -unity-font-style: bold;
     -unity-text-align: middle-center;
@@ -30,6 +32,7 @@
     letter-spacing: 3px;
     margin-top: 0px;
     margin-bottom: 0px;
+   
 }
 
 /* 스테이지 버튼들을 감싸는 중앙 가로형 레트로 프레임 패널 (1행 5개 + 2행 중앙 정렬) */

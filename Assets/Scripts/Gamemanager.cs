@@ -113,7 +113,7 @@ public class Gamemanager : MonoBehaviour
         if (nextBtn != null)
         {
             nextBtn.style.display = DisplayStyle.Flex;
-            nextBtn.text = isFinalStage ? "타이틀로 돌아가기" : "NextStage";
+            nextBtn.text = isFinalStage ? "Main Screen" : "NextStage";
         }
 
         resultPanel.style.display = DisplayStyle.Flex;
