@@ -169,3 +169,8 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Exceptions for portfolio web slider media and WebGL template images (serve directly without Git LFS)
+Assets/slide*.png                -lfs -filter -diff -merge binary
+Assets/slide*.mp4                -lfs -filter -diff -merge binary
+Build/WebGL/TemplateData/*.png   -lfs -filter -diff -merge binary
