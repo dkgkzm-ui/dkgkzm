@@ -80,7 +80,11 @@
                 <a href="#retrospective" class="text-sm font-medium hover:text-brand-cyan transition-colors">회고</a>
                 <a href="#contact" class="text-sm font-medium hover:text-brand-cyan transition-colors">연락처</a>
             </nav>
-            <div class="flex items-center gap-4">
+            <div class="flex items-center gap-3">
+                <a href="Build/WebGL/index.html" target="_blank" rel="noopener noreferrer" onclick="return handleWebGLClick(event)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-brand-cyan/15 hover:bg-brand-cyan/25 text-brand-cyan text-xs font-semibold border border-brand-cyan/40 transition-colors">
+                    <i class="fa-solid fa-play text-[10px]"></i>
+                    <span>WebGL 플레이</span>
+                </a>
                 <a href="https://github.com/dkgkzm-ui/dkgkzm" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-brand-cyan transition-colors text-xl" title="GitHub 저장소 바로가기">
                     <i class="fa-brands fa-github"></i>
                 </a>
@@ -106,6 +110,10 @@
                 캐릭터 타워를 소환해 적을 막고 모은 골드로 캐릭터를 진화시켜 다양한 타워로 클리어하는 재미를 선사하는 타워 디펜스 게임
             </p>
             <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="Build/WebGL/index.html" target="_blank" rel="noopener noreferrer" onclick="return handleWebGLClick(event)" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-blue hover:opacity-90 text-brand-darker font-bold text-base shadow-lg shadow-brand-cyan/20 transition-all">
+                    <i class="fa-solid fa-play"></i>
+                    <span>웹에서 바로 플레이 (WebGL)</span>
+                </a>
                 <a href="https://github.com/dkgkzm-ui/dkgkzm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gray-800 hover:bg-gray-700 text-white font-semibold text-base border border-gray-700 transition-colors">
                     <i class="fa-brands fa-github"></i>
                     <span>GitHub 저장소</span>
@@ -791,6 +799,17 @@
                 }
             }, 5000);
         });
+
+        const GITHUB_PAGES_WEBGL_URL = 'https://dkgkzm-ui.github.io/dkgkzm/Build/WebGL/index.html';
+
+        function handleWebGLClick(event) {
+            if (window.location.protocol === 'file:') {
+                event.preventDefault();
+                window.open(GITHUB_PAGES_WEBGL_URL, '_blank', 'noopener,noreferrer');
+                return false;
+            }
+            return true;
+        }
 
         function switchCodeTab(tabName) {
             document.querySelectorAll('.code-panel').forEach(panel => {
