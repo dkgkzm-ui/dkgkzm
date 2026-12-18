@@ -1,8 +1,7 @@
 :root {
 
 }
-CSS
-/* 전체 화면 컨테이너: 하단 중앙에 패널을 띄움 */
+
 #root {
     flex-grow: 1;
     justify-content: flex-end;
@@ -138,7 +137,7 @@ CSS
     border-radius: 6px;
 }
 
-
+#Topbar > Label {
     font-size: 18px;
     -unity-font-style: bold;
     -unity-text-align: middle-left;
