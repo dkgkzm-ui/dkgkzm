@@ -57,7 +57,7 @@ AnimatorController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Fire Ball
+  m_Name: Fire ball
   serializedVersion: 6
   m_AnimatorParameters: []
   m_AnimatorLayers:
