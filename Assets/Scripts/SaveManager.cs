@@ -6,6 +6,7 @@ public static class SaveManager
     static string GetSavePath()
     {
         return Path.Combine(Application.persistentDataPath, "save.txt");
+    }
     public static int LoadSave()
     {
 #if UNITY_WEBGL && !UNITY_EDITOR
