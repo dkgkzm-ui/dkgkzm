@@ -8,7 +8,7 @@ public class TowerUpgrade : MonoBehaviour
    
     public string towerType = "Normal,Magic"; 
     TowerAttack towerAttack; 
-    SpriteRenderer renderer; 
+    new SpriteRenderer renderer; 
 
 
 

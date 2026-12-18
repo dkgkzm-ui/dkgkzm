@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 public class Gamemanager : MonoBehaviour
 {
     public static Gamemanager instance;
-    public PanelRenderer renderer;
+    public new PanelRenderer renderer;
 
     public int gold = 100;
 

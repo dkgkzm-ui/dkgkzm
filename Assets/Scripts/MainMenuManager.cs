@@ -4,7 +4,7 @@ using UnityEngine.UIElements;
 
 public class MainMenuManager : MonoBehaviour
 {
-    public PanelRenderer renderer;
+    public new PanelRenderer renderer;
 
     Button stage1Btn;
 
