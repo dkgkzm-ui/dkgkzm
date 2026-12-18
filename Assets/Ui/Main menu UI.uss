@@ -2,7 +2,6 @@
 
 }
 
-/* 전체 배경 컨테이너 */
 #root {
     flex-grow: 1;
     width: 100%;
@@ -18,7 +17,6 @@
     padding-right: 40px;
 }
 
-/* 게임 타이틀 텍스트 (상단 중앙) */
 #TitleText {
     -unity-font-definition: initial;
     -unity-font: url("Fonts/NotoSerifKR.ttf");
@@ -35,7 +33,6 @@
    
 }
 
-/* 스테이지 버튼들을 감싸는 중앙 가로형 레트로 프레임 패널 (1행 5개 + 2행 중앙 정렬) */
 #StagePanel {
     flex-grow: 0;
     flex-shrink: 0;
@@ -63,7 +60,6 @@
     margin-bottom: 0px;
 }
 
-/* 스테이지 버튼 공통 스타일 (Stage1Btn ~ Stage6Btn) */
 #StagePanel > Button {
     width: 140px;
     height: 48px;
@@ -98,7 +94,6 @@
     background-color: rgb(20, 26, 40);
 }
 
-/* 잠긴 스테이지 처리용 (C#에서 SetEnabled(false) 시 자동 적용) */
 #StagePanel > Button:disabled {
     background-color: rgba(20, 24, 34, 0.55);
     border-color: rgba(110, 118, 135, 0.35);
@@ -106,7 +101,6 @@
     scale: 1 1;
 }
 
-/* 게임 종료 버튼 (하단 중앙) */
 #QuitBtn {
     width: 128px;
     height: 36px;
