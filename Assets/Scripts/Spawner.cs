@@ -2,26 +2,26 @@ using UnityEngine;
 
 public class Spawner : MonoBehaviour
 {
-    public GameObject[] WP; //등떠밀때 전달해줄 좌표들
+    public GameObject[] WP; 
 
-    public GameObject enemyPrefab;//등떠밀 엑스트라 프리팹
+    public GameObject enemyPrefab;
 
-    public float spawnInterval = 1.5f; //적이 등장하는 시간
+    public float spawnInterval = 1.5f; 
 
-    float spawnTimer = 0; //1프레임마다 0.018정도를 덧셈
+    float spawnTimer = 0; 
 
     
-    public int maxSpawnCount = 10; //한 라운드에 나오는 일반 적 수
+    public int maxSpawnCount = 10; 
     int spawnCount = 0;
 
     
-    public GameObject bossPrefab;        // 마지막에 등장할 보스 프리팹
-    public float bossSpawnDelay = 16.0f;  // 일반 적 스폰 종료 후 보스 등장 대기 시간
+    public GameObject bossPrefab;        
+    public float bossSpawnDelay = 16.0f; 
     bool bossSpawned = false;
 
     float BossspawnTimer = 0;
 
-    // 보스가 지정되어 있으면 보스까지 스폰되어야 웨이브 완료로 인정
+   
     public bool IsSpawnFinished => spawnCount >= maxSpawnCount && (bossPrefab == null || bossSpawned);
 
     void Start()
@@ -31,7 +31,7 @@ public class Spawner : MonoBehaviour
 
     void Update()
     {
-        // 1단계: 일반 몬스터 스폰
+       
         if (spawnCount < maxSpawnCount)
         {
             spawnTimer += Time.deltaTime;
@@ -44,7 +44,7 @@ public class Spawner : MonoBehaviour
             return;
         }
 
-        // 2단계: 보스 웨이브 (bossPrefab이 지정된 경우 마지막에 1마리 등장)
+        
         if (bossPrefab != null && !bossSpawned)
         {
             BossspawnTimer += Time.deltaTime;

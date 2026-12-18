@@ -98,9 +98,9 @@ public class MainMenuManager : MonoBehaviour
     }
     void Quit()
     {
-        //Application.Quit(); //빌드 이후 끌 때 사용
+        
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.ExitPlaymode(); //유니티 플레이모드에서 사용
+        UnityEditor.EditorApplication.ExitPlaymode(); 
 #endif
        
 

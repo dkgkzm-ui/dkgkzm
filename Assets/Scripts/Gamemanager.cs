@@ -17,7 +17,7 @@ public class Gamemanager : MonoBehaviour
 
     public bool isGameOver = false;
 
-    //Ui 요소들
+    
 
     Label goldText;
 
@@ -42,7 +42,7 @@ public class Gamemanager : MonoBehaviour
     public int stageNumber = 1;
     void Awake()
     {
-        instance = this;//유니티에서 패턴을 단일화 하는 기법
+        instance = this;
         remainEnemies = totalEnemies;
         renderer.RegisterUIReloadCallback(OnUIReload);
     }
@@ -79,7 +79,7 @@ public class Gamemanager : MonoBehaviour
         Time.timeScale = 1;
         SceneManager.LoadScene(titleSceneName);
     }
-    void UpdateHUD() //변화가 있을때마다 실행해 줘야 하는 메서드
+    void UpdateHUD() 
     {
         goldText.text = "GOLD : " + gold;
         lifeText.text = "LIFE : " + life;
@@ -140,7 +140,7 @@ public class Gamemanager : MonoBehaviour
         {
             return;
         }
-        life -= amount;//보스 구현시 더 큰 데미지
+        life -= amount;
         if(life < 0)
         {
             life = 0;
@@ -148,7 +148,7 @@ public class Gamemanager : MonoBehaviour
         if (life <= 0)
         {
             isGameOver = true;
-            Time.timeScale = 0; //Time.deltaTime * Time.TimeScale 이 실제 적용값 0.016 * 1
+            Time.timeScale = 0; 
             resultText.text = "GameOver!!!";
             if (nextBtn != null) nextBtn.style.display = DisplayStyle.None;
             resultPanel.style.display = DisplayStyle.Flex;

@@ -33,7 +33,7 @@ public class TowerAttack : MonoBehaviour
         float currentDelay = Mathf.Max(0.1f, attackDelay - attackDelayReduction);
         if(attackTimer >= currentDelay)
         {
-            //공격 구현
+            
             attackTimer = 0;
             Transform target = FindEnemy();
             
@@ -67,10 +67,10 @@ public class TowerAttack : MonoBehaviour
     }
     public Transform FindEnemy()
     {
-        //몬스터 중에 반경 내에서 가장 가까운 적을 탐색
+       
         GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
-        Transform nearest = null; //반경 내에 들어온 적들 중 가장 가까운 적
-        float shortesDistance = attackRange; //반경 내 적의 거리중 가장 짧은 거리
+        Transform nearest = null; 
+        float shortesDistance = attackRange; 
         
         for (int i = 0; i < enemies.Length; i++)
         {
@@ -83,7 +83,7 @@ public class TowerAttack : MonoBehaviour
             }
 
         }
-        return nearest; //null이 아니라 (0,0,0)을 반환하도록
+        return nearest; 
     }
     void Fire(Transform target)
     {
@@ -91,7 +91,7 @@ public class TowerAttack : MonoBehaviour
         Bullet bullet = bulletObj.GetComponent<Bullet>();
         bullet.Setup(target, dmg, towerType, towerLevel);
     }
-    //가상의 선을 만들어서 개발자만 보이게 표시하는 방법
+   
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;

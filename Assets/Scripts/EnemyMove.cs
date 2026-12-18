@@ -4,9 +4,9 @@ public class EnemyMove : MonoBehaviour
 {
     public float moveSpeed = 2.0f;
 
-    public GameObject[] WP;   // WP[0] 시작점, WP[1] 첫번째 목적지
+    public GameObject[] WP;   
 
-    int currentIndex = 0; //목적지 WP번호
+    int currentIndex = 0; 
 
     Animator anim;
 
@@ -44,7 +44,7 @@ public class EnemyMove : MonoBehaviour
 
                 int damage = isBoss ? Gamemanager.instance.life : 1;
                 Gamemanager.instance.LoseLife(damage);
-                Destroy(gameObject);//소문자 게임 오브젝트는 배우를 뜻함
+                Destroy(gameObject);
             }
         }
         

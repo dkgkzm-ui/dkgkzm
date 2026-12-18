@@ -11,8 +11,7 @@ public class EnemyHealth : MonoBehaviour
     Transform hpBar;
 
     public string animPrefix = "slime";
-    //얻어 맞는 메서드
-    //죽는 메서드
+   
     public float fadeSpeed = 0.5f; 
 
     bool isDead = false;
@@ -24,7 +23,7 @@ public class EnemyHealth : MonoBehaviour
     {
         currentHp = maxHP;
         hpBar = transform.Find("HpBar");
-        hpFill = transform.Find("HpBar/Fill");  //자식 오브젝트 검색
+        hpFill = transform.Find("HpBar/Fill");  
         UpdateHPBar();
         sr = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();

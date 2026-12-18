@@ -3,9 +3,9 @@ using UnityEngine;
 
 public class MapWindSway : MonoBehaviour
 {
-    public float swayAngle = 3.5f;     // 흔들리는 각도
-    public float swaySpeed = 2.0f;     // 흔들리는 속도
-    public float windmillSpeed = 60f;  // 풍차 날개 회전 속도
+    public float swayAngle = 3.5f;     
+    public float swaySpeed = 2.0f;     
+    public float windmillSpeed = 60f;  
 
     struct SwayItem
     {
@@ -21,14 +21,14 @@ public class MapWindSway : MonoBehaviour
     {
         foreach (Transform child in transform)
         {
-            // 풍차 날개는 회전 리스트에 등록
+           
             if (child.name.Contains("WindmillBlades"))
             {
                 windmillBlades.Add(child);
                 continue;
             }
 
-            // 돌, 나무, 풍차 몸통은 흔들림 제외
+            
             if (child.name.Contains("Rock") || child.name.Contains("Tree") || child.name.Contains("Windmill")) continue;
 
             items.Add(new SwayItem

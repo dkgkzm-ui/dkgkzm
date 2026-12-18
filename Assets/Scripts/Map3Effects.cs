@@ -2,15 +2,15 @@ using UnityEngine;
 
 public class Map3Effects : MonoBehaviour
 {
-    [Header("해초 흔들림")]
+   
     public float seaweedAngle = 4f;
     public float seaweedSpeed = 1.8f;
 
-    [Header("물방울 떠오름")]
+    
     public float bubbleSpeed = 0.6f;
     public float bubbleRiseHeight = 0.8f;
 
-    [Header("진주 위아래 움직임")]
+    
     public float pearlSpeed = 2.0f;
     public float pearlHeight = 0.08f;
 
@@ -48,13 +48,13 @@ public class Map3Effects : MonoBehaviour
 
             string n = t.name;
 
-            // 1. 해초: 좌우로 부드럽게 흔들림
+            
             if (n.Contains("Seaweed") || n.Contains("Kelp") || n.Contains("Weed") || n.Contains("Grass"))
             {
                 float angle = Mathf.Sin(Time.time * seaweedSpeed + offsets[i]) * seaweedAngle;
                 t.localRotation = baseRot[i] * Quaternion.Euler(0f, 0f, angle);
             }
-            // 2. 물방울: 지속적으로 위로 살짝 떠오름
+           
             else if (n.Contains("Bubble"))
             {
                 float progress = Mathf.Repeat(Time.time * bubbleSpeed + offsets[i], 1f);
@@ -64,11 +64,11 @@ public class Map3Effects : MonoBehaviour
                 if (renderers[i] != null)
                 {
                     Color c = renderers[i].color;
-                    c.a = Mathf.Sin(progress * Mathf.PI); // 나타났다 서서히 사라짐
+                    c.a = Mathf.Sin(progress * Mathf.PI); 
                     renderers[i].color = c;
                 }
             }
-            // 3. 진주: 위아래로 약간씩 둥실둥실 움직임
+            
             else if (n.Contains("Pearl") || n.Contains("Shell") || n.Contains("Clam"))
             {
                 float y = Mathf.Sin(Time.time * pearlSpeed + offsets[i]) * pearlHeight;

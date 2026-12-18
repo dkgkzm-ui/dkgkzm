@@ -5,8 +5,7 @@ public static class SaveManager
 {
     static string GetSavePath()
     {
-        return Path.Combine(Application.persistentDataPath, "save.txt");//어디 저장될지 경로를 확인하는 방법이다.
-    }
+        return Path.Combine(Application.persistentDataPath, "save.txt");
     public static int LoadSave()
     {
 #if UNITY_WEBGL && !UNITY_EDITOR
@@ -20,13 +19,13 @@ public static class SaveManager
         }
         string text = File.ReadAllText(path);
         int stage = int.Parse(text);
-        //파일이 존재하는 경우 여기에 코드를 작성하시오
+       
         return stage;
 #endif
     }
     public static void SaveStage(int stage)
     {
-        int currentClear = LoadSave(); //기존에 클리어한 값을 받아옴
+        int currentClear = LoadSave(); 
         if(stage <= currentClear)
         {
             return;

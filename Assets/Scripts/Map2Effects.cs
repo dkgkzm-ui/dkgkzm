@@ -19,7 +19,7 @@ public class Map2Effects : MonoBehaviour
             children[i] = transform.GetChild(i);
             baseScale[i] = children[i].localScale;
 
-            // 분화구: 위로 피어오르는 연기 생성
+           
             if (children[i].name.Contains("Volcano"))
                 AddSmoke(children[i]);
         }
@@ -32,7 +32,7 @@ public class Map2Effects : MonoBehaviour
             Transform t = children[i];
             if (t == null) continue;
 
-            // 마그마: 가로/세로가 번갈아 부풀며 보글보글 연출
+            
             if (t.name.Contains("Magma") || t.name.Contains("Lava"))
             {
                 float w = Mathf.Sin(Time.time * speed + i) * magmaBubble;

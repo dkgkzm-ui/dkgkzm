@@ -6,19 +6,19 @@ using UnityEngine.UIElements;
 
 public class TowerManager : MonoBehaviour
 {
-    public Tilemap buildable;//포트폴리오에서 사용하라고 만든 기능,객체 지향    생각 타워를 건설 할 수 있도록 지정된 위치찾기용
+    public Tilemap buildable;
 
-    public GameObject towerPrefab;//건설할 타워의 프리팹
+    public GameObject towerPrefab;
 
     public GameObject towerLv2Prefab;
 
-    public GameObject towerLv3Prefab; // 3레벨 (서브 주인공)
+    public GameObject towerLv3Prefab; 
 
     public GameObject towerLv4Prefab;
 
-    Dictionary<Vector3Int, GameObject> placedTowers = new Dictionary<Vector3Int, GameObject>(); //타워가 현재 위치해 있는 좌표값, 그 좌표에 있는 타워
+    Dictionary<Vector3Int, GameObject> placedTowers = new Dictionary<Vector3Int, GameObject>(); 
 
-    //Ul요소
+    
 
     public PanelRenderer panelRenderer;
 
@@ -44,8 +44,8 @@ public class TowerManager : MonoBehaviour
 
     Button electircBtn;
     //타워 선택을 위한 변수
-    Vector3Int selectedCellpos;//마지막으로 선택한 타워가 들어있는 타일좌표
-    GameObject selectedTower;//마지막으로 선택한 타워
+    Vector3Int selectedCellpos;
+    GameObject selectedTower;
 
   
    
@@ -73,7 +73,7 @@ public class TowerManager : MonoBehaviour
         ClosePanel();
     }
 
-    //infoText를 갱신하는 메서드
+    
     void InfoText()
     {
         TowerUpgrade upgrade = selectedTower.GetComponent<TowerUpgrade>();
@@ -186,7 +186,7 @@ public class TowerManager : MonoBehaviour
         else if (upgrade.level == 2 && towerLv3Prefab != null)
         {
             TowerUpgrade newUpgrade = ReplaceSelectedTower(towerLv3Prefab, towerLv3Offset);
-            newUpgrade.level = 2; // 2에서 3으로 올라가도록 맞춤!
+            newUpgrade.level = 2; 
             newUpgrade.UpgradeSplash();
         }
         else if (upgrade.level == 3 && towerLv4Prefab != null)
@@ -216,8 +216,6 @@ public class TowerManager : MonoBehaviour
         ClosePanel();
         
         
-        //화면상의 타워삭제
-        //변수상의 타워삭제
     }
     void Update()
     {
@@ -225,7 +223,7 @@ public class TowerManager : MonoBehaviour
 
         if (Input.GetMouseButtonDown(0))
         {
-            //타워 건설
+            
             PlaceTower();
             
 
@@ -235,9 +233,9 @@ public class TowerManager : MonoBehaviour
     {
         
         Vector3 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        mousePos.z = 0;       //카메라 표면을 클릭하고 있는 상황이니 지표면으로 바꿔주려면 z값을 0으로 변환
-        //마우스 클릭 좌표값을 TileMap을 통해 타일의 좌표값으로 변환
-        Vector3Int cellPos = buildable.WorldToCell(mousePos);// 좌표를 보다 편하게 보기 위해서
+        mousePos.z = 0;     
+       
+        Vector3Int cellPos = buildable.WorldToCell(mousePos);
         bool check = buildable.HasTile(cellPos);
         
         if (buildable.HasTile(cellPos) == false)

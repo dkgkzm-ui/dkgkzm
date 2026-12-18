@@ -13,7 +13,7 @@ public class Bullet : MonoBehaviour
 
     int towerLevel = 1;
 
-    List<Transform> hitEnemies = new List<Transform>();  //특수타워 구현을 위한 변수
+    List<Transform> hitEnemies = new List<Transform>();  
 
     int remainBounce = 2;
 
