@@ -315,7 +315,7 @@
     border-radius: 0px;
     border-width: 0px;
     background-color: rgba(0, 0, 0, 0);
-    background-image: url("project://database/Assets/UI/Skill_Guitar_Icon.png");
+    background-image: url("project://database/Assets/Ui/Skill_Guitar_Icon.png");
     -unity-background-scale-mode: scale-to-fit;
     font-size: 18px;
     -unity-font-style: bold;

@@ -20,7 +20,7 @@
 
 /* 게임 타이틀 텍스트 (상단 중앙) */
 #TitleText {
-    -unity-font-definition: none;
+    -unity-font-definition: initial;
     -unity-font: url("Fonts/NotoSerifKR.ttf");
     font-size: 62px;
     -unity-font-style: bold;
