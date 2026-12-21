@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Ui/Main%20menu%20UI.uss?fileID=7433441132597879392&amp;guid=610b5434be3870147891a17217096eae&amp;type=3#Main menu UI"/>
+    <ui:VisualElement name="root" style="flex-grow: 1; width: 100%; height: 100%; flex-direction: column; justify-content: space-between; align-items: center;">
+        <ui:Label text="캐릭터 타워 디펜스" name="TitleText"/>
+        <ui:VisualElement name="StagePanel" style="flex-grow: 0; border-left-color: rgba(106, 106, 105, 0.85); border-right-color: rgba(106, 106, 105, 0.85); border-top-color: rgba(106, 106, 105, 0.85); border-bottom-color: rgba(106, 106, 105, 0.85);">
+            <ui:Button text="Stage1" name="Stage1Btn" style="border-left-color: rgba(81, 230, 76, 0.85); border-right-color: rgba(81, 230, 76, 0.85); border-top-color: rgba(81, 230, 76, 0.85); border-bottom-color: rgba(81, 230, 76, 0.85);"/>
+            <ui:Button text="Stage2" name="Stage2Btn" style="border-left-color: rgba(81, 230, 76, 0.85); border-right-color: rgba(81, 230, 76, 0.85); border-top-color: rgba(81, 230, 76, 0.85); border-bottom-color: rgba(81, 230, 76, 0.85);"/>
+            <ui:Button text="Stage3" name="Stage3Btn" style="border-left-color: rgba(81, 230, 76, 0.85); border-right-color: rgba(81, 230, 76, 0.85); border-top-color: rgba(81, 230, 76, 0.85); border-bottom-color: rgba(81, 230, 76, 0.85);"/>
+            <ui:Button text="Stage4" name="Stage4Btn" style="border-left-color: rgba(81, 230, 76, 0.85); border-right-color: rgba(81, 230, 76, 0.85); border-top-color: rgba(81, 230, 76, 0.85); border-bottom-color: rgba(81, 230, 76, 0.85);"/>
+            <ui:Button text="Stage5" name="Stage5Btn" style="border-left-color: rgba(81, 230, 76, 0.85); border-right-color: rgba(81, 230, 76, 0.85); border-top-color: rgba(81, 230, 76, 0.85); border-bottom-color: rgba(81, 230, 76, 0.85);"/>
+            <ui:Button text="Stage6" name="Stage6Btn" style="border-left-color: rgba(81, 230, 76, 0.85); border-right-color: rgba(81, 230, 76, 0.85); border-top-color: rgba(81, 230, 76, 0.85); border-bottom-color: rgba(81, 230, 76, 0.85);"/>
+        </ui:VisualElement>
+        <ui:Button text="Exit" name="QuitBtn"/>
+    </ui:VisualElement>
+</ui:UXML>

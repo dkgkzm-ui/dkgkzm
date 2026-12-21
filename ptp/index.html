@@ -1,0 +1,1117 @@
+Created At: 2026-12-12T19:59:37+09:00
+Completed At: 2026-12-12T20:02:11+09:00
+Command exited with code 0.
+
+Command output:
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박지승 | 게임 클라이언트 프로그래머 포트폴리오</title>
+        <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Self-contained Cross-Browser Styles (No external Tailwind JS CDN required!) -->
+    <style>
+        /* Preflight Reset */
+        *, ::before, ::after {
+            box-sizing: border-box;
+            border-width: 0;
+            border-style: solid;
+            border-color: #374151;
+        }
+        html {
+            line-height: 1.5;
+            -webkit-text-size-adjust: 100%;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        body {
+            margin: 0;
+            line-height: inherit;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-size: inherit;
+            font-weight: inherit;
+            margin: 0;
+        }
+        p, blockquote, pre, ul, ol {
+            margin: 0;
+        }
+        ul, ol {
+            list-style: none;
+            padding: 0;
+        }
+        a {
+            color: inherit;
+            text-decoration: inherit;
+        }
+        button {
+            font-family: inherit;
+            font-size: 100%;
+            font-weight: inherit;
+            line-height: inherit;
+            color: inherit;
+            margin: 0;
+            padding: 0;
+            background-color: transparent;
+            background-image: none;
+            cursor: pointer;
+        }
+        img, video, svg {
+            display: block;
+            max-width: 100%;
+        }
+        strong {
+            font-weight: 700;
+        }
+        code, pre {
+            font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        }
+
+        /* Custom Scrollbar for code blocks */
+        pre::-webkit-scrollbar, .code-panel::-webkit-scrollbar {
+            height: 8px;
+            width: 8px;
+        }
+        pre::-webkit-scrollbar-track, .code-panel::-webkit-scrollbar-track {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        pre::-webkit-scrollbar-thumb, .code-panel::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 4px;
+        }
+
+        /* Slider transitions & Safari/Cross-browser fix */
+        .slide-container {
+            transition: transform 0.5s ease-in-out;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+        }
+        .slide-container > div {
+            min-width: 100%;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Code Syntax Highlighting */
+        .c-keyword { color: #569cd6; }
+        .c-type { color: #4ec9b0; }
+        .c-string { color: #ce9178; }
+        .c-comment { color: #6a9955; }
+        .c-method { color: #dcdcaa; }
+        .c-number { color: #b5cea8; }
+        .code-panel { overflow: auto; }
+
+        /* Fonts */
+        .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; }
+        .font-mono { font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+        .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+        /* Position & Z-index */
+        .fixed { position: fixed; }
+        .absolute { position: absolute; }
+        .relative { position: relative; }
+        .top-0 { top: 0; }
+        .top-4 { top: 1rem; }
+        .top-1\/2 { top: 50%; }
+        .bottom-4 { bottom: 1rem; }
+        .left-4 { left: 1rem; }
+        .left-1\/2 { left: 50%; }
+        .right-4 { right: 1rem; }
+        .z-10 { z-index: 10; }
+        .z-50 { z-index: 50; }
+        .-translate-x-1\/2 { transform: translateX(-50%); }
+        .-translate-y-1\/2 { transform: translateY(-50%); }
+
+        /* Display & Layout */
+        .block { display: block; }
+        .flex { display: flex; }
+        .inline-flex { display: inline-flex; }
+        .grid { display: grid; }
+        .hidden { display: none; }
+        .flex-col { flex-direction: column; }
+        .flex-wrap { flex-wrap: wrap; }
+        .flex-shrink-0 { flex-shrink: 0; }
+        .items-center { align-items: center; }
+        .justify-center { justify-content: center; }
+        .justify-between { justify-content: space-between; }
+        .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+
+        /* Gaps & Spacing */
+        .gap-1\.5 { gap: 0.375rem; }
+        .gap-2 { gap: 0.5rem; }
+        .gap-3 { gap: 0.75rem; }
+        .gap-4 { gap: 1rem; }
+        .gap-6 { gap: 1.5rem; }
+        .gap-8 { gap: 2rem; }
+        .space-x-8 > :not([hidden]) ~ :not([hidden]) { margin-left: 2rem; }
+        .space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.375rem; }
+        .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+        .space-y-3\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.875rem; }
+        .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+        .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.5rem; }
+
+        /* Sizing */
+        .w-3 { width: 0.75rem; }
+        .h-3 { height: 0.75rem; }
+        .w-12 { width: 3rem; }
+        .h-12 { height: 3rem; }
+        .h-16 { height: 4rem; }
+        .w-full { width: 100%; }
+        .h-full { height: 100%; }
+        .max-w-xl { max-width: 36rem; }
+        .max-w-2xl { max-width: 42rem; }
+        .max-w-5xl { max-width: 64rem; }
+        .max-w-7xl { max-width: 80rem; }
+        .max-h-\[520px\] { max-height: 520px; }
+        .aspect-video { aspect-ratio: 16 / 9; }
+
+        /* Margins & Padding */
+        .mx-auto { margin-left: auto; margin-right: auto; }
+        .mt-1 { margin-top: 0.25rem; }
+        .mt-2 { margin-top: 0.5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mr-1 { margin-right: 0.25rem; }
+        .mr-2 { margin-right: 0.5rem; }
+        .mb-1 { margin-bottom: 0.25rem; }
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-3 { margin-bottom: 0.75rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-12 { margin-bottom: 3rem; }
+        .mb-16 { margin-bottom: 4rem; }
+        .mb-20 { margin-bottom: 5rem; }
+        .mb-24 { margin-bottom: 6rem; }
+        .p-4 { padding: 1rem; }
+        .p-5 { padding: 1.25rem; }
+        .p-6 { padding: 1.5rem; }
+        .p-7 { padding: 1.75rem; }
+        .p-8 { padding: 2rem; }
+        .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+        .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+        .px-4 { padding-left: 1rem; padding-right: 1rem; }
+        .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+        .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+        .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+        .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+        .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+        .py-14 { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+        .pt-8 { padding-top: 2rem; }
+        .pt-16 { padding-top: 4rem; }
+        .pb-4 { padding-bottom: 1rem; }
+        .pb-8 { padding-bottom: 2rem; }
+
+        /* Overflow & Media */
+        .overflow-hidden { overflow: hidden; }
+        .overflow-x-auto { overflow-x: auto; }
+        .overflow-x-hidden { overflow-x: hidden; }
+        .object-cover { object-fit: cover; }
+
+        /* Typography */
+        .text-xs { font-size: 0.75rem; line-height: 1rem; }
+        .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+        .text-base { font-size: 1rem; line-height: 1.5rem; }
+        .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+        .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+        .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+        .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+        .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+        .font-medium { font-weight: 500; }
+        .font-semibold { font-weight: 600; }
+        .font-bold { font-weight: 700; }
+        .font-extrabold { font-weight: 800; }
+        .leading-relaxed { line-height: 1.625; }
+        .tracking-tight { letter-spacing: -0.025em; }
+        .tracking-wider { letter-spacing: 0.05em; }
+        .uppercase { text-transform: uppercase; }
+        .text-left { text-align: left; }
+        .text-center { text-align: center; }
+        .text-right { text-align: right; }
+
+        /* Text Colors */
+        .text-white { color: #ffffff; }
+        .text-transparent { color: transparent; }
+        .text-gray-200 { color: #e5e7eb; }
+        .text-gray-300 { color: #d1d5db; }
+        .text-gray-400 { color: #9ca3af; }
+        .text-gray-500 { color: #6b7280; }
+        .text-brand-cyan { color: #00f2fe; }
+        .text-brand-cyan\/30 { color: rgba(0, 242, 254, 0.3); }
+        .text-brand-blue { color: #4facfe; }
+        .text-brand-blue\/30 { color: rgba(79, 172, 254, 0.3); }
+        .text-cyan-100 { color: #cffafe; }
+        .text-cyan-300 { color: #67e8f9; }
+        .text-blue-300 { color: #93c5fd; }
+        .text-orange-300 { color: #fdba74; }
+        .text-orange-400 { color: #fb923c; }
+        .text-yellow-300 { color: #fde047; }
+        .text-yellow-400 { color: #facc15; }
+        .text-red-300 { color: #fca5a5; }
+        .text-red-400 { color: #f87171; }
+        .text-emerald-300 { color: #6ee7b7; }
+        .text-emerald-400 { color: #34d399; }
+
+        /* Gradient Text */
+        .bg-gradient-to-r { background-image: linear-gradient(to right, #00f2fe, #4facfe); }
+        .from-brand-cyan { --tw-gradient-from: #00f2fe; }
+        .to-brand-blue { --tw-gradient-to: #4facfe; }
+        .bg-clip-text { -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* Background Colors */
+        .bg-brand-darker { background-color: #020617; }
+        .bg-brand-dark\/85 { background-color: rgba(15, 23, 42, 0.85); }
+        .bg-brand-cyan\/10 { background-color: rgba(0, 242, 254, 0.1); }
+        .bg-brand-cyan\/20 { background-color: rgba(0, 242, 254, 0.2); }
+        .bg-brand-blue\/20 { background-color: rgba(79, 172, 254, 0.2); }
+        .bg-\[\#090b14\] { background-color: #090b14; }
+        .bg-\[\#1e1e1e\] { background-color: #1e1e1e; }
+        .bg-\[\#2d2d2d\] { background-color: #2d2d2d; }
+        .bg-black { background-color: #000000; }
+        .bg-black\/60 { background-color: rgba(0, 0, 0, 0.6); }
+        .bg-black\/75 { background-color: rgba(0, 0, 0, 0.75); }
+        .bg-white { background-color: #ffffff; }
+        .bg-white\/40 { background-color: rgba(255, 255, 255, 0.4); }
+        .bg-gray-800 { background-color: #1f2937; }
+        .bg-gray-800\/40 { background-color: rgba(31, 41, 55, 0.4); }
+        .bg-gray-800\/50 { background-color: rgba(31, 41, 55, 0.5); }
+        .bg-gray-900 { background-color: #111827; }
+        .bg-gray-900\/50 { background-color: rgba(17, 24, 39, 0.5); }
+        .bg-gray-900\/60 { background-color: rgba(17, 24, 39, 0.6); }
+        .bg-gray-900\/70 { background-color: rgba(17, 24, 39, 0.7); }
+        .bg-red-500 { background-color: #ef4444; }
+        .bg-yellow-500 { background-color: #eab308; }
+        .bg-green-500 { background-color: #22c55e; }
+        .bg-red-600\/80 { background-color: rgba(220, 38, 38, 0.8); }
+        .bg-red-900\/30 { background-color: rgba(127, 29, 29, 0.3); }
+        .bg-red-950\/20 { background-color: rgba(69, 10, 10, 0.2); }
+        .bg-blue-900\/20 { background-color: rgba(30, 58, 138, 0.2); }
+        .bg-blue-900\/30 { background-color: rgba(30, 58, 138, 0.3); }
+        .bg-blue-950\/20 { background-color: rgba(23, 37, 84, 0.2); }
+        .bg-cyan-900\/30 { background-color: rgba(22, 78, 99, 0.3); }
+        .bg-emerald-950\/20 { background-color: rgba(2, 44, 34, 0.2); }
+
+        /* Borders & Radius */
+        .border { border-width: 1px; }
+        .border-t { border-top-width: 1px; }
+        .border-b { border-bottom-width: 1px; }
+        .border-l-4 { border-left-width: 4px; }
+        .border-transparent { border-color: transparent; }
+        .border-black\/50 { border-color: rgba(0, 0, 0, 0.5); }
+        .border-gray-600\/50 { border-color: rgba(75, 85, 99, 0.5); }
+        .border-gray-700 { border-color: #374151; }
+        .border-gray-700\/50 { border-color: rgba(55, 65, 81, 0.5); }
+        .border-gray-700\/60 { border-color: rgba(55, 65, 81, 0.6); }
+        .border-gray-700\/70 { border-color: rgba(55, 65, 81, 0.7); }
+        .border-gray-800 { border-color: #1f2937; }
+        .border-brand-cyan { border-color: #00f2fe; }
+        .border-brand-cyan\/30 { border-color: rgba(0, 242, 254, 0.3); }
+        .border-brand-cyan\/40 { border-color: rgba(0, 242, 254, 0.4); }
+        .border-blue-800\/50 { border-color: rgba(30, 64, 175, 0.5); }
+        .border-blue-900\/40 { border-color: rgba(30, 58, 138, 0.4); }
+        .border-blue-900\/50 { border-color: rgba(30, 58, 138, 0.5); }
+        .border-cyan-800\/50 { border-color: rgba(21, 94, 117, 0.5); }
+        .border-red-800\/50 { border-color: rgba(153, 27, 27, 0.5); }
+        .border-red-900\/40 { border-color: rgba(127, 29, 29, 0.4); }
+        .border-emerald-900\/40 { border-color: rgba(6, 78, 59, 0.4); }
+        .rounded { border-radius: 0.25rem; }
+        .rounded-md { border-radius: 0.375rem; }
+        .rounded-r-lg { border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; }
+        .rounded-xl { border-radius: 0.75rem; }
+        .rounded-2xl { border-radius: 1rem; }
+        .rounded-full { border-radius: 9999px; }
+
+        /* Effects & Interactions */
+        .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -4px rgba(0, 0, 0, 0.3); }
+        .shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+        .shadow-\[0_0_8px_rgba\(255\,255\,255\,0\.8\)\] { box-shadow: 0 0 8px rgba(255, 255, 255, 0.8); }
+        .backdrop-blur-sm { -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+        .backdrop-blur-md { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+        .opacity-0 { opacity: 0; }
+        .pointer-events-none { pointer-events: none; }
+        .cursor-pointer { cursor: pointer; }
+        .transition-all { transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+        .transition-colors { transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), border-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+
+        /* Hover & Group Hover */
+        .hover\:text-brand-cyan:hover { color: #00f2fe; }
+        .hover\:text-white:hover { color: #ffffff; }
+        .hover\:bg-gray-700:hover { background-color: #374151; }
+        .hover\:bg-gray-800:hover { background-color: #1f2937; }
+        .hover\:bg-white\/80:hover { background-color: rgba(255, 255, 255, 0.8); }
+        .hover\:bg-brand-cyan\/80:hover { background-color: rgba(0, 242, 254, 0.8); }
+        .group:hover .group-hover\:opacity-100 { opacity: 1; }
+        .group:hover .group-hover\:text-brand-cyan { color: #00f2fe; }
+
+        /* Keep slider arrows visible on touch/mobile devices */
+        @media (hover: none) {
+            .group .opacity-0 { opacity: 0.85; }
+        }
+
+        /* Responsive Breakpoints */
+        @media (min-width: 640px) {
+            .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+            .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .sm\:flex-row { flex-direction: row; }
+            .sm\:w-auto { width: auto; }
+        }
+        @media (min-width: 768px) {
+            .md\:flex { display: flex; }
+            .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .md\:text-base { font-size: 1rem; line-height: 1.5rem; }
+            .md\:text-5xl { font-size: 3rem; line-height: 1.15; }
+        }
+        @media (min-width: 1024px) {
+            .lg\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+            .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .lg\:col-span-1 { grid-column: span 1 / span 1; }
+            .lg\:col-span-2 { grid-column: span 2 / span 2; }
+        }
+    </style>
+</head>
+<body class="bg-brand-darker text-gray-200 font-sans antialiased overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-brand-dark/85 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="font-bold text-xl tracking-tight text-white flex items-center gap-2">
+                <i class="fa-solid fa-gamepad text-brand-cyan"></i>
+                <span>DEV. PORTFOLIO</span>
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#project" class="text-sm font-medium hover:text-brand-cyan transition-colors">프로젝트 개요</a>
+                <a href="#system" class="text-sm font-medium hover:text-brand-cyan transition-colors">시스템 구조</a>
+                <a href="#troubleshooting" class="text-sm font-medium hover:text-brand-cyan transition-colors">트러블슈팅</a>
+                <a href="#code-review" class="text-sm font-medium hover:text-brand-cyan transition-colors">객체지향 코드 리뷰</a>
+                <a href="#retrospective" class="text-sm font-medium hover:text-brand-cyan transition-colors">회고</a>
+                <a href="#contact" class="text-sm font-medium hover:text-brand-cyan transition-colors">연락처</a>
+            </nav>
+            <a href="https://github.com/dkgkzm-ui/rabite" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-brand-cyan transition-colors text-xl" title="GitHub 저장소 바로가기">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        
+        <!-- Hero Title -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-cyan/10 border border-brand-cyan/30 text-brand-cyan text-sm font-semibold mb-4">
+                <i class="fa-solid fa-shield-halved"></i> 게임 클라이언트 프로그래머 포트폴리오
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-brand-blue mb-4">
+                박지승 포트폴리오
+            </h1>
+            <p class="text-xl text-white font-semibold mb-2">
+                Project: 캐릭터 타워 디펜스 (2D Tower Defense)
+            </p>
+            <p class="text-base text-gray-400 max-w-2xl mx-auto">
+                캐릭터 타워를 소환해 적을 막고 모은 골드로 캐릭터를 진화시켜 다양한 타워로 클리어하는 재미를 선사하는 타워 디펜스 게임
+            </p>
+        </section>
+
+        <!-- Image & Video Slider (1~4번 스크린샷·영상 유지) -->
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-16 relative group">
+            <div class="relative w-full aspect-video bg-gray-900 rounded-2xl overflow-hidden shadow-2xl border border-gray-700">
+                <div id="slider" class="slide-container flex w-full h-full">
+                    <!-- Slide 1: Main Title Screenshot -->
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="assets/slide1.png" onerror="this.src='https://placehold.co/1280x720/1e293b/00f2fe?text=01.+Character+Tower+Defense+-+Stage+Select+(Stage+1~6)'" alt="캐릭터 타워 디펜스 메인 스테이지 선택 화면" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 left-4 bg-black/75 px-3 py-1.5 rounded text-sm text-white border border-gray-700">
+                            01. 메인 스테이지 선택 화면 (Stage 1 ~ Stage 6)
+                        </div>
+                    </div>
+                    <!-- Slide 2: Stage 1 Gameplay Screenshot -->
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="assets/slide2.png" onerror="this.src='https://placehold.co/1280x720/1e293b/4facfe?text=02.+Stage+1+-+Tower+Placement+%26+WayPoint'" alt="Stage 1 캐릭터 타워 배치 및 WayPoint 이동" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 left-4 bg-black/75 px-3 py-1.5 rounded text-sm text-white border border-gray-700">
+                            02. Stage 1 초원 맵: 캐릭터 타워 배치 및 WayPoint 경로 방어
+                        </div>
+                    </div>
+                    <!-- Slide 3: Stage 2 Upgrade & Splash Screenshot -->
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="assets/slide3.png" onerror="this.src='https://placehold.co/1280x720/1e293b/00f2fe?text=03.+Stage+2+-+Tower+Upgrade+%26+Splash+UI'" alt="Stage 2 타워 진화 및 스플래시 UI" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 left-4 bg-black/75 px-3 py-1.5 rounded text-sm text-white border border-gray-700">
+                            03. Stage 2 화산 맵: 골드 기반 캐릭터 진화(Magic LV.2) 및 Splash 전직 UI
+                        </div>
+                    </div>
+                    <!-- Slide 4: Gameplay Video -->
+                    <div class="w-full h-full flex-shrink-0 relative bg-black flex items-center justify-center">
+                        <video id="game-video" class="w-full h-full object-cover" controls muted loop playsinline preload="auto">
+                            <source src="assets/slide4.mp4" type="video/mp4">
+                            브라우저가 HTML5 비디오를 지원하지 않습니다. (assets/slide4.mp4 경로에 플레이 영상을 배치해주세요)
+                        </video>
+                        <div class="absolute top-4 right-4 bg-red-600/80 px-3 py-1 rounded text-sm text-white font-bold flex items-center gap-2 pointer-events-none">
+                            <i class="fa-solid fa-play"></i> Gameplay Video
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-black/60 hover:bg-brand-cyan/80 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all cursor-pointer backdrop-blur-sm z-10" aria-label="이전 슬라이드">
+                    <i class="fa-solid fa-chevron-left text-xl"></i>
+                </button>
+                <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-black/60 hover:bg-brand-cyan/80 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all cursor-pointer backdrop-blur-sm z-10" aria-label="다음 슬라이드">
+                    <i class="fa-solid fa-chevron-right text-xl"></i>
+                </button>
+
+                <!-- Dots Indicator -->
+                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+                    <button onclick="goToSlide(0)" class="slider-dot w-3 h-3 rounded-full bg-white transition-all shadow-[0_0_8px_rgba(255,255,255,0.8)]" aria-label="1번 슬라이드"></button>
+                    <button onclick="goToSlide(1)" class="slider-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/80 transition-all" aria-label="2번 슬라이드"></button>
+                    <button onclick="goToSlide(2)" class="slider-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/80 transition-all" aria-label="3번 슬라이드"></button>
+                    <button onclick="goToSlide(3)" class="slider-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/80 transition-all" aria-label="4번 슬라이드"></button>
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 mt-2 text-right">
+                * GitHub 저장소의 <code class="text-gray-400">assets/</code> 폴더에 <code class="text-gray-400">slide1.png</code>, <code class="text-gray-400">slide2.png</code>, <code class="text-gray-400">slide3.png</code>, <code class="text-gray-400">slide4.mp4</code> 파일을 넣어 연동할 수 있습니다.
+            </p>
+        </section>
+
+        <!-- 01 & 02. Project Overview & Core Loop (PPT 3~4페이지 기반) -->
+        <section id="project" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- 01. Tech Stack Card -->
+                <div class="lg:col-span-1 space-y-4">
+                    <div class="bg-gray-800/50 p-6 rounded-2xl border border-gray-700/50 backdrop-blur-sm">
+                        <h3 class="text-sm text-brand-cyan font-bold uppercase tracking-wider mb-4">01. 프로젝트 개요 및 기술 스택</h3>
+                        <div class="space-y-3.5 text-sm">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-gray-400">게임 엔진</span>
+                                <span class="font-semibold px-2.5 py-1 bg-gray-900/70 text-gray-200 rounded-md border border-gray-600/50 flex items-center gap-1.5">
+                                    <i class="fa-brands fa-unity text-white"></i> Unity 6.5 (6000.5.10f1)
+                                </span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-gray-400">개발 언어</span>
+                                <span class="font-semibold px-2.5 py-1 bg-blue-900/30 text-blue-300 rounded-md border border-blue-800/50">
+                                    C# (.NET 6.0)
+                                </span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-gray-400">타겟 플랫폼</span>
+                                <span class="font-semibold text-white text-right">PC (Windows) &amp; WebGL</span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-gray-400">형상 관리 및 CI/CD</span>
+                                <span class="font-semibold text-white">GitHub</span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-gray-400">부가 기능 구현</span>
+                                <span class="font-semibold px-2.5 py-1 bg-cyan-900/30 text-cyan-300 rounded-md border border-cyan-800/50">UXML (UI 구현)</span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-gray-400">협업 AI</span>
+                                <span class="font-semibold text-gray-200">GEMINI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://github.com/dkgkzm-ui/rabite" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-3 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-2xl border border-gray-700 transition-colors shadow-lg group">
+                        <i class="fa-brands fa-github text-2xl group-hover:text-brand-cyan text-gray-300 transition-colors"></i>
+                        <div class="text-left">
+                            <span class="font-semibold text-base block">GitHub 저장소 보기</span>
+                            <span class="text-xs text-gray-400 font-mono">github.com/dkgkzm-ui/rabite</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 02. Core Game Loop & System Structure -->
+                <div class="lg:col-span-2 bg-gray-800/50 p-8 rounded-2xl border border-gray-700/50 backdrop-blur-sm">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-layer-group text-brand-blue"></i> 02. 핵심 게임 루프 및 시스템 구조
+                    </h2>
+                    
+                    <div class="space-y-6 text-gray-300 leading-relaxed">
+                        <div class="bg-gray-900/50 p-4 rounded-xl border border-gray-700/60 space-y-1.5">
+                            <div class="text-xs font-mono text-brand-cyan uppercase tracking-wider">Genre &amp; Design Intent</div>
+                            <p class="text-sm md:text-base">
+                                <strong class="text-white">장르:</strong> 타워 디펜스 (Tower Defense)
+                            </p>
+                            <p class="text-sm md:text-base">
+                                <strong class="text-white">기획 의도:</strong> 캐릭터 타워를 소환해 적을 막고 모은 골드로 캐릭터를 진화시켜 다양한 타워로 클리어하는 재미를 선사합니다.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-white font-semibold mb-3 text-lg">🔄 코어 루프 (Core Loop)</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-700/70">
+                                    <div class="text-brand-cyan font-bold text-sm mb-1">CORE LOOP 01</div>
+                                    <div class="text-white font-semibold mb-1">다양한 타워 캐릭터를 사용해보는 재미</div>
+                                    <p class="text-sm text-gray-400">골드를 모아 캐릭터 타워를 소환하고 단계별로 진화(Normal · Magic · Splash · Electric)시키며 다채로운 공격 연출을 운용</p>
+                                </div>
+                                <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-700/70">
+                                    <div class="text-brand-blue font-bold text-sm mb-1">CORE LOOP 02</div>
+                                    <div class="text-white font-semibold mb-1">각 타워의 특성을 이용해 적절한 밸런스를 구성</div>
+                                    <p class="text-sm text-gray-400">적 이동 경로(WayPoint)와 웨이브 특성에 맞춰 단일·광역·연쇄 타워의 밸런스를 조합해 스테이지를 클리어하는 방식</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 03. Game Overview - Enemy Behavior, Tower Design & Core Algorithm (PPT 5~6페이지 기반) -->
+        <section id="system" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center">
+                <i class="fa-solid fa-diagram-project text-brand-cyan mr-2"></i> 03. 게임 개괄 설명 - 적 동작과 타워 설계 · 핵심 알고리즘
+            </h2>
+
+            <!-- Enemy Behavior & Tower Performance -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gray-800/40 p-6 rounded-2xl border border-gray-700/50">
+                    <h4 class="text-white font-bold mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-route text-brand-cyan"></i> 적 동작 원리 (Spawner &amp; WayPoint)
+                    </h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        <strong class="text-white">Spawner(카메라 감독)</strong> WayPoint 방식을 활용하여 적(Prefab)이 필드에 등장했을 때 오더를 내려 <code class="text-cyan-300">Animator</code>와 이동, 체력 스크립트를 들고 있는 적이 WayPoint를 따라 이동하도록 설계했습니다.
+                    </p>
+                </div>
+
+                <div class="bg-gray-800/40 p-6 rounded-2xl border border-gray-700/50">
+                    <h4 class="text-white font-bold mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-burst text-orange-400"></i> 타워 성능 향상: Splash 다중 공격
+                    </h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        공격 사거리 안에 있는 적을 공격 시 주변 반경의 적들에게 <strong class="text-orange-300">Splash 대미지</strong>를 입혀 다중 공격이 가능하도록 구현했습니다.
+                    </p>
+                </div>
+
+                <div class="bg-gray-800/40 p-6 rounded-2xl border border-gray-700/50">
+                    <h4 class="text-white font-bold mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-bolt text-yellow-400"></i> Electric 연쇄 공격 중복 방지
+                    </h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        <strong class="text-yellow-300">Electric</strong> 연쇄 공격 시 이미 피격한 타겟을 <code class="text-yellow-300">hitEnemies</code>에 기록하고 탐색 루프에서 건너뛰어서 무한 루프와 데미지 중복을 방지했습니다.
+                    </p>
+                </div>
+            </div>
+
+            <!-- System Algorithm & Pathfinding Execution Flow -->
+            <div class="bg-gray-800/50 p-8 rounded-2xl border border-gray-700/50">
+                <div class="mb-6">
+                    <span class="px-2.5 py-0.5 bg-brand-cyan/20 text-brand-cyan rounded text-xs font-mono">SYSTEM ALGORITHM &amp; EXECUTION FLOW</span>
+                    <h3 class="text-lg font-bold text-white mt-2">
+                        전이 방식: Spawner → TowerAttack → Bullet → Enemy
+                    </h3>
+                    <p class="text-sm text-gray-400 mt-1">
+                        Spawner가 적을 생성하고 적을 감지한 TowerAttack이 Tower → Bullet → Enemy 에게 순차적으로 명령을 전달하는 방식
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-gray-900/70 p-6 rounded-xl border border-gray-700 relative">
+                        <div class="text-3xl font-extrabold text-brand-cyan/30 font-mono mb-2">01</div>
+                        <h4 class="text-white font-bold mb-2">적 생성 및 움직임 감지</h4>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            <strong class="text-brand-cyan">Spawner</strong>에서 적이 생성되어 타워 앞을 지나가면 타워가 적의 움직임을 감지합니다.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-900/70 p-6 rounded-xl border border-gray-700 relative">
+                        <div class="text-3xl font-extrabold text-brand-blue/30 font-mono mb-2">02</div>
+                        <h4 class="text-white font-bold mb-2">최단 거리 타겟 Bullet 생성</h4>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            움직임을 감지한 타워(<strong class="text-brand-blue">TowerAttack</strong>)가 반경 내에 가장 가까운 적에게 <code class="text-gray-200">Bullet</code>을 <code class="text-gray-200">Instantiate</code>합니다.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-900/70 p-6 rounded-xl border border-gray-700 relative">
+                        <div class="text-3xl font-extrabold text-brand-cyan/30 font-mono mb-2">03</div>
+                        <h4 class="text-white font-bold mb-2">명중 판정 및 Animator 동작 지시</h4>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            <strong class="text-brand-cyan">Bullet</strong>이 적에게 명중 시 적의 <code class="text-gray-200">Animator</code> 모션과 체력·피격 스크립트가 동작하도록 지시합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. Troubleshooting (PPT 7페이지 기반) -->
+        <section id="troubleshooting" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center">
+                <i class="fa-solid fa-wrench text-brand-cyan mr-2"></i> 04. 트러블슈팅: 성능 최적화 및 구조 개선 사례
+            </h2>
+
+            <div class="bg-gray-800/50 p-8 rounded-2xl border border-gray-700/50">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-6 pb-4 border-b border-gray-700">
+                    <h3 class="text-xl font-bold text-white">적(Prefab)의 씬 내 WayPoint 오브젝트 연결 불가 문제 해결</h3>
+                    <span class="px-3 py-1 bg-red-900/30 text-red-300 border border-red-800/50 rounded-full text-xs font-mono">
+                        UnassignedReferenceException
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-red-950/20 border border-red-900/40 p-5 rounded-xl">
+                        <div class="text-red-400 font-bold text-sm mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-circle-exclamation"></i> 문제 상황 (Problem)
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            적(<code class="text-gray-200">Prefab</code>)에게 좌표인 오브젝트 형식의 WayPoint를 직접 찍어 동작하게끔 하려 했으나, 프리팹 에셋에는 씬 오브젝트 연결(<code class="text-red-300">None (Game Object)</code>)이 되지 않아 <code class="text-red-300">UnassignedReferenceException</code> 오류가 발생했습니다.
+                        </p>
+                    </div>
+
+                    <div class="bg-blue-950/20 border border-blue-900/40 p-5 rounded-xl">
+                        <div class="text-brand-blue font-bold text-sm mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-magnifying-glass"></i> 원인 분석 (Cause)
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            프로젝트 에셋으로 저장되는 <code class="text-gray-200">Enemy</code> 프리팹은 특정 씬 하이어라키에 존재하는 WayPoint 오브젝트 참조를 미리 바인딩할 수 없기 때문에 런타임에 경로를 전달받는 주체가 필요했습니다.
+                        </p>
+                    </div>
+
+                    <div class="bg-emerald-950/20 border border-emerald-900/40 p-5 rounded-xl">
+                        <div class="text-emerald-400 font-bold text-sm mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-circle-check"></i> 해결 방법 (Solution)
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            카메라 감독 역할을 하는 <strong class="text-white">Spawner</strong>에 적을 스폰하게 하고 WayPoint 배열(<code class="text-emerald-300">WP0 ~ WP9</code>)을 Spawner에게 장착하여 적 생성 시 전달하도록 수정하니 정상 작동했습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. Object-Oriented Code Review Section (PPT 8페이지 기반 + 실제 프로젝트 코드) -->
+        <section id="code-review" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold mb-3">
+                    <i class="fa-solid fa-code text-brand-cyan mr-2"></i> 05. 객체지향 코드 리뷰
+                </h2>
+                <p class="text-sm text-gray-400">
+                    실제 프로젝트 스크립트(<code class="text-gray-300">TowerAttack.cs</code>, <code class="text-gray-300">Bullet.cs</code>, <code class="text-gray-300">Spawner.cs</code>)를 탭별로 전환하여 확인할 수 있습니다.
+                </p>
+            </div>
+
+            <div class="bg-[#1e1e1e] rounded-xl overflow-hidden shadow-2xl border border-gray-700">
+                <!-- Mac style Window Header with File Tabs -->
+                <div class="bg-[#2d2d2d] px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 border-b border-black/50">
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 font-mono text-xs sm:text-sm" role="tablist">
+                        <button onclick="switchCodeTab('tower')" id="tab-tower" class="code-tab px-3 py-1.5 rounded-md bg-brand-cyan/20 text-brand-cyan border border-brand-cyan/40 font-semibold transition-all cursor-pointer">
+                            TowerAttack.cs
+                        </button>
+                        <button onclick="switchCodeTab('bullet')" id="tab-bullet" class="code-tab px-3 py-1.5 rounded-md bg-gray-800 text-gray-400 hover:text-white border border-transparent transition-all cursor-pointer">
+                            Bullet.cs
+                        </button>
+                        <button onclick="switchCodeTab('spawner')" id="tab-spawner" class="code-tab px-3 py-1.5 rounded-md bg-gray-800 text-gray-400 hover:text-white border border-transparent transition-all cursor-pointer">
+                            Spawner.cs
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Tab 1: TowerAttack.cs -->
+                <div id="code-tower" class="code-panel p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed max-h-[520px]">
+<pre><code><span class="c-keyword">using</span> UnityEngine;
+
+<span class="c-keyword">public class</span> <span class="c-type">TowerAttack</span> : <span class="c-type">MonoBehaviour</span>
+{
+    <span class="c-keyword">float</span> attackRange = <span class="c-number">3.0f</span>;
+    <span class="c-keyword">float</span> attackDelay = <span class="c-number">1.0f</span>;
+    <span class="c-keyword">public static float</span> attackDelayReduction = <span class="c-number">0f</span>;
+    <span class="c-keyword">float</span> attackTimer = <span class="c-number">0</span>;
+
+    <span class="c-keyword">int</span> dmg = <span class="c-number">3</span>;
+    <span class="c-keyword">string</span> towerType = <span class="c-string">"Normal"</span>;
+    <span class="c-keyword">int</span> towerLevel = <span class="c-number">1</span>;
+
+    <span class="c-keyword">public</span> <span class="c-type">GameObject</span> bulletPrefab;
+    <span class="c-type">Animator</span> anim;
+    <span class="c-keyword">public string</span> animPrefix = <span class="c-string">"attack"</span>;
+
+    <span class="c-keyword">private void</span> <span class="c-method">Start</span>()
+    {
+        anim = <span class="c-method">GetComponent</span>&lt;<span class="c-type">Animator</span>&gt;();
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">Update</span>()
+    {
+        attackTimer += <span class="c-type">Time</span>.deltaTime;
+        <span class="c-keyword">float</span> currentDelay = <span class="c-type">Mathf</span>.<span class="c-method">Max</span>(<span class="c-number">0.1f</span>, attackDelay - attackDelayReduction);
+        <span class="c-keyword">if</span> (attackTimer &gt;= currentDelay)
+        {
+            attackTimer = <span class="c-number">0</span>;
+            <span class="c-type">Transform</span> target = <span class="c-method">FindEnemy</span>();
+
+            <span class="c-keyword">if</span> (target != <span class="c-keyword">null</span>)
+            {
+                <span class="c-method">LookAndAttack</span>(target);
+                <span class="c-method">Fire</span>(target);
+                attackTimer = <span class="c-number">0</span>;
+            }
+        }
+    }
+
+    <span class="c-keyword">public</span> <span class="c-type">Transform</span> <span class="c-method">FindEnemy</span>()
+    {
+        <span class="c-comment">// 몬스터 중에 반경 내에서 가장 가까운 적을 탐색</span>
+        <span class="c-type">GameObject</span>[] enemies = <span class="c-type">GameObject</span>.<span class="c-method">FindGameObjectsWithTag</span>(<span class="c-string">"Enemy"</span>);
+        <span class="c-type">Transform</span> nearest = <span class="c-keyword">null</span>;
+        <span class="c-keyword">float</span> shortesDistance = attackRange;
+
+        <span class="c-keyword">for</span> (<span class="c-keyword">int</span> i = <span class="c-number">0</span>; i &lt; enemies.Length; i++)
+        {
+            <span class="c-keyword">float</span> distance = <span class="c-type">Vector2</span>.<span class="c-method">Distance</span>(transform.position, enemies[i].transform.position);
+            <span class="c-keyword">if</span> (distance &lt;= shortesDistance)
+            {
+                shortesDistance = distance;
+                nearest = enemies[i].transform;
+            }
+        }
+        <span class="c-keyword">return</span> nearest;
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">Fire</span>(<span class="c-type">Transform</span> target)
+    {
+        <span class="c-comment">// 타워는 탄환의 세부 효과를 알 필요 없이 자신의 속성만 Setup으로 전달</span>
+        <span class="c-type">GameObject</span> bulletObj = <span class="c-method">Instantiate</span>(bulletPrefab, transform.position, bulletPrefab.transform.rotation);
+        <span class="c-type">Bullet</span> bullet = bulletObj.<span class="c-method">GetComponent</span>&lt;<span class="c-type">Bullet</span>&gt;();
+        bullet.<span class="c-method">Setup</span>(target, dmg, towerType, towerLevel);
+    }
+}</code></pre>
+                </div>
+
+                <!-- Tab 2: Bullet.cs -->
+                <div id="code-bullet" class="code-panel hidden p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed max-h-[520px]">
+<pre><code><span class="c-keyword">using</span> System.Collections.Generic;
+<span class="c-keyword">using</span> UnityEngine;
+
+<span class="c-keyword">public class</span> <span class="c-type">Bullet</span> : <span class="c-type">MonoBehaviour</span>
+{
+    <span class="c-keyword">int</span> dmg;
+    <span class="c-type">Transform</span> target;
+    <span class="c-keyword">float</span> moveSpeed = <span class="c-number">10.0f</span>;
+    <span class="c-keyword">string</span> towerType = <span class="c-string">"Normal"</span>;
+    <span class="c-keyword">int</span> towerLevel = <span class="c-number">1</span>;
+
+    <span class="c-type">List</span>&lt;<span class="c-type">Transform</span>&gt; hitEnemies = <span class="c-keyword">new</span> <span class="c-type">List</span>&lt;<span class="c-type">Transform</span>&gt;(); <span class="c-comment">// 연쇄 공격 중복 피격 방지</span>
+    <span class="c-keyword">int</span> remainBounce = <span class="c-number">2</span>;
+
+    <span class="c-keyword">public void</span> <span class="c-method">Setup</span>(<span class="c-type">Transform</span> targetEnemy, <span class="c-keyword">int</span> bulletDmg, <span class="c-keyword">string</span> type, <span class="c-keyword">int</span> level)
+    {
+        target = targetEnemy;
+        dmg = bulletDmg;
+        towerType = type;
+        towerLevel = level;
+        hitEnemies.<span class="c-method">Clear</span>();
+        remainBounce = (type == <span class="c-string">"Electric"</span>) ? <span class="c-number">2</span> : <span class="c-number">0</span>;
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">Update</span>()
+    {
+        <span class="c-keyword">if</span> (isHit)
+        {
+            <span class="c-keyword">if</span> (target != <span class="c-keyword">null</span>) transform.position = target.position;
+            <span class="c-keyword">return</span>;
+        }
+        <span class="c-keyword">if</span> (target == <span class="c-keyword">null</span>) { <span class="c-method">Destroy</span>(gameObject); <span class="c-keyword">return</span>; }
+
+        <span class="c-comment">// 유도 회전(Atan2) 및 목표 추적 이동(MoveTowards)</span>
+        <span class="c-type">Vector2</span> dir = target.position - transform.position;
+        <span class="c-keyword">float</span> angle = <span class="c-type">Mathf</span>.<span class="c-method">Atan2</span>(dir.y, dir.x) * <span class="c-type">Mathf</span>.Rad2Deg;
+        transform.rotation = <span class="c-type">Quaternion</span>.<span class="c-method">Euler</span>(<span class="c-number">0</span>, <span class="c-number">0</span>, angle);
+
+        transform.position = <span class="c-type">Vector2</span>.<span class="c-method">MoveTowards</span>(transform.position, target.position, moveSpeed * <span class="c-type">Time</span>.deltaTime);
+        <span class="c-keyword">if</span> (<span class="c-type">Vector2</span>.<span class="c-method">Distance</span>(transform.position, target.position) &lt; <span class="c-number">0.1f</span>) <span class="c-method">Hit</span>();
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">Hit</span>()
+    {
+        <span class="c-keyword">if</span> (isHit) <span class="c-keyword">return</span>;
+
+        <span class="c-keyword">if</span> (towerType == <span class="c-string">"Normal"</span> || towerType == <span class="c-string">"Magic"</span>)
+        {
+            target?.<span class="c-method">GetComponent</span>&lt;<span class="c-type">EnemyHealth</span>&gt;()?.<span class="c-method">TakeDamage</span>(dmg);
+        }
+        <span class="c-keyword">else if</span> (towerType == <span class="c-string">"Splash"</span>)
+        {
+            <span class="c-keyword">float</span> splashRange = <span class="c-number">4.0f</span>;
+            <span class="c-type">Vector3</span> hitPos = target != <span class="c-keyword">null</span> ? target.position : transform.position;
+            <span class="c-type">GameObject</span>[] enemies = <span class="c-type">GameObject</span>.<span class="c-method">FindGameObjectsWithTag</span>(<span class="c-string">"Enemy"</span>);
+
+            <span class="c-keyword">for</span> (<span class="c-keyword">int</span> i = <span class="c-number">0</span>; i &lt; enemies.Length; i++)
+            {
+                <span class="c-keyword">if</span> (<span class="c-type">Vector2</span>.<span class="c-method">Distance</span>(hitPos, enemies[i].transform.position) &lt;= splashRange)
+                {
+                    enemies[i].<span class="c-method">GetComponent</span>&lt;<span class="c-type">EnemyHealth</span>&gt;()?.<span class="c-method">TakeDamage</span>(dmg);
+                    <span class="c-keyword">if</span> (enemies[i].transform != target) <span class="c-method">SpawnSplashEffect</span>(enemies[i].transform);
+                }
+            }
+        }
+        <span class="c-keyword">else if</span> (towerType == <span class="c-string">"Electric"</span>)
+        {
+            <span class="c-keyword">if</span> (target != <span class="c-keyword">null</span>)
+            {
+                target.<span class="c-method">GetComponent</span>&lt;<span class="c-type">EnemyHealth</span>&gt;()?.<span class="c-method">TakeDamage</span>(dmg);
+                hitEnemies.<span class="c-method">Add</span>(target);
+            }
+            <span class="c-keyword">if</span> (remainBounce &gt; <span class="c-number">0</span>)
+            {
+                <span class="c-type">Transform</span> nextTarget = <span class="c-method">FindNextTarget</span>();
+                <span class="c-keyword">if</span> (nextTarget != <span class="c-keyword">null</span>)
+                {
+                    target = nextTarget;
+                    remainBounce -= <span class="c-number">1</span>;
+                    dmg = <span class="c-type">Mathf</span>.<span class="c-method">Max</span>(<span class="c-number">1</span>, dmg - <span class="c-number">1</span>);
+                    <span class="c-keyword">return</span>;
+                }
+            }
+        }
+
+        isHit = <span class="c-keyword">true</span>;
+        transform.rotation = <span class="c-type">Quaternion</span>.identity;
+        <span class="c-keyword">if</span> (anim != <span class="c-keyword">null</span>) anim.<span class="c-method">Play</span>(hitAnimName);
+        <span class="c-method">Destroy</span>(gameObject, hitDuration);
+    }
+}</code></pre>
+                </div>
+
+                <!-- Tab 3: Spawner.cs -->
+                <div id="code-spawner" class="code-panel hidden p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed max-h-[520px]">
+<pre><code><span class="c-keyword">using</span> UnityEngine;
+
+<span class="c-keyword">public class</span> <span class="c-type">Spawner</span> : <span class="c-type">MonoBehaviour</span>
+{
+    <span class="c-keyword">public</span> <span class="c-type">GameObject</span>[] WP;           <span class="c-comment">// 전달해줄 WayPoint 좌표 배열</span>
+    <span class="c-keyword">public</span> <span class="c-type">GameObject</span> enemyPrefab;    <span class="c-comment">// 일반 적 프리팹</span>
+    <span class="c-keyword">public float</span> spawnInterval = <span class="c-number">1.5f</span>;
+    <span class="c-keyword">float</span> spawnTimer = <span class="c-number">0</span>;
+
+    <span class="c-keyword">public int</span> maxSpawnCount = <span class="c-number">10</span>;
+    <span class="c-keyword">int</span> spawnCount = <span class="c-number">0</span>;
+
+    <span class="c-keyword">public</span> <span class="c-type">GameObject</span> bossPrefab;     <span class="c-comment">// 마지막에 등장할 보스 프리팹</span>
+    <span class="c-keyword">public float</span> bossSpawnDelay = <span class="c-number">16.0f</span>;
+    <span class="c-keyword">bool</span> bossSpawned = <span class="c-keyword">false</span>;
+    <span class="c-keyword">float</span> BossspawnTimer = <span class="c-number">0</span>;
+
+    <span class="c-keyword">void</span> <span class="c-method">Update</span>()
+    {
+        <span class="c-keyword">if</span> (spawnCount &lt; maxSpawnCount)
+        {
+            spawnTimer += <span class="c-type">Time</span>.deltaTime;
+            <span class="c-keyword">if</span> (spawnTimer &gt;= spawnInterval)
+            {
+                <span class="c-method">SpawnEnemy</span>(enemyPrefab);
+                spawnCount++;
+                spawnTimer = <span class="c-number">0f</span>;
+            }
+            <span class="c-keyword">return</span>;
+        }
+
+        <span class="c-keyword">if</span> (bossPrefab != <span class="c-keyword">null</span> &amp;&amp; !bossSpawned)
+        {
+            BossspawnTimer += <span class="c-type">Time</span>.deltaTime;
+            <span class="c-keyword">if</span> (BossspawnTimer &gt;= bossSpawnDelay)
+            {
+                <span class="c-method">SpawnEnemy</span>(bossPrefab);
+                bossSpawned = <span class="c-keyword">true</span>;
+                BossspawnTimer = <span class="c-number">0f</span>;
+            }
+        }
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">SpawnEnemy</span>(<span class="c-type">GameObject</span> prefab)
+    {
+        <span class="c-keyword">if</span> (prefab == <span class="c-keyword">null</span> || WP == <span class="c-keyword">null</span> || WP.Length == <span class="c-number">0</span>) <span class="c-keyword">return</span>;
+
+        <span class="c-type">GameObject</span> enemy = <span class="c-method">Instantiate</span>(prefab, WP[<span class="c-number">0</span>].transform.position, prefab.transform.rotation);
+        <span class="c-type">EnemyMove</span> em = enemy.<span class="c-method">GetComponent</span>&lt;<span class="c-type">EnemyMove</span>&gt;();
+        <span class="c-keyword">if</span> (em != <span class="c-keyword">null</span>)
+        {
+            em.<span class="c-method">SetWP</span>(WP);
+        }
+    }
+}</code></pre>
+                </div>
+            </div>
+            
+            <!-- PPT 8페이지 핵심 설명 그대로 반영 -->
+            <div class="mt-4 p-6 bg-blue-900/20 border border-blue-900/50 rounded-xl text-gray-300 text-sm leading-relaxed space-y-3">
+                <strong class="text-brand-blue block text-base"><i class="fa-solid fa-lightbulb mr-1"></i> 객체지향 설계 리뷰</strong>
+                <p>
+                    <strong class="text-white">명확한 역할 분리와 낮은 의존성:</strong> 타워(<code class="text-cyan-300">TowerAttack</code>)는 누구를 공격할지 탐색하고(<code class="text-cyan-300">FindEnemy</code>), 언제 쏠지(<code class="text-cyan-300">Update</code>) 결정하는 역할을 지니고 있습니다. 탄환(<code class="text-cyan-300">Bullet</code>)은 목표물까지 날아가고 도달했을 때 어떤 효과를 낼지(<code class="text-cyan-300">Hit</code>) 처리하며, 타워는 자신이 쏜 탄환이 범위 폭발을 일으키는지 전기로 튕기는지 전혀 알 필요가 없습니다. 발사 시 <code class="text-cyan-300">bullet.Setup(target, dmg, towerType, towerLevel)</code>로 자신의 속성만 넘겨주면 끝나는 깔끔한 의존성 구조를 갖추고 있습니다.
+                </p>
+                <p>
+                    <strong class="text-white">코드 중복 제거와 리소스 관리 효율성:</strong> 타워 종류마다 Normal, Magic, Splash, Electric 스크립트와 프리팹을 따로 만들었다면, 유도 회전(<code class="text-cyan-300">Atan2</code>), 이동(<code class="text-cyan-300">MoveTowards</code>), 피격 후 소멸(<code class="text-cyan-300">Destroy</code>) 코드가 모든 클래스에 중복되었을 것입니다. 하지만 <code class="text-cyan-300">Bullet</code>과 <code class="text-cyan-300">Setup</code> 구조를 사용할 경우 전기 타워가 쏠 때는 대기실에서 <code class="text-cyan-300">Bullet</code> 하나를 꺼내 전기 속성만 입혀서 쏘고, 스플래시 타워가 쏠 때도 같은 대기실에서 꺼내 스플래시 속성만 입혀서 쏘면 되기에 추후에 최적화 기능을 추가할 때도 관리 대상이 늘어나지 않는 구조로 설계했습니다.
+                </p>
+            </div>
+        </section>
+
+        <!-- 06. Retrospective & References (PPT 9~10페이지 기반) -->
+        <section id="retrospective" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+            <h2 class="text-3xl font-bold mb-8 text-center">
+                <i class="fa-solid fa-flag-checkered text-brand-cyan mr-2"></i> 06. 프로젝트 회고 및 참고 자료
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="lg:col-span-2 bg-gray-800/50 p-7 rounded-2xl border border-gray-700/50 space-y-4">
+                    <h3 class="text-lg font-bold text-white">프로젝트 회고 - 후기</h3>
+                    <p class="text-gray-300 text-sm md:text-base leading-relaxed">
+                        프로젝트 개발을 하면서 이런저런 고난이 많았지만 제일 힘들었던 부분은 게임에 필요한 Asset과 Animation에 쓸 모션을 확보하기 위해 AI의 도움을 빌려 Asset을 뽑아내려고 했으나 결과물이 마음에 들지 않아 여러 번 시도하여 반복하는 것이 제일 힘들었습니다. Asset이나 모션 제작 등 부족한 부분은 입사해 추가로 배우며 채워가고 싶습니다.
+                    </p>
+                    <blockquote class="p-4 bg-brand-cyan/10 border-l-4 border-brand-cyan rounded-r-lg text-sm text-cyan-100">
+                        <strong class="block text-brand-cyan text-xs uppercase tracking-wider mb-1">Architectural Takeaway</strong>
+                        "초기 설계 단계에서의 철저한 모듈화와 디자인 패턴 적용이 장기적인 유지보수 비용을 획기적으로 절감합니다."
+                    </blockquote>
+                </div>
+
+                <div class="bg-gray-800/50 p-7 rounded-2xl border border-gray-700/50 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-4">참고 자료 및 에셋</h3>
+                        <ul class="space-y-3 text-sm text-gray-300">
+                            <li>
+                                <span class="text-gray-400 block text-xs">참고 게임</span>
+                                <strong class="text-white">킹덤 러쉬</strong><br>
+                                <span class="text-gray-400 text-xs">스킬 및 타워 업그레이드 참고</span>
+                            </li>
+                            <li>
+                                <span class="text-gray-400 block text-xs">에셋 출처</span>
+                                <strong class="text-white">자체 개발</strong>
+                            </li>
+                            <li>
+                                <span class="text-gray-400 block text-xs">오픈소스 라이선스</span>
+                                <strong class="text-white">Unity 기본 패키지 활용</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer / Contact (PPT 1페이지 & 11페이지 기반) -->
+    <footer id="contact" class="bg-[#090b14] border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-3">PARK JI SEUNG</h2>
+                <p class="text-gray-400 mb-8 max-w-xl mx-auto leading-relaxed">
+                    작은 기능 하나도 이유를 고민하며 완성해 나가는 즐거움을 이번 프로젝트로 느꼈습니다.<br>
+                    유저에게 재미를 선사하기 위해 끝까지 고민하는 프로그래머가 되겠습니다.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <!-- Email -->
+                    <a href="mailto:dkgkzm@gmail.com" class="flex items-center gap-4 bg-gray-800/50 hover:bg-gray-800 px-6 py-4 rounded-xl border border-gray-700 transition-all w-full sm:w-auto">
+                        <div class="w-12 h-12 bg-brand-cyan/20 text-brand-cyan rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-sm text-gray-400">Email</p>
+                            <p class="text-white font-medium">dkgkzm@gmail.com</p>
+                        </div>
+                    </a>
+                    
+                    <!-- GitHub -->
+                    <a href="https://github.com/dkgkzm-ui/rabite" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-gray-800/50 hover:bg-gray-800 px-6 py-4 rounded-xl border border-gray-700 transition-all w-full sm:w-auto">
+                        <div class="w-12 h-12 bg-brand-blue/20 text-brand-blue rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-sm text-gray-400">GitHub</p>
+                            <p class="text-white font-medium">github.com/dkgkzm-ui/rabite</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center border-t border-gray-800 pt-8 text-gray-500 text-sm">
+                <p>&copy; 2026 Park Ji Seung. Game Client Programmer Portfolio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Slider & Code Tab Logic -->
+    <script>
+        let currentSlide = 0;
+        const totalSlides = 4;
+        const slider = document.getElementById('slider');
+        const dots = document.querySelectorAll('.slider-dot');
+        const video = document.getElementById('game-video');
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.className = 'slider-dot w-3 h-3 rounded-full bg-white transition-all shadow-[0_0_8px_rgba(255,255,255,0.8)]';
+                } else {
+                    dot.className = 'slider-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/80 transition-all';
+                }
+            });
+
+            if (currentSlide === 3 && video) {
+                video.play().catch(() => {});
+            } else if (video) {
+                video.pause();
+            }
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlider();
+        }
+        
+        let autoSlide = setInterval(() => {
+            if (currentSlide !== 3) {
+                nextSlide();
+            }
+        }, 5000);
+
+        const sliderContainer = document.querySelector('.group');
+        sliderContainer.addEventListener('mouseenter', () => clearInterval(autoSlide));
+        sliderContainer.addEventListener('mouseleave', () => {
+            autoSlide = setInterval(() => {
+                if (currentSlide !== 3) {
+                    nextSlide();
+                }
+            }, 5000);
+        });
+
+        function switchCodeTab(tabName) {
+            document.querySelectorAll('.code-panel').forEach(panel => {
+                panel.classList.add('hidden');
+            });
+            document.querySelectorAll('.code-tab').forEach(tab => {
+                tab.className = 'code-tab px-3 py-1.5 rounded-md bg-gray-800 text-gray-400 hover:text-white border border-transparent transition-all cursor-pointer';
+            });
+
+            const activePanel = document.getElementById('code-' + tabName);
+            const activeTab = document.getElementById('tab-' + tabName);
+            if (activePanel) activePanel.classList.remove('hidden');
+            if (activeTab) {
+                activeTab.className = 'code-tab px-3 py-1.5 rounded-md bg-brand-cyan/20 text-brand-cyan border border-brand-cyan/40 font-semibold transition-all cursor-pointer';
+            }
+        }
+    </script>
+</body>
+</html>

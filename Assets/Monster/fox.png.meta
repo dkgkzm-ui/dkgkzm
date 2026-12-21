@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 9ecaec399df37ca4d847b4cab0d14ed9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6674603557476079775
+    second: fox-Photoroom_0
+  - first:
+      213: 8405074911789083532
+    second: fox-Photoroom_1
+  - first:
+      213: 812345705651013406
+    second: fox-Photoroom_2
+  - first:
+      213: 2904463258160246777
+    second: fox-Photoroom_3
+  - first:
+      213: -4694423518879058032
+    second: fox-Photoroom_4
+  - first:
+      213: 5805025762217780795
+    second: fox-Photoroom_5
+  - first:
+      213: 5529209982032473855
+    second: fox-Photoroom_6
+  - first:
+      213: -5926415827388411373
+    second: fox-Photoroom_7
+  - first:
+      213: 1710645286877510473
+    second: fox-Photoroom_8
+  - first:
+      213: -6558478821573083473
+    second: fox-Photoroom_9
+  - first:
+      213: -8983843942172175139
+    second: fox-Photoroom_10
+  - first:
+      213: 3122836392891423833
+    second: fox-Photoroom_11
+  - first:
+      213: -2513604905013321858
+    second: fox-Photoroom_12
+  - first:
+      213: 8182901600076781651
+    second: fox-Photoroom_13
+  - first:
+      213: 5915867547061806910
+    second: fox-Photoroom_14
+  - first:
+      213: 2862809101798730341
+    second: fox-Photoroom_15
+  - first:
+      213: 3602821218597127594
+    second: fox-Photoroom_16
+  - first:
+      213: -1432708865960794886
+    second: fox-Photoroom_17
+  - first:
+      213: 3737379697418806991
+    second: fox-Photoroom_18
+  - first:
+      213: -2469143543709266371
+    second: fox-Photoroom_19
+  - first:
+      213: 8142181889365669849
+    second: fox-Photoroom_20
+  - first:
+      213: 5977456607772509564
+    second: fox-Photoroom_21
+  - first:
+      213: -7676442687062566818
+    second: fox-Photoroom_22
+  - first:
+      213: 6778818890123559602
+    second: fox-Photoroom_23
+  - first:
+      213: -3091003493502564391
+    second: fox-Photoroom_24
+  - first:
+      213: -4287282001380054151
+    second: fox-Photoroom_25
+  - first:
+      213: -3045220845619705228
+    second: fox-Photoroom_26
+  - first:
+      213: -7897817056491051996
+    second: fox-Photoroom_27
+  - first:
+      213: 8647742446468730912
+    second: fox-Photoroom_28
+  - first:
+      213: -7453061431589945044
+    second: fox-Photoroom_29
+  - first:
+      213: 6665703985336401632
+    second: fox-Photoroom_30
+  - first:
+      213: 7880787542098657284
+    second: fox-Photoroom_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fox-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 209
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f989beb6294f0ac50800000000000000
+      internalID: 6674603557476079775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1040
+        width: 178
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b6cbba913d4a470800000000000000
+      internalID: 8405074911789083532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1040
+        width: 180
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1784248d18064b00800000000000000
+      internalID: 812345705651013406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1041
+        width: 217
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffa0ddd1f9be4820800000000000000
+      internalID: 2904463258160246777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 785
+        width: 154
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09779f38eae0adeb0800000000000000
+      internalID: -4694423518879058032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 785
+        width: 154
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b366bf4ac289f8050800000000000000
+      internalID: 5805025762217780795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 785
+        width: 154
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffee6930f23bbbc40800000000000000
+      internalID: 5529209982032473855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 785
+        width: 162
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312d249543421cda0800000000000000
+      internalID: -5926415827388411373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 528
+        width: 199
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bb70533de6db710800000000000000
+      internalID: 1710645286877510473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 528
+        width: 209
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faeb635924a9bf4a0800000000000000
+      internalID: -6558478821573083473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 528
+        width: 214
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd458457889f25380800000000000000
+      internalID: -8983843942172175139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 528
+        width: 208
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c94f1672b865b20800000000000000
+      internalID: 3122836392891423833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 273
+        width: 198
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f500318a1ed1dd0800000000000000
+      internalID: -2513604905013321858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 273
+        width: 208
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3585d8086a18f8170800000000000000
+      internalID: 8182901600076781651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 272
+        width: 213
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3761e0c032691250800000000000000
+      internalID: 5915867547061806910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 272
+        width: 202
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ae774d5bdbab720800000000000000
+      internalID: 2862809101798730341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 230
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5c8bb4fcacff130800000000000000
+      internalID: 3602821218597127594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 201
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4aad190eefd1ce0800000000000000
+      internalID: -1432708865960794886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 208
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6a7678807ddd330800000000000000
+      internalID: 3737379697418806991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 16
+        width: 200
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e82c17707dbbdd0800000000000000
+      internalID: -2469143543709266371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 17
+        width: 189
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7724c0a47def070800000000000000
+      internalID: 8142181889365669849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 151
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7587966d1134f250800000000000000
+      internalID: 5977456607772509564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 133
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e589df23c0cc77590800000000000000
+      internalID: -7676442687062566818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 44
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2c5866dd3331e50800000000000000
+      internalID: 6778818890123559602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 126
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7c94213bc8a15d0800000000000000
+      internalID: -3091003493502564391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 95
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97be0d71cb38084c0800000000000000
+      internalID: -4287282001380054151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 26
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a093276c33db5d0800000000000000
+      internalID: -3045220845619705228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42464d64b31556290800000000000000
+      internalID: -7897817056491051996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 37
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02016d6ffe3f20870800000000000000
+      internalID: 8647742446468730912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 31
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21cae0bd18619890800000000000000
+      internalID: -7453061431589945044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 16
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eeb1ef4576518c50800000000000000
+      internalID: 6665703985336401632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 22
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4004d1de38e2e5d60800000000000000
+      internalID: 7880787542098657284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fox-Photoroom_0: 6674603557476079775
+      fox-Photoroom_1: 8405074911789083532
+      fox-Photoroom_10: -8983843942172175139
+      fox-Photoroom_11: 3122836392891423833
+      fox-Photoroom_12: -2513604905013321858
+      fox-Photoroom_13: 8182901600076781651
+      fox-Photoroom_14: 5915867547061806910
+      fox-Photoroom_15: 2862809101798730341
+      fox-Photoroom_16: 3602821218597127594
+      fox-Photoroom_17: -1432708865960794886
+      fox-Photoroom_18: 3737379697418806991
+      fox-Photoroom_19: -2469143543709266371
+      fox-Photoroom_2: 812345705651013406
+      fox-Photoroom_20: 8142181889365669849
+      fox-Photoroom_21: 5977456607772509564
+      fox-Photoroom_22: -7676442687062566818
+      fox-Photoroom_23: 6778818890123559602
+      fox-Photoroom_24: -3091003493502564391
+      fox-Photoroom_25: -4287282001380054151
+      fox-Photoroom_26: -3045220845619705228
+      fox-Photoroom_27: -7897817056491051996
+      fox-Photoroom_28: 8647742446468730912
+      fox-Photoroom_29: -7453061431589945044
+      fox-Photoroom_3: 2904463258160246777
+      fox-Photoroom_30: 6665703985336401632
+      fox-Photoroom_31: 7880787542098657284
+      fox-Photoroom_4: -4694423518879058032
+      fox-Photoroom_5: 5805025762217780795
+      fox-Photoroom_6: 5529209982032473855
+      fox-Photoroom_7: -5926415827388411373
+      fox-Photoroom_8: 1710645286877510473
+      fox-Photoroom_9: -6558478821573083473
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

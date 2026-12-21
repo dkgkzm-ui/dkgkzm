@@ -1,0 +1,499 @@
+fileFormatVersion: 2
+guid: 55bd74e9185282149bd00aaf0bfd1c8d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2158265464542800571
+    second: LightningBullet_Sheet_0
+  - first:
+      213: -103078203160093860
+    second: LightningBullet_Sheet_1
+  - first:
+      213: 2628527528805163790
+    second: LightningBullet_Sheet_2
+  - first:
+      213: -8132588218693834549
+    second: LightningBullet_Sheet_3
+  - first:
+      213: 7658522815845634484
+    second: LightningBullet_Sheet_4
+  - first:
+      213: 349769200610337567
+    second: LightningBullet_Sheet_5
+  - first:
+      213: -904005217741992883
+    second: LightningBullet_Sheet_6
+  - first:
+      213: 2261711102359240443
+    second: LightningBullet_Sheet_7
+  - first:
+      213: 7826965902532352108
+    second: LightningBullet_Sheet_8
+  - first:
+      213: 6562302060838814361
+    second: LightningBullet_Sheet_9
+  - first:
+      213: 9167558120467803588
+    second: LightningBullet_Sheet_10
+  - first:
+      213: -17409657301895239
+    second: LightningBullet_Sheet_11
+  - first:
+      213: 3194301894404898050
+    second: LightningBullet_Sheet_12
+  - first:
+      213: -1376341483039498782
+    second: LightningBullet_Sheet_13
+  - first:
+      213: -7505509071700040142
+    second: LightningBullet_Sheet_14
+  - first:
+      213: 7193781675821216439
+    second: LightningBullet_Sheet_15
+  - first:
+      213: -6524734594067364346
+    second: LightningBullet_Sheet_16
+  - first:
+      213: 3961550668536743297
+    second: LightningBullet_Sheet_17
+  - first:
+      213: 4618861023210115605
+    second: LightningBullet_Sheet_18
+  - first:
+      213: 4255312837391226011
+    second: LightningBullet_Sheet_19
+  - first:
+      213: -4063491269859961546
+    second: LightningBullet_Sheet_20
+  - first:
+      213: 7355164233280288370
+    second: LightningBullet_Sheet_21
+  - first:
+      213: -1526098228642355554
+    second: LightningBullet_Sheet_22
+  - first:
+      213: -4591613992300269785
+    second: LightningBullet_Sheet_23
+  - first:
+      213: -705452540640632545
+    second: LightningBullet_Sheet_24
+  - first:
+      213: -3978223370016025763
+    second: LightningBullet_Sheet_25
+  - first:
+      213: 5770127536251581535
+    second: LightningBullet_Sheet_26
+  - first:
+      213: 1354649646346363567
+    second: LightningBullet_Sheet_27
+  - first:
+      213: -6776304254204961170
+    second: LightningBullet_Sheet_28
+  - first:
+      213: 8692792489687322995
+    second: LightningBullet_Sheet_29
+  - first:
+      213: -4011206529337274335
+    second: LightningBullet_Sheet_30
+  - first:
+      213: -8496957233672767472
+    second: LightningBullet_Sheet_31
+  - first:
+      213: -1065675171195426144
+    second: LightningBullet_Sheet_32
+  - first:
+      213: -7818758934353067890
+    second: LightningBullet_Sheet_33
+  - first:
+      213: 4806421105507685765
+    second: LightningBullet_Sheet_34
+  - first:
+      213: 3539982916604901394
+    second: LightningBullet_Sheet_35
+  - first:
+      213: 41320692417036590
+    second: LightningBullet_Sheet_36
+  - first:
+      213: 4852084427559760414
+    second: LightningBullet_Sheet_37
+  - first:
+      213: -8230794645498161318
+    second: LightningBullet_Sheet_38
+  - first:
+      213: -3740907021210282625
+    second: LightningBullet_Sheet_39
+  - first:
+      213: 5150674798406881472
+    second: LightningBullet_Sheet_40
+  - first:
+      213: 8551495382819499928
+    second: LightningBullet_Sheet_41
+  - first:
+      213: 3638516343894103832
+    second: LightningBullet_Sheet_42
+  - first:
+      213: -6563484020412413084
+    second: LightningBullet_Sheet_43
+  - first:
+      213: -6203651816138483641
+    second: LightningBullet_Sheet_44
+  - first:
+      213: -7777525915244837773
+    second: LightningBullet_Sheet_45
+  - first:
+      213: 3379976516077211003
+    second: LightningBullet_Sheet_46
+  - first:
+      213: 7002335374148444112
+    second: LightningBullet_Sheet_47
+  - first:
+      213: 3287940764924364885
+    second: LightningBullet_Sheet_48
+  - first:
+      213: 131556249079079212
+    second: LightningBullet_Sheet_49
+  - first:
+      213: -6172025982124309675
+    second: LightningBullet_Sheet_50
+  - first:
+      213: -2286286035658046513
+    second: LightningBullet_Sheet_51
+  - first:
+      213: 1763049363917538038
+    second: LightningBullet_Sheet_52
+  - first:
+      213: -1778402477216110782
+    second: LightningBullet_Sheet_53
+  - first:
+      213: -586907079202346746
+    second: LightningBullet_Sheet_54
+  - first:
+      213: 2424794044712504588
+    second: LightningBullet_Sheet_55
+  - first:
+      213: -4418270762189882298
+    second: LightningBullet_Sheet_56
+  - first:
+      213: 4402113266560243437
+    second: LightningBullet_Sheet_57
+  - first:
+      213: -1413136047636758785
+    second: LightningBullet_Sheet_58
+  - first:
+      213: -5830220712690146399
+    second: LightningBullet_Sheet_59
+  - first:
+      213: 6610999295913099950
+    second: LightningBullet_Sheet_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba21194103b3fd10800000000000000
+      internalID: 2158265464542800571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b9e8c9beac19ef0800000000000000
+      internalID: -103078203160093860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0364c46cd76a7420800000000000000
+      internalID: 2628527528805163790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc82a387a1e332f80800000000000000
+      internalID: -8132588218693834549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b114b6ace9884a60800000000000000
+      internalID: 7658522815845634484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1360cb1c31aad400800000000000000
+      internalID: 349769200610337567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c83694b045473f0800000000000000
+      internalID: -904005217741992883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningBullet_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfefda8b346336f10800000000000000
+      internalID: 2261711102359240443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2da89961ba8d1c640bc6f5b833457c09
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LightningBullet_Sheet_0: 2158265464542800571
+      LightningBullet_Sheet_1: -103078203160093860
+      LightningBullet_Sheet_2: 2628527528805163790
+      LightningBullet_Sheet_3: -8132588218693834549
+      LightningBullet_Sheet_4: 7658522815845634484
+      LightningBullet_Sheet_5: 349769200610337567
+      LightningBullet_Sheet_6: -904005217741992883
+      LightningBullet_Sheet_7: 2261711102359240443
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

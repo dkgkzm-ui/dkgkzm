@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 1cea0299d1c32b94ba2b37b0887b201d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8328834423081036275
+    second: Heroine_4Dir_Attack_0
+  - first:
+      213: 6810879565580191682
+    second: Heroine_4Dir_Attack_1
+  - first:
+      213: -7972150637636228644
+    second: Heroine_4Dir_Attack_2
+  - first:
+      213: 5632317089189014712
+    second: Heroine_4Dir_Attack_3
+  - first:
+      213: 6292181137956278312
+    second: Heroine_4Dir_Attack_4
+  - first:
+      213: 2903398511232969669
+    second: Heroine_4Dir_Attack_5
+  - first:
+      213: -5551743009270361825
+    second: Heroine_4Dir_Attack_6
+  - first:
+      213: -3988016523293138662
+    second: Heroine_4Dir_Attack_7
+  - first:
+      213: 994855528017951023
+    second: Heroine_4Dir_Attack_8
+  - first:
+      213: 3619474806247633220
+    second: Heroine_4Dir_Attack_9
+  - first:
+      213: -7032802956856266929
+    second: Heroine_4Dir_Attack_10
+  - first:
+      213: 9040954954469971449
+    second: Heroine_4Dir_Attack_11
+  - first:
+      213: -2191266315758948332
+    second: Heroine_4Dir_Attack_12
+  - first:
+      213: -2959327847461796604
+    second: Heroine_4Dir_Attack_13
+  - first:
+      213: -367696030188724282
+    second: Heroine_4Dir_Attack_14
+  - first:
+      213: -1796003836819060827
+    second: Heroine_4Dir_Attack_15
+  - first:
+      213: 3782720883352198427
+    second: Heroine_4Dir_Attack_16
+  - first:
+      213: 3176292905163067006
+    second: Heroine_4Dir_Attack_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 782
+        width: 162
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f96acc97c6f59370800000000000000
+      internalID: 8328834423081036275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 782
+        width: 167
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7cf5a11ea158e50800000000000000
+      internalID: 6810879565580191682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 782
+        width: 182
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9e9cbbb3b3d5190800000000000000
+      internalID: -7972150637636228644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 782
+        width: 162
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc29732d820a2e40800000000000000
+      internalID: 5632317089189014712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 526
+        width: 162
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8201c465861525750800000000000000
+      internalID: 6292181137956278312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 526
+        width: 169
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb60772091fa4820800000000000000
+      internalID: 2903398511232969669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 526
+        width: 166
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f119e20c52f34f2b0800000000000000
+      internalID: -5551743009270361825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 526
+        width: 146
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1169baf918b7a8c0800000000000000
+      internalID: -3988016523293138662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 270
+        width: 161
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29f75ee4df6ecd00800000000000000
+      internalID: 994855528017951023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 270
+        width: 242
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441bdd3d825fa3230800000000000000
+      internalID: 3619474806247633220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 392
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fe34dd8f6766e90800000000000000
+      internalID: -7032802956856266929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 270
+        width: 238
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f59d7b41ace77d70800000000000000
+      internalID: 9040954954469971449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_12
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 270
+        width: 187
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410b8e845ee0791e0800000000000000
+      internalID: -2191266315758948332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_13
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 14
+        width: 161
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4054e1e700b5ee6d0800000000000000
+      internalID: -2959327847461796604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 14
+        width: 242
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf974f986ea5eaf0800000000000000
+      internalID: -367696030188724282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_15
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 14
+        width: 238
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7492ba6005317e0800000000000000
+      internalID: -1796003836819060827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_16
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 136
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dd8a80a9cee7430800000000000000
+      internalID: 3782720883352198427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heroine_4Dir_Attack_17
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 14
+        width: 187
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e86da8195741c20800000000000000
+      internalID: 3176292905163067006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Heroine_4Dir_Attack_0: 8328834423081036275
+      Heroine_4Dir_Attack_1: 6810879565580191682
+      Heroine_4Dir_Attack_10: -7032802956856266929
+      Heroine_4Dir_Attack_11: 9040954954469971449
+      Heroine_4Dir_Attack_12: -2191266315758948332
+      Heroine_4Dir_Attack_13: -2959327847461796604
+      Heroine_4Dir_Attack_14: -367696030188724282
+      Heroine_4Dir_Attack_15: -1796003836819060827
+      Heroine_4Dir_Attack_16: 3782720883352198427
+      Heroine_4Dir_Attack_17: 3176292905163067006
+      Heroine_4Dir_Attack_2: -7972150637636228644
+      Heroine_4Dir_Attack_3: 5632317089189014712
+      Heroine_4Dir_Attack_4: 6292181137956278312
+      Heroine_4Dir_Attack_5: 2903398511232969669
+      Heroine_4Dir_Attack_6: -5551743009270361825
+      Heroine_4Dir_Attack_7: -3988016523293138662
+      Heroine_4Dir_Attack_8: 994855528017951023
+      Heroine_4Dir_Attack_9: 3619474806247633220
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

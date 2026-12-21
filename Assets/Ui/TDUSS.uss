@@ -1,0 +1,340 @@
+:root {
+
+}
+
+#root {
+    flex-grow: 1;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 28px;
+}
+
+
+#panel {
+    position:absolute;
+    flex-grow: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: auto;
+    height: 110px;
+    padding: 20px 32px;
+    background-image: url("project://database/Assets/Ui/Retrro_Frame.png?fileID=2800000&guid=00d92cfb18efce243bf9ccd731c44ab7&type=3#Retrro_Frame");
+    -unity-slice-left: 16;
+    -unity-slice-right: 16;
+    -unity-slice-top: 16;
+    -unity-slice-bottom: 16;
+    -unity-slice-scale: 2px;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0px;
+    border-radius: 0px;
+}
+
+#infoText {
+    flex-grow: 1;
+    color: rgb(240, 244, 252);
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    white-space: normal;
+    margin-right: 20px;
+    padding-right: 16px;
+    border-right-width: 1px;
+    border-right-color: rgba(255, 255, 255, 0.12);
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.85);
+}
+
+#panel > Button {
+    height: 54px;
+    min-width: 105px;
+    margin-left: 10px;
+    padding: 0 16px;
+   
+    border-width: 2px;
+    font-size: 15px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
+    transition-property: scale, background-color, border-color;
+    transition-duration: 0.12s;
+    transition-timing-function: ease-out;
+}
+
+#panel > Button:hover {
+    scale: 1.05 1.05;
+}
+
+#panel > Button:active {
+    scale: 0.96 0.96;
+}
+
+
+#UpgradeBtn {
+    background-color: rgb(28, 138, 84);
+    border-color: rgb(72, 219, 146);
+}
+
+#UpgradeBtn:hover {
+    background-color: rgb(36, 168, 103);
+    border-color: rgb(140, 255, 196);
+}
+
+#UpgradeBtn:active {
+    background-color: rgb(20, 105, 63);
+}
+
+#UpgradeBtn:disabled {
+    background-color: rgba(60, 68, 82, 0.6);
+    border-color: rgba(120, 130, 145, 0.4);
+    color: rgba(180, 188, 200, 0.5);
+    scale: 1 1;
+}
+
+#SellBtn {
+    background-color: rgb(184, 118, 24);
+    border-color: rgb(255, 196, 77);
+}
+
+#SellBtn:hover {
+    background-color: rgb(214, 140, 32);
+    border-color: rgb(255, 224, 140);
+}
+
+#SellBtn:active {
+    background-color: rgb(145, 92, 16);
+}
+
+
+#CloseBtn {
+    min-width: 54px;
+    width: 54px;
+    padding: 0;
+    background-color: rgb(168, 44, 54);
+    border-color: rgb(242, 102, 114);
+}
+
+#CloseBtn:hover {
+    background-color: rgb(204, 55, 67);
+    border-color: rgb(255, 150, 158);
+}
+
+#CloseBtn:active {
+    background-color: rgb(130, 32, 40);
+}
+
+#Topbar {
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    flex-grow: 0; 
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgba(18, 22, 33, 0.92);
+    border-width: 2px;
+    border-color: rgba(212, 175, 55, 0.75);
+    border-radius: 6px;
+}
+
+#Topbar > Label {
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    margin-right: 18px;
+    padding-right: 18px;
+    border-right-width: 1px;
+    border-right-color: rgba(255, 255, 255, 0.15);
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.85);
+}
+
+
+#EnemyText {
+    margin-right: 0;
+    padding-right: 0;
+    border-right-width: 0;
+    color: rgb(255, 130, 130); 
+}
+
+
+#GoldText {
+    color: rgb(255, 215, 90); 
+}
+
+#LifeText {
+    color: rgb(110, 235, 165); 
+}
+
+   
+#ResultPanel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    flex-grow: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(6, 10, 18, 0.78); 
+}
+
+#ResultText {
+    width: 440px;
+    padding: 36px 32px 28px 32px;
+    background-color: rgba(18, 22, 33, 0.96);
+    border-width: 2px;
+    border-color: rgba(212, 175, 55, 0.85);
+    border-radius: 12px;
+
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    color: rgb(255, 215, 90);
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+
+   
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 220px;
+}
+
+
+#RestartBtn {
+    width: 180px;
+    height: 50px;
+    margin-top: 68px;
+    background-color: rgb(28, 138, 84);
+    border-width: 2px;
+    border-color: rgb(72, 219, 146);
+    border-radius: 6px;
+
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
+    transition-property: scale, background-color, border-color;
+    transition-duration: 0.12s;
+}
+
+#RestartBtn:hover {
+    scale: 1.05 1.05;
+    background-color: rgb(36, 168, 103);
+    border-color: rgb(140, 255, 196);
+}
+
+#RestartBtn:active {
+    scale: 0.96 0.96;
+    background-color: rgb(20, 105, 63);
+}
+
+
+#ResultText {
+    width: 440px;
+    padding: 36px 32px 28px 32px;
+    background-color: rgba(18, 22, 33, 0.96);
+    border-width: 2px;
+    border-color: rgba(212, 175, 55, 0.85);
+    border-radius: 12px;
+
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    color: rgb(255, 215, 90);
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
+
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    min-height: 220px;
+}
+
+
+#ResultText > Button {
+    width: 170px;
+    height: 50px;
+    margin: 76px 8px 0 8px;
+    border-width: 2px;
+    border-radius: 6px;
+
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
+    transition-property: scale, background-color, border-color;
+    transition-duration: 0.12s;
+}
+
+#ResultText > Button:hover {
+    scale: 1.05 1.05;
+}
+
+#ResultText > Button:active {
+    scale: 0.96 0.96;
+}
+
+
+#RestartBtn {
+    background-color: rgb(184, 118, 24);
+    border-color: rgb(255, 196, 77);
+}
+
+#RestartBtn:hover {
+    background-color: rgb(214, 140, 32);
+    border-color: rgb(255, 224, 140);
+}
+
+#RestartBtn:active {
+    background-color: rgb(145, 92, 16);
+}
+
+
+#NextBtn {
+    background-color: rgb(28, 138, 84);
+    border-color: rgb(72, 219, 146);
+}
+
+#NextBtn:hover {
+    background-color: rgb(36, 168, 103);
+    border-color: rgb(140, 255, 196);
+}
+
+#NextBtn:active {
+    background-color: rgb(20, 105, 63);
+}
+
+
+#SkillBtn {
+    position: absolute;
+    bottom: 28px;
+    left: 28px;
+    width: 68px;
+    height: 68px;
+    border-radius: 0px;
+    border-width: 0px;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/Ui/Skill_Guitar_Icon.png");
+    -unity-background-scale-mode: scale-to-fit;
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.95);
+    -unity-text-align: middle-center;
+    transition-property: scale;
+    transition-duration: 0.12s;
+}
+
+#SkillBtn:hover {
+    scale: 1.07 1.07;
+}
+
+#SkillBtn:active {
+    scale: 0.95 0.95;
+}
+
+#SkillBtn:disabled {
+    opacity: 0.45;
+    scale: 1 1;
+}

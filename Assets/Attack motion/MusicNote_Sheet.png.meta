@@ -1,0 +1,538 @@
+fileFormatVersion: 2
+guid: b19ef490e96f3dd43b75d1d4e702d398
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6392347834067450574
+    second: MusicNote_Sheet_0
+  - first:
+      213: 8506857748596338945
+    second: MusicNote_Sheet_1
+  - first:
+      213: -1564713990319922004
+    second: MusicNote_Sheet_2
+  - first:
+      213: 2881394245730281514
+    second: MusicNote_Sheet_3
+  - first:
+      213: -5447439983953042835
+    second: MusicNote_Sheet_4
+  - first:
+      213: -895822680761250032
+    second: MusicNote_Sheet_5
+  - first:
+      213: -2493531414089314351
+    second: MusicNote_Sheet_6
+  - first:
+      213: -5151127990374686818
+    second: MusicNote_Sheet_7
+  - first:
+      213: 1229742553279878890
+    second: MusicNote_Sheet_8
+  - first:
+      213: 2749587084623113549
+    second: MusicNote_Sheet_9
+  - first:
+      213: -2558420996469912494
+    second: MusicNote_Sheet_10
+  - first:
+      213: 6255504937965936011
+    second: MusicNote_Sheet_11
+  - first:
+      213: 2942461718328024055
+    second: MusicNote_Sheet_12
+  - first:
+      213: 2320411419934409612
+    second: MusicNote_Sheet_13
+  - first:
+      213: 4896927550940919105
+    second: MusicNote_Sheet_14
+  - first:
+      213: -4302675540520424547
+    second: MusicNote_Sheet_15
+  - first:
+      213: 9071095246386955901
+    second: MusicNote_Sheet_16
+  - first:
+      213: -30689691135290099
+    second: MusicNote_Sheet_17
+  - first:
+      213: -6916234506216732113
+    second: MusicNote_Sheet_18
+  - first:
+      213: -3043660282603287938
+    second: MusicNote_Sheet_19
+  - first:
+      213: -8748060692768861022
+    second: MusicNote_Sheet_20
+  - first:
+      213: 5663868841527241994
+    second: MusicNote_Sheet_21
+  - first:
+      213: -4781419227153900048
+    second: MusicNote_Sheet_22
+  - first:
+      213: -3538941177047882790
+    second: MusicNote_Sheet_23
+  - first:
+      213: -6227562283777509436
+    second: MusicNote_Sheet_24
+  - first:
+      213: -5090687651291405458
+    second: MusicNote_Sheet_25
+  - first:
+      213: 3491675917638336712
+    second: MusicNote_Sheet_26
+  - first:
+      213: -3325929444704830897
+    second: MusicNote_Sheet_27
+  - first:
+      213: 174197739081738352
+    second: MusicNote_Sheet_28
+  - first:
+      213: 5419825388666597116
+    second: MusicNote_Sheet_29
+  - first:
+      213: 6784639384684226948
+    second: MusicNote_Sheet_30
+  - first:
+      213: 4185014558480599594
+    second: MusicNote_Sheet_31
+  - first:
+      213: 6740669057349120375
+    second: MusicNote_Sheet_32
+  - first:
+      213: 3173285837584906905
+    second: MusicNote_Sheet_33
+  - first:
+      213: -1735226727119369236
+    second: MusicNote_Sheet_34
+  - first:
+      213: 7580420126949085443
+    second: MusicNote_Sheet_35
+  - first:
+      213: -464806677852381132
+    second: MusicNote_Sheet_36
+  - first:
+      213: -5401337478938696776
+    second: MusicNote_Sheet_37
+  - first:
+      213: 3388796690612844975
+    second: MusicNote_Sheet_38
+  - first:
+      213: 8171373515542077666
+    second: MusicNote_Sheet_39
+  - first:
+      213: -7790933221577023236
+    second: MusicNote_Sheet_40
+  - first:
+      213: -7773735582832483013
+    second: MusicNote_Sheet_41
+  - first:
+      213: 9050645955030038502
+    second: MusicNote_Sheet_42
+  - first:
+      213: -5599759383055742371
+    second: MusicNote_Sheet_43
+  - first:
+      213: 6538798740868936407
+    second: MusicNote_Sheet_44
+  - first:
+      213: -3829063631275467856
+    second: MusicNote_Sheet_45
+  - first:
+      213: -2774780566670561651
+    second: MusicNote_Sheet_46
+  - first:
+      213: -6807389572651277762
+    second: MusicNote_Sheet_47
+  - first:
+      213: 4714783937132846281
+    second: MusicNote_Sheet_48
+  - first:
+      213: 7111243593926827659
+    second: MusicNote_Sheet_49
+  - first:
+      213: -622191762773178139
+    second: MusicNote_Sheet_50
+  - first:
+      213: -1972030944528162589
+    second: MusicNote_Sheet_51
+  - first:
+      213: 6486502735833717909
+    second: MusicNote_Sheet_52
+  - first:
+      213: -2786209020723996800
+    second: MusicNote_Sheet_53
+  - first:
+      213: 6126768044076068935
+    second: MusicNote_Sheet_54
+  - first:
+      213: -2101524198442802055
+    second: MusicNote_Sheet_55
+  - first:
+      213: 3632457590143124193
+    second: MusicNote_Sheet_56
+  - first:
+      213: 3714888372802516230
+    second: MusicNote_Sheet_57
+  - first:
+      213: -6334656136424151295
+    second: MusicNote_Sheet_58
+  - first:
+      213: -2341485633019518653
+    second: MusicNote_Sheet_59
+  - first:
+      213: 897988096696250752
+    second: MusicNote_Sheet_60
+  - first:
+      213: 6847850250655513681
+    second: MusicNote_Sheet_61
+  - first:
+      213: -8695235481301563632
+    second: MusicNote_Sheet_62
+  - first:
+      213: -8313561649272404611
+    second: MusicNote_Sheet_63
+  - first:
+      213: 4042273530209159396
+    second: MusicNote_Sheet_64
+  - first:
+      213: 7292132073241735373
+    second: MusicNote_Sheet_65
+  - first:
+      213: -1189192257365852470
+    second: MusicNote_Sheet_66
+  - first:
+      213: -4034491206893872579
+    second: MusicNote_Sheet_67
+  - first:
+      213: -6521810614442940876
+    second: MusicNote_Sheet_68
+  - first:
+      213: 4520236121947991302
+    second: MusicNote_Sheet_69
+  - first:
+      213: -4100025902596853403
+    second: MusicNote_Sheet_70
+  - first:
+      213: 295796198215255626
+    second: MusicNote_Sheet_71
+  - first:
+      213: -8015606756469914098
+    second: MusicNote_Sheet_72
+  - first:
+      213: 242954197378411998
+    second: MusicNote_Sheet_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MusicNote_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2350ca55381d947a0800000000000000
+      internalID: -6392347834067450574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1013dd31d0e6e0670800000000000000
+      internalID: 8506857748596338945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4a5ef7ae4094ae0800000000000000
+      internalID: -1564713990319922004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28ab9adcc4ccf720800000000000000
+      internalID: 2881394245730281514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d622835423ec664b0800000000000000
+      internalID: -5447439983953042835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fcc73a4066193f0800000000000000
+      internalID: -895822680761250032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfcde2e362356dd0800000000000000
+      internalID: -2493531414089314351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MusicNote_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f152572648388b0800000000000000
+      internalID: -5151127990374686818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bc80d4a8ade647242a0f1d3b6dd7cc4b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MusicNote_Sheet_0: -6392347834067450574
+      MusicNote_Sheet_1: 8506857748596338945
+      MusicNote_Sheet_2: -1564713990319922004
+      MusicNote_Sheet_3: 2881394245730281514
+      MusicNote_Sheet_4: -5447439983953042835
+      MusicNote_Sheet_5: -895822680761250032
+      MusicNote_Sheet_6: -2493531414089314351
+      MusicNote_Sheet_7: -5151127990374686818
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
